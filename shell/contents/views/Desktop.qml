@@ -56,6 +56,21 @@ Item {
         containment.anchors.fill = root;
     }
 
+    // There is no edit mode UI here, so open the containment settings instead
+    // (ex. "Enter Edit Mode" in the context menu, long press on the desktop containment)
+    Connections {
+        target: root.containment?.plasmoid.corona ?? null
+
+        function onEditModeChanged(editMode: bool): void {
+            if (editMode) {
+                Qt.callLater(() => {
+                    root.containment.plasmoid.corona.editMode = false;
+                    root.containment.plasmoid.internalAction("configure").trigger();
+                });
+            }
+        }
+    }
+
     // This is taken from plasma-desktop's shell package, try to keep it in sync
     // Handles taking accent color from wallpaper
     Loader {
