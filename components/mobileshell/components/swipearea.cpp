@@ -54,6 +54,20 @@ bool SwipeArea::pressed() const
     return m_pressed;
 }
 
+bool SwipeArea::keepChildGrabWithinBounds() const
+{
+    return m_keepChildGrabWithinBounds;
+}
+
+void SwipeArea::setKeepChildGrabWithinBounds(bool keep)
+{
+    if (m_keepChildGrabWithinBounds == keep) {
+        return;
+    }
+    m_keepChildGrabWithinBounds = keep;
+    Q_EMIT keepChildGrabWithinBoundsChanged();
+}
+
 void SwipeArea::setSkipSwipeThreshold(bool value)
 {
     m_skipSwipeThreshold = value;
@@ -104,6 +118,12 @@ bool SwipeArea::filterPointerEvent(QQuickItem *receiver, QPointerEvent *event)
     QPointF localPos = mapFromScene(point->scenePosition());
     bool receiverDisabled = receiver && !receiver->isEnabled();
     bool receiverKeepsGrab = receiver && (receiver->keepMouseGrab() || receiver->keepTouchGrab());
+
+    if (m_keepChildGrabWithinBounds && !m_stealMouse && point->state() == QEventPoint::State::Updated && receiver && receiver != this
+        && !receiverDisabled && event->exclusiveGrabber(*point) == receiver && receiver->contains(receiver->mapFromScene(point->scenePosition()))) {
+        // the child keeps the point until it leaves the child; the swipe threshold is then measured from the press
+        return false;
+    }
 
     if ((m_stealMouse || contains(localPos)) && (!receiver || !receiverKeepsGrab || receiverDisabled)) {
         // clone the event, and set the first point's local position

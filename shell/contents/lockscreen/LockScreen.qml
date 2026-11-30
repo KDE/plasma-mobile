@@ -113,6 +113,10 @@ Item {
             // Distance to swipe to fully open keypad
             keypadHeight: Kirigami.Units.gridUnit * 20
 
+            // Once the keys take input, a key keeps a touch while it stays on the key: a tap that slides a little
+            // still types the digit, the swipe that closes the keypad starts when the finger leaves the key
+            keepChildGrabWithinBounds: openFactor >= 0.8
+
             Component.onCompleted: {
                 // Go to closed position when loaded
                 flickable.position = 0;

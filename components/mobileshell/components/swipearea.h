@@ -28,6 +28,14 @@ class SwipeArea : public QQuickItem
     Q_PROPERTY(bool moving READ moving NOTIFY movingChanged)
     Q_PROPERTY(bool pressed READ pressed NOTIFY pressedChanged)
 
+    /**
+     * Whether a child that took a press keeps the point while it stays within the child: the swipe
+     * only starts once the point leaves it. Without this, the swipe takes the point from the child
+     * as soon as it moved past the swipe threshold (a tap on a button that slides a little is lost).
+     * Default false.
+     */
+    Q_PROPERTY(bool keepChildGrabWithinBounds READ keepChildGrabWithinBounds WRITE setKeepChildGrabWithinBounds NOTIFY keepChildGrabWithinBoundsChanged)
+
 public:
     SwipeArea(QQuickItem *parent = nullptr);
 
@@ -43,6 +51,9 @@ public:
     bool moving() const;
     bool pressed() const;
 
+    bool keepChildGrabWithinBounds() const;
+    void setKeepChildGrabWithinBounds(bool keep);
+
     Q_INVOKABLE void setSkipSwipeThreshold(bool value);
     Q_INVOKABLE void resetSwipe();
 
@@ -51,6 +62,7 @@ Q_SIGNALS:
     void interactiveChanged();
     void movingChanged();
     void pressedChanged();
+    void keepChildGrabWithinBoundsChanged();
 
     void swipeEnded();
     void swipeStarted(QPointF currentPoint, QPointF startPoint); // we let the user move a couple of pixels for swipe detection
@@ -92,6 +104,7 @@ private:
     bool m_interactive = true;
     bool m_pressed = false;
     bool m_touchpadScrolling = false;
+    bool m_keepChildGrabWithinBounds = false;
 
     // whether we have started a flick
     bool m_moving = false;
