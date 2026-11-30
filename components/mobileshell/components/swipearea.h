@@ -81,6 +81,9 @@ private:
 
     bool filterPointerEvent(QQuickItem *receiver, QPointerEvent *event);
 
+    // the point of the event that drives the interaction, or nullptr
+    const QEventPoint *interactionPoint(const QPointerEvent *event) const;
+
     void handlePressEvent(QPointerEvent *event, QPointF point);
     void handleReleaseEvent(QPointerEvent *event, QPointF point);
     void handleMoveEvent(QPointerEvent *event, QPointF point);
@@ -95,6 +98,9 @@ private:
 
     // whether on this current flick, we want to steal the mouse/touch event from children
     bool m_stealMouse = false;
+
+    // id of the point that started the interaction; moves and releases of other points are ignored
+    int m_pointId = -1;
 
     // the point where the user pressed down on at the start of the interaction
     QPointF m_pressPos;

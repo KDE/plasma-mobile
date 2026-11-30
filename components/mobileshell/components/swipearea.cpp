@@ -81,9 +81,16 @@ bool SwipeArea::filterPointerEvent(QQuickItem *receiver, QPointerEvent *event)
         return false;
     }
 
-    const auto &firstPoint = event->points().first();
+    const QEventPoint *point = interactionPoint(event);
+    if (!point) {
+        if (m_stealMouse) {
+            event->setAccepted(true);
+            return true;
+        }
+        return false;
+    }
 
-    if (event->pointCount() == 1 && event->exclusiveGrabber(firstPoint) == this) {
+    if (event->pointCount() == 1 && event->exclusiveGrabber(*point) == this) {
         // We have an exclusive grab (since we're e.g dragging), but at the same time, we have
         // a child with a passive grab (which is why this filter is being called). And because
         // of that, we end up getting the same pointer events twice; First in our own event
@@ -94,7 +101,7 @@ bool SwipeArea::filterPointerEvent(QQuickItem *receiver, QPointerEvent *event)
         return true;
     }
 
-    QPointF localPos = mapFromScene(firstPoint.scenePosition());
+    QPointF localPos = mapFromScene(point->scenePosition());
     bool receiverDisabled = receiver && !receiver->isEnabled();
     bool receiverKeepsGrab = receiver && (receiver->keepMouseGrab() || receiver->keepTouchGrab());
 
@@ -104,11 +111,12 @@ bool SwipeArea::filterPointerEvent(QQuickItem *receiver, QPointerEvent *event)
         QPointerEvent *localizedEvent = event->clone();
         localizedEvent->setAccepted(false);
 
-        switch (firstPoint.state()) {
+        switch (point->state()) {
         case QEventPoint::State::Updated:
             handleMoveEvent(localizedEvent, localPos);
             break;
         case QEventPoint::State::Pressed:
+            m_pointId = point->id();
             handlePressEvent(localizedEvent, localPos);
             break;
         case QEventPoint::State::Released:
@@ -120,7 +128,7 @@ bool SwipeArea::filterPointerEvent(QQuickItem *receiver, QPointerEvent *event)
         }
 
         if ((receiver && m_stealMouse && !receiverKeepsGrab && receiver != this) || receiverDisabled) {
-            event->setExclusiveGrabber(firstPoint, this);
+            event->setExclusiveGrabber(*point, this);
         }
 
         bool filtered = m_stealMouse || receiverDisabled;
@@ -131,7 +139,7 @@ bool SwipeArea::filterPointerEvent(QQuickItem *receiver, QPointerEvent *event)
         return filtered;
     }
 
-    if (firstPoint.state() == QEventPoint::State::Released || (receiverKeepsGrab && !receiverDisabled)) {
+    if (point->state() == QEventPoint::State::Released || (receiverKeepsGrab && !receiverDisabled)) {
         // mouse released, or another item has claimed the grab
         resetSwipe();
     }
@@ -152,6 +160,9 @@ void SwipeArea::mouseMoveEvent(QMouseEvent *event)
 void SwipeArea::mousePressEvent(QMouseEvent *event)
 {
     if (m_interactive) {
+        if (!m_pressed) {
+            m_pointId = event->points().first().id();
+        }
         handlePressEvent(event, event->points().first().position());
         event->accept();
     } else {
@@ -177,26 +188,27 @@ void SwipeArea::mouseUngrabEvent()
 void SwipeArea::touchEvent(QTouchEvent *event)
 {
     bool unhandled = true;
-    const auto &firstPoint = event->points().first();
+    const QEventPoint *point = interactionPoint(event);
 
-    switch (firstPoint.state()) {
+    switch (point ? point->state() : QEventPoint::State::Unknown) {
     case QEventPoint::State::Pressed:
         if (m_interactive) {
-            handlePressEvent(event, firstPoint.position());
+            m_pointId = point->id();
+            handlePressEvent(event, point->position());
             event->accept();
             unhandled = false;
         }
         break;
     case QEventPoint::State::Updated:
         if (m_interactive) {
-            handleMoveEvent(event, firstPoint.position());
+            handleMoveEvent(event, point->position());
             event->accept();
             unhandled = false;
         }
         break;
     case QEventPoint::State::Released:
         if (m_interactive) {
-            handleReleaseEvent(event, firstPoint.position());
+            handleReleaseEvent(event, point->position());
             event->accept();
             unhandled = false;
         }
@@ -282,6 +294,23 @@ void SwipeArea::wheelEvent(QWheelEvent *event)
     }
 }
 
+const QEventPoint *SwipeArea::interactionPoint(const QPointerEvent *event) const
+{
+    // Returns the point of the finger that started the interaction (m_pointId),
+    // or a newly pressed point if none is in progress. A second finger must not
+    // take over the interaction.
+    for (const QEventPoint &point : event->points()) {
+        if (point.state() == QEventPoint::State::Pressed) {
+            if (!m_pressed || point.id() == m_pointId) {
+                return &point;
+            }
+        } else if (point.id() == m_pointId) {
+            return &point;
+        }
+    }
+    return nullptr;
+}
+
 void SwipeArea::setMoving(bool moving)
 {
     m_moving = moving;
@@ -296,6 +325,7 @@ void SwipeArea::setPressed(bool pressed)
 
 void SwipeArea::resetSwipe()
 {
+    m_pointId = -1;
     m_skipSwipeThreshold = false;
     m_stealMouse = false;
     if (m_pressed) {
