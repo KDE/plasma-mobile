@@ -26,7 +26,7 @@ AppDrawerAppGrid {
     readonly property real baseVisualScale: root.categoryFolderIconScale + ((1.0 - root.categoryFolderIconScale) * root.animationProgress)
 
     property string __category: ""
-    property var __categoryGridTarget
+    property var __categoryGridTarget: null
     property var __expandTarget
 
     property bool opened: false
