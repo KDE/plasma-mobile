@@ -9,7 +9,7 @@
 
 #include <KPackage/PackageLoader>
 
-#include <KLocalizedContext>
+#include <KLocalizedQmlContext>
 #include <QFileInfo>
 #include <QQmlContext>
 #include <QQmlEngine>
@@ -92,9 +92,10 @@ QuickSetting *QuickSettingsModel::loadQuickSettingComponent(KPluginMetaData meta
 
     // Create translation context
     QQmlEngine *engine = qmlEngine(this);
-    KLocalizedContext *i18nContext = new KLocalizedContext(engine);
+    auto *i18nContext = new KLocalizedQmlContext(engine);
     i18nContext->setTranslationDomain(QLatin1String("plasma_") + metaData.pluginId());
     engine->rootContext()->setContextObject(i18nContext);
+    QQmlEngine::setContextForObject(i18nContext, engine->rootContext());
 
     // Create component synchronously
     QQmlComponent component(engine, package.fileUrl("mainscript"));

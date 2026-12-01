@@ -5,10 +5,10 @@
 #include <QCommandLineParser>
 #include <QIcon>
 #include <QQmlApplicationEngine>
-#include <QQmlContext>
 #include <QString>
 
 #include <KAboutData>
+#include <KLocalizedQmlContext>
 #include <KLocalizedString>
 
 #include "settings.h"
@@ -53,7 +53,7 @@ int main(int argc, char *argv[])
     }
 
     QQmlApplicationEngine engine;
-    engine.rootContext()->setContextObject(new KLocalizedContext{&engine});
+    KLocalization::setupLocalizedContext(&engine);
 
     Wizard *wizard = new Wizard{nullptr, &engine};
     wizard->setTestingMode(testWizard);
