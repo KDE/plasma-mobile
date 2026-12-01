@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 13:44+0000\n"
+"POT-Creation-Date: 2026-11-30 04:33+0000\n"
 "PO-Revision-Date: 2026-11-21 17:25+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -82,146 +82,174 @@ msgid "Require confirmation before closing all apps in the task switcher."
 msgstr ""
 "Ζητά επιβεβαίωση πριν κλείσουν όλες οι εφαρμογές στον εναλλάκτη εργασιών."
 
-#: ui/main.qml:95
+#: ui/main.qml:97
+#, kde-format
+msgid "Task Switcher Layout"
+msgstr ""
+
+#: ui/main.qml:98
+#, kde-format
+msgid "How open apps are arranged in the task switcher."
+msgstr ""
+
+#: ui/main.qml:101
+#, kde-format
+msgctxt "Task switcher layout"
+msgid "Automatic"
+msgstr ""
+
+#: ui/main.qml:102
+#, kde-format
+msgctxt "Task switcher layout, a single row of apps"
+msgid "Carousel"
+msgstr ""
+
+#: ui/main.qml:103
+#, kde-format
+msgctxt "Task switcher layout, multiple rows of apps"
+msgid "Grid"
+msgstr ""
+
+#: ui/main.qml:118
 #, kde-format
 msgid "Status Bar"
 msgstr "Γραμμή κατάστασης"
 
-#: ui/main.qml:101
+#: ui/main.qml:124
 #, kde-format
 msgid "Date in status bar"
 msgstr "Ημερομηνία στη γραμμή κατάστασης"
 
-#: ui/main.qml:102
+#: ui/main.qml:125
 #, kde-format
 msgid "If on, date will be shown next to the clock in the status bar."
 msgstr ""
 "Αν ενεργοποιηθεί, η ημερομηνία θα εμφανίζεται δίπλα στο ρολόι στη γραμμή "
 "κατάστασης."
 
-#: ui/main.qml:115
+#: ui/main.qml:138
 #, kde-format
 msgid "Battery Percentage"
 msgstr "Ποσοστό μπαταρίας"
 
-#: ui/main.qml:116
+#: ui/main.qml:139
 #, kde-format
 msgid "Show battery percentage in the status bar."
 msgstr "Εμφάνιση του ποσοστού της μπαταρίας στη γραμμή κατάστασης."
 
-#: ui/main.qml:130
+#: ui/main.qml:153
 #, kde-format
 msgid "Status Bar Size"
 msgstr "Μέγεθος γραμμής κατάστασης"
 
-#: ui/main.qml:131
+#: ui/main.qml:154
 #, kde-format
 msgid "Size of the top panel (needs restart)."
 msgstr "Μέγεθος του επάνω πίνακα (απαιτεί επανεκκίνηση)."
 
-#: ui/main.qml:134
+#: ui/main.qml:157
 #, kde-format
 msgctxt "Status bar height"
 msgid "Tiny"
 msgstr "Ελάχιστο"
 
-#: ui/main.qml:135
+#: ui/main.qml:158
 #, kde-format
 msgctxt "Status bar height"
 msgid "Small"
 msgstr "Μικρό"
 
-#: ui/main.qml:136
+#: ui/main.qml:159
 #, kde-format
 msgctxt "Status bar height"
 msgid "Normal"
 msgstr "Κανονικό"
 
-#: ui/main.qml:137
+#: ui/main.qml:160
 #, kde-format
 msgctxt "Status bar height"
 msgid "Large"
 msgstr "Μεγάλο"
 
-#: ui/main.qml:138
+#: ui/main.qml:161
 #, kde-format
 msgctxt "Status bar height"
 msgid "Very Large"
 msgstr "Πολύ μεγάλο"
 
-#: ui/main.qml:154
+#: ui/main.qml:177
 #, kde-format
 msgid "Action Drawer"
 msgstr "Συρτάρι ενεργειών"
 
-#: ui/main.qml:160
+#: ui/main.qml:183
 #, kde-format
 msgctxt "Pinned action drawer mode"
 msgid "Pinned Mode"
 msgstr "Καρφιτσωμένο"
 
-#: ui/main.qml:161
+#: ui/main.qml:184
 #, kde-format
 msgctxt "Expanded action drawer mode"
 msgid "Expanded Mode"
 msgstr "Αναπτυγμένο"
 
-#: ui/main.qml:165 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
+#: ui/main.qml:188 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
 #, kde-format
 msgid "Quick Settings"
 msgstr "Γρήγορες ρυθμίσεις"
 
-#: ui/main.qml:173
+#: ui/main.qml:196
 #, kde-format
 msgid "Top Left Drawer Mode"
 msgstr "Προβολή συρταριού από επάνω αριστερά"
 
-#: ui/main.qml:174
+#: ui/main.qml:197
 #, kde-format
 msgid "Mode when opening from the top left."
 msgstr "Τρόπος εμφάνισης όταν ανοίγει από επάνω αριστερά."
 
-#: ui/main.qml:195
+#: ui/main.qml:218
 #, kde-format
 msgid "Top Right Drawer Mode"
 msgstr "Προβολή συρταριού από επάνω δεξιά"
 
-#: ui/main.qml:196
+#: ui/main.qml:219
 #, kde-format
 msgid "Mode when opening from the top right."
 msgstr "Τρόπος εμφάνισης όταν ανοίγει από επάνω δεξιά."
 
-#: ui/main.qml:215
+#: ui/main.qml:238
 #, kde-format
 msgctxt "@title:group, shortcuts available from lock screen"
 msgid "Lock Screen Shortcuts"
 msgstr "Συντομεύσεις οθόνης κλειδώματος"
 
-#: ui/main.qml:220
+#: ui/main.qml:243
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
 msgstr "Καμία"
 
-#: ui/main.qml:221
+#: ui/main.qml:244
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Flashlight"
 msgstr "Φακός"
 
-#: ui/main.qml:222
+#: ui/main.qml:245
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Camera"
 msgstr "Κάμερα"
 
-#: ui/main.qml:226
+#: ui/main.qml:249
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Left button"
 msgstr "Αριστερό κουμπί"
 
-#: ui/main.qml:248
+#: ui/main.qml:271
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Right button"
@@ -287,7 +315,19 @@ msgstr "Πόσο θα διαρκούν οι δονήσεις του κελύφο
 msgid "Reset to default duration"
 msgstr "Επαναφορά προεπιλεγμένης διάρκειας"
 
-#: ui/VibrationForm.qml:65
+#: ui/VibrationForm.qml:69
+#, fuzzy, kde-format
+#| msgid "Vibration duration (ms)"
+msgid "Notification Vibrations"
+msgstr "Διάρκεια δόνησης (ms)"
+
+#: ui/VibrationForm.qml:70
+#, fuzzy, kde-format
+#| msgid "Whether to have vibrations enabled in the shell."
+msgid "Whether to vibrate when a notification is shown."
+msgstr "Αν θα είναι ενεργές οι δονήσεις του κελύφους."
+
+#: ui/VibrationForm.qml:81
 #, kde-format
 msgid ""
 "Keyboard vibrations are controlled separately in the keyboard settings "

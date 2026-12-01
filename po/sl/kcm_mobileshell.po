@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 13:44+0000\n"
+"POT-Creation-Date: 2026-11-30 04:33+0000\n"
 "PO-Revision-Date: 2026-11-11 07:34+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -77,144 +77,173 @@ msgstr "Potrdi zaprtje vseh"
 msgid "Require confirmation before closing all apps in the task switcher."
 msgstr "Zahteva potrditev pred zaprtjem vseh aplikacij v preklopniku opravil."
 
-#: ui/main.qml:95
+#: ui/main.qml:97
+#, fuzzy, kde-format
+#| msgid "Task Switcher"
+msgid "Task Switcher Layout"
+msgstr "Preklopnik opravil"
+
+#: ui/main.qml:98
+#, kde-format
+msgid "How open apps are arranged in the task switcher."
+msgstr ""
+
+#: ui/main.qml:101
+#, kde-format
+msgctxt "Task switcher layout"
+msgid "Automatic"
+msgstr ""
+
+#: ui/main.qml:102
+#, kde-format
+msgctxt "Task switcher layout, a single row of apps"
+msgid "Carousel"
+msgstr ""
+
+#: ui/main.qml:103
+#, kde-format
+msgctxt "Task switcher layout, multiple rows of apps"
+msgid "Grid"
+msgstr ""
+
+#: ui/main.qml:118
 #, kde-format
 msgid "Status Bar"
 msgstr "Vrstica stanja"
 
-#: ui/main.qml:101
+#: ui/main.qml:124
 #, kde-format
 msgid "Date in status bar"
 msgstr "Datum v vrstici stanja"
 
-#: ui/main.qml:102
+#: ui/main.qml:125
 #, kde-format
 msgid "If on, date will be shown next to the clock in the status bar."
 msgstr "Če je vklopljeno, bo datum prikazan poleg ure v vrstici stanja."
 
-#: ui/main.qml:115
+#: ui/main.qml:138
 #, kde-format
 msgid "Battery Percentage"
 msgstr "Odstotek baterije"
 
-#: ui/main.qml:116
+#: ui/main.qml:139
 #, kde-format
 msgid "Show battery percentage in the status bar."
 msgstr "Prikazuj odstotek baterije v vrstici stanja."
 
-#: ui/main.qml:130
+#: ui/main.qml:153
 #, kde-format
 msgid "Status Bar Size"
 msgstr "Velikost vrstice stanja"
 
-#: ui/main.qml:131
+#: ui/main.qml:154
 #, kde-format
 msgid "Size of the top panel (needs restart)."
 msgstr "Velikost vrhnje plošče (potreben ponovni zagon)"
 
-#: ui/main.qml:134
+#: ui/main.qml:157
 #, kde-format
 msgctxt "Status bar height"
 msgid "Tiny"
 msgstr "Majcena"
 
-#: ui/main.qml:135
+#: ui/main.qml:158
 #, kde-format
 msgctxt "Status bar height"
 msgid "Small"
 msgstr "Majhna"
 
-#: ui/main.qml:136
+#: ui/main.qml:159
 #, kde-format
 msgctxt "Status bar height"
 msgid "Normal"
 msgstr "Normalna"
 
-#: ui/main.qml:137
+#: ui/main.qml:160
 #, kde-format
 msgctxt "Status bar height"
 msgid "Large"
 msgstr "Velika"
 
-#: ui/main.qml:138
+#: ui/main.qml:161
 #, kde-format
 msgctxt "Status bar height"
 msgid "Very Large"
 msgstr "Zelo velika"
 
-#: ui/main.qml:154
+#: ui/main.qml:177
 #, kde-format
 msgid "Action Drawer"
 msgstr "Predal aktivnosti"
 
-#: ui/main.qml:160
+#: ui/main.qml:183
 #, kde-format
 msgctxt "Pinned action drawer mode"
 msgid "Pinned Mode"
 msgstr "Pripeti način"
 
-#: ui/main.qml:161
+#: ui/main.qml:184
 #, kde-format
 msgctxt "Expanded action drawer mode"
 msgid "Expanded Mode"
 msgstr "Razširjeni način"
 
-#: ui/main.qml:165 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
+#: ui/main.qml:188 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
 #, kde-format
 msgid "Quick Settings"
 msgstr "Hitre nastavitve"
 
-#: ui/main.qml:173
+#: ui/main.qml:196
 #, kde-format
 msgid "Top Left Drawer Mode"
 msgstr "Način zgornjega levega predala"
 
-#: ui/main.qml:174
+#: ui/main.qml:197
 #, kde-format
 msgid "Mode when opening from the top left."
 msgstr "Način z odpiranjem zgoraj levo."
 
-#: ui/main.qml:195
+#: ui/main.qml:218
 #, kde-format
 msgid "Top Right Drawer Mode"
 msgstr "Način zgornjega desnega predala"
 
-#: ui/main.qml:196
+#: ui/main.qml:219
 #, kde-format
 msgid "Mode when opening from the top right."
 msgstr "Način z odpiranjem zgoraj desno."
 
-#: ui/main.qml:215
+#: ui/main.qml:238
 #, kde-format
 msgctxt "@title:group, shortcuts available from lock screen"
 msgid "Lock Screen Shortcuts"
 msgstr "Bližnjice pri zaklenjenem zaslonu"
 
-#: ui/main.qml:220
+#: ui/main.qml:243
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
 msgstr "Nobena"
 
-#: ui/main.qml:221
+#: ui/main.qml:244
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Flashlight"
 msgstr "Svetilka"
 
-#: ui/main.qml:222
+#: ui/main.qml:245
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Camera"
 msgstr "Kamera"
 
-#: ui/main.qml:226
+#: ui/main.qml:249
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Left button"
 msgstr "Levi gumb"
 
-#: ui/main.qml:248
+#: ui/main.qml:271
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Right button"
@@ -278,7 +307,19 @@ msgstr "Kako dolgo naj trajajo vibracije v shellu."
 msgid "Reset to default duration"
 msgstr "Ponastavi na privzeto trajanje"
 
-#: ui/VibrationForm.qml:65
+#: ui/VibrationForm.qml:69
+#, fuzzy, kde-format
+#| msgid "Vibration duration (ms)"
+msgid "Notification Vibrations"
+msgstr "Trajanje vibracij (ms)"
+
+#: ui/VibrationForm.qml:70
+#, fuzzy, kde-format
+#| msgid "Whether to hide the navigation panel."
+msgid "Whether to vibrate when a notification is shown."
+msgstr "Ali naj se skrije krmilna plošča."
+
+#: ui/VibrationForm.qml:81
 #, kde-format
 msgid ""
 "Keyboard vibrations are controlled separately in the keyboard settings "
@@ -311,9 +352,6 @@ msgstr ""
 #~ msgid "Gesture-only Mode"
 #~ msgstr "Način samo prepoznavanja gest"
 
-#~ msgid "Whether to hide the navigation panel."
-#~ msgstr "Ali naj se skrije krmilna plošča."
-
 #~ msgid "Always show keyboard toggle"
 #~ msgstr "Vedno kaži preklop tipkovnice"
 
@@ -339,9 +377,6 @@ msgstr ""
 #~ msgctxt "High intensity"
 #~ msgid "High"
 #~ msgstr "Visoko"
-
-#~ msgid "Task Switcher"
-#~ msgstr "Preklopnik opravil"
 
 #~ msgid "Show Application Previews"
 #~ msgstr "Prikaži predogled aplikacij"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 13:44+0000\n"
+"POT-Creation-Date: 2026-11-30 04:33+0000\n"
 "PO-Revision-Date: 2026-11-11 09:37-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -79,144 +79,172 @@ msgstr ""
 "Exigir confirmação antes de fechar todos os aplicativos no alternador de "
 "tarefas."
 
-#: ui/main.qml:95
+#: ui/main.qml:97
+#, kde-format
+msgid "Task Switcher Layout"
+msgstr ""
+
+#: ui/main.qml:98
+#, kde-format
+msgid "How open apps are arranged in the task switcher."
+msgstr ""
+
+#: ui/main.qml:101
+#, kde-format
+msgctxt "Task switcher layout"
+msgid "Automatic"
+msgstr ""
+
+#: ui/main.qml:102
+#, kde-format
+msgctxt "Task switcher layout, a single row of apps"
+msgid "Carousel"
+msgstr ""
+
+#: ui/main.qml:103
+#, kde-format
+msgctxt "Task switcher layout, multiple rows of apps"
+msgid "Grid"
+msgstr ""
+
+#: ui/main.qml:118
 #, kde-format
 msgid "Status Bar"
 msgstr "Barra de status"
 
-#: ui/main.qml:101
+#: ui/main.qml:124
 #, kde-format
 msgid "Date in status bar"
 msgstr "Data na barra de status"
 
-#: ui/main.qml:102
+#: ui/main.qml:125
 #, kde-format
 msgid "If on, date will be shown next to the clock in the status bar."
 msgstr "Se ativado, a data será exibida ao lado do relógio na barra de status."
 
-#: ui/main.qml:115
+#: ui/main.qml:138
 #, kde-format
 msgid "Battery Percentage"
 msgstr "Percentual de bateria"
 
-#: ui/main.qml:116
+#: ui/main.qml:139
 #, kde-format
 msgid "Show battery percentage in the status bar."
 msgstr "Mostra o percentual de bateria disponível na barra de status."
 
-#: ui/main.qml:130
+#: ui/main.qml:153
 #, kde-format
 msgid "Status Bar Size"
 msgstr "Tamanho da barra de status"
 
-#: ui/main.qml:131
+#: ui/main.qml:154
 #, kde-format
 msgid "Size of the top panel (needs restart)."
 msgstr "Tamanho do painel superior (precisa reiniciar)."
 
-#: ui/main.qml:134
+#: ui/main.qml:157
 #, kde-format
 msgctxt "Status bar height"
 msgid "Tiny"
 msgstr "Minúsculo"
 
-#: ui/main.qml:135
+#: ui/main.qml:158
 #, kde-format
 msgctxt "Status bar height"
 msgid "Small"
 msgstr "Pequeno"
 
-#: ui/main.qml:136
+#: ui/main.qml:159
 #, kde-format
 msgctxt "Status bar height"
 msgid "Normal"
 msgstr "Normal"
 
-#: ui/main.qml:137
+#: ui/main.qml:160
 #, kde-format
 msgctxt "Status bar height"
 msgid "Large"
 msgstr "Grande"
 
-#: ui/main.qml:138
+#: ui/main.qml:161
 #, kde-format
 msgctxt "Status bar height"
 msgid "Very Large"
 msgstr "Muito grande"
 
-#: ui/main.qml:154
+#: ui/main.qml:177
 #, kde-format
 msgid "Action Drawer"
 msgstr "Gaveta de ação"
 
-#: ui/main.qml:160
+#: ui/main.qml:183
 #, kde-format
 msgctxt "Pinned action drawer mode"
 msgid "Pinned Mode"
 msgstr "Modo fixado"
 
-#: ui/main.qml:161
+#: ui/main.qml:184
 #, kde-format
 msgctxt "Expanded action drawer mode"
 msgid "Expanded Mode"
 msgstr "Modo expandido"
 
-#: ui/main.qml:165 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
+#: ui/main.qml:188 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
 #, kde-format
 msgid "Quick Settings"
 msgstr "Configurações rápidas"
 
-#: ui/main.qml:173
+#: ui/main.qml:196
 #, kde-format
 msgid "Top Left Drawer Mode"
 msgstr "Modo de gaveta superior esquerda"
 
-#: ui/main.qml:174
+#: ui/main.qml:197
 #, kde-format
 msgid "Mode when opening from the top left."
 msgstr "Modo ao abrir a partir do canto superior esquerdo."
 
-#: ui/main.qml:195
+#: ui/main.qml:218
 #, kde-format
 msgid "Top Right Drawer Mode"
 msgstr "Modo de gaveta superior direita"
 
-#: ui/main.qml:196
+#: ui/main.qml:219
 #, kde-format
 msgid "Mode when opening from the top right."
 msgstr "Modo ao abrir a partir do canto superior direito."
 
-#: ui/main.qml:215
+#: ui/main.qml:238
 #, kde-format
 msgctxt "@title:group, shortcuts available from lock screen"
 msgid "Lock Screen Shortcuts"
 msgstr "Atalhos de bloqueio de tela"
 
-#: ui/main.qml:220
+#: ui/main.qml:243
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
 msgstr "Nenhum"
 
-#: ui/main.qml:221
+#: ui/main.qml:244
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Flashlight"
 msgstr "Lanterna"
 
-#: ui/main.qml:222
+#: ui/main.qml:245
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Camera"
 msgstr "Câmera"
 
-#: ui/main.qml:226
+#: ui/main.qml:249
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Left button"
 msgstr "Botão esquerdo"
 
-#: ui/main.qml:248
+#: ui/main.qml:271
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Right button"
@@ -281,7 +309,19 @@ msgstr "Qual deve ser a duração das vibrações do shell."
 msgid "Reset to default duration"
 msgstr "Redefinir para a duração padrão"
 
-#: ui/VibrationForm.qml:65
+#: ui/VibrationForm.qml:69
+#, fuzzy, kde-format
+#| msgid "Vibration duration (ms)"
+msgid "Notification Vibrations"
+msgstr "Duração da vibração (ms)"
+
+#: ui/VibrationForm.qml:70
+#, fuzzy, kde-format
+#| msgid "Whether to hide the navigation panel."
+msgid "Whether to vibrate when a notification is shown."
+msgstr "Se o painel de navegação será oculto."
+
+#: ui/VibrationForm.qml:81
 #, kde-format
 msgid ""
 "Keyboard vibrations are controlled separately in the keyboard settings "
@@ -314,9 +354,6 @@ msgstr ""
 
 #~ msgid "Gesture-only Mode"
 #~ msgstr "Modo somente gestos"
-
-#~ msgid "Whether to hide the navigation panel."
-#~ msgstr "Se o painel de navegação será oculto."
 
 #~ msgid "Always show keyboard toggle"
 #~ msgstr "Alternar o sempre exibir teclado"
