@@ -154,11 +154,12 @@ Window {
                 anchors.leftMargin: Kirigami.Units.smallSpacing * 2
                 anchors.rightMargin: Kirigami.Units.smallSpacing
 
-                property int volumePercent: PreferredDevice.sink.volume / PulseAudio.NormalVolume * 100.0
+                property int volumePercent: PreferredDevice.sink ? PreferredDevice.sink.volume / PulseAudio.NormalVolume * 100.0 : 0
 
                 PlasmaComponents.ToolButton {
-                    icon.name: !PreferredDevice.sink || (PreferredDevice.sink.muted ? "audio-volume-muted" : MobileShell.AudioInfo.icon)
-                    text: !PreferredDevice.sink || (PreferredDevice.sink.muted ? i18n("Unmute") : i18n("Mute"))
+                    enabled: !!PreferredDevice.sink
+                    icon.name: !PreferredDevice.sink || PreferredDevice.sink.muted ? "audio-volume-muted" : MobileShell.AudioInfo.icon
+                    text: !PreferredDevice.sink || PreferredDevice.sink.muted ? i18n("Unmute") : i18n("Mute")
                     display: Controls.AbstractButton.IconOnly
                     Layout.alignment: Qt.AlignVCenter
                     Layout.preferredWidth: Kirigami.Units.iconSizes.medium
@@ -167,7 +168,9 @@ Window {
 
                     onClicked: {
                         hideTimer.restart();
-                        PreferredDevice.sink.muted = !PreferredDevice.sink.muted;
+                        if (PreferredDevice.sink) {
+                            PreferredDevice.sink.muted = !PreferredDevice.sink.muted;
+                        }
                     }
                 }
 
@@ -183,12 +186,15 @@ Window {
                     stepSize: to / (to / PulseAudio.NormalVolume * 100.0)
 
                     volumeObject: PreferredDevice.sink
-                    muted: PreferredDevice.sink.muted
-                    value: PreferredDevice.sink.volume
+                    enabled: !!PreferredDevice.sink
+                    muted: !PreferredDevice.sink || PreferredDevice.sink.muted
+                    value: PreferredDevice.sink ? PreferredDevice.sink.volume : 0
 
                     onMoved: {
-                        PreferredDevice.sink.volume = value;
-                        PreferredDevice.sink.muted = value === 0;
+                        if (PreferredDevice.sink) {
+                            PreferredDevice.sink.volume = value;
+                            PreferredDevice.sink.muted = value === 0;
+                        }
                     }
                     onPressedChanged: {
                         if (pressed) {
@@ -199,7 +205,7 @@ Window {
                             // Otherwise it might be that the slider is at v10
                             // whereas PA rejected the volume change and is
                             // still at v15 (e.g.).
-                            value = Qt.binding(() => PreferredDevice.sink.volume);
+                            value = Qt.binding(() => PreferredDevice.sink ? PreferredDevice.sink.volume : 0);
                             hideTimer.restart();
                         }
                     }
