@@ -223,7 +223,7 @@ Window {
                                 }
                                 PlasmaComponents.Label {
                                     text: i18n("Open audio settings")
-                                    anchors.verticalCenter: parent.verticalCenter
+                                    Layout.alignment: Qt.AlignVCenter
                                 }
                             }
                         }
