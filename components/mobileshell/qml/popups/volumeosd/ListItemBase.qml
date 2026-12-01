@@ -166,7 +166,7 @@ Controls.AbstractButton {
                     visible: model.HasVolume !== false // Devices always have volume but Streams don't necessarily
                     enabled: model.VolumeWritable
                     muted: model.Muted
-                    volumeObject: model.PulseObject
+                    volumeObject: model.PulseObject instanceof VolumeObject ? model.PulseObject : null
                     activeFocusOnTab: false // access from delegate
 
                     value: to, model.Volume
