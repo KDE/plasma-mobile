@@ -22,8 +22,8 @@
 
 WallpaperPlugin::WallpaperPlugin(QObject *parent)
     : QObject{parent}
-    , m_homescreenConfig{new QQmlPropertyMap{this}}
-    , m_lockscreenConfig{new QQmlPropertyMap{this}}
+    , m_homescreenConfig{QQmlPropertyMap::create(this)}
+    , m_lockscreenConfig{QQmlPropertyMap::create(this)}
     , m_homescreenConfigFile{KSharedConfig::openConfig("plasma-org.kde.plasma.mobileshell-appletsrc")}
     , m_lockscreenConfigFile{KSharedConfig::openConfig("kscreenlockerrc")}
 {
@@ -242,7 +242,7 @@ QCoro::Task<void> WallpaperPlugin::loadHomescreenSettings()
     if (m_homescreenConfig) {
         m_homescreenConfig->deleteLater();
     }
-    m_homescreenConfig = new QQmlPropertyMap{this};
+    m_homescreenConfig = QQmlPropertyMap::create(this);
 
     for (const auto &key : map.keys()) {
         if (key != QStringLiteral("wallpaperPlugin")) {
