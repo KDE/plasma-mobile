@@ -4,6 +4,7 @@
 #include "raiselockscreen.h"
 #include "utils.h"
 
+#include <QFuture>
 #include <QQuickItem>
 #include <QWaylandClientExtensionTemplate>
 #include <qpa/qplatformwindow_p.h>
@@ -27,16 +28,6 @@ RaiseLockscreen::RaiseLockscreen(QObject *parent)
     : QObject{parent}
     , m_implementation(std::make_unique<WaylandAboveLockscreen>())
 {
-    QObject::connect(KWaylandExtras::self(), &KWaylandExtras::xdgActivationTokenArrived, this, [this](int serial, const QString &token) {
-        if (!m_window || serial != m_serial) {
-            return;
-        }
-
-        qCDebug(LOGGING_CATEGORY) << "XDG activation token arrived, activating window:" << m_window;
-        // Activate window over lockscreen once we have activation token
-        KWindowSystem::setCurrentXdgActivationToken(token);
-        KWindowSystem::activateWindow(m_window);
-    });
 }
 
 RaiseLockscreen::~RaiseLockscreen()
@@ -136,5 +127,15 @@ void RaiseLockscreen::raiseOverlay()
     m_serial = KWaylandExtras::lastInputSerial(m_window);
 
     qCDebug(LOGGING_CATEGORY) << "Attempting to raise overlay: " << m_window << m_initialized;
-    KWaylandExtras::requestXdgActivationToken(m_window, m_serial, QStringLiteral("org.kde.plasmashell.desktop"));
+    KWaylandExtras::xdgActivationToken(m_window, m_serial, QStringLiteral("org.kde.plasmashell.desktop"))
+        .then(this, [this, serial = m_serial](const QString &token) {
+            if (!m_window || serial != m_serial) {
+                return;
+            }
+
+            qCDebug(LOGGING_CATEGORY) << "XDG activation token arrived, activating window:" << m_window;
+            // Activate window over lockscreen once we have activation token
+            KWindowSystem::setCurrentXdgActivationToken(token);
+            KWindowSystem::activateWindow(m_window);
+        });
 }
