@@ -23,7 +23,7 @@ class RecordUtil : public QObject
 public:
     RecordUtil(QObject *parent = nullptr);
 
-    Q_INVOKABLE bool startRecording(int nodeId);
+    Q_INVOKABLE bool startRecording(quint64 objectSerial);
     Q_INVOKABLE void stopRecording();
 
     QString quickSettingText() const;

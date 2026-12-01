@@ -23,7 +23,7 @@ QS.QuickSetting {
             RecordUtil.stopRecording();
             waylandItem.outputName = '';
         } else {
-            // Start recording only when waylandItem's nodeId updates
+            // Start recording only when waylandItem's objectSerial arrives
             waylandItem.startRecordingRequest = true;
             waylandItem.outputName = Screen.name;
         }
@@ -33,9 +33,9 @@ QS.QuickSetting {
         id: waylandItem
         property bool startRecordingRequest: false
 
-        onNodeIdChanged: {
+        onObjectSerialChanged: {
             if (startRecordingRequest) {
-                let status = RecordUtil.startRecording(waylandItem.nodeId);
+                let status = RecordUtil.startRecording(waylandItem.objectSerial);
                 if (status) {
                     MobileShellState.ShellDBusClient.closeActionDrawer();
                 } else {

@@ -21,7 +21,7 @@ RecordUtil::RecordUtil(QObject *parent)
     updateQuickSettingStatus();
 }
 
-bool RecordUtil::startRecording(int nodeId)
+bool RecordUtil::startRecording(quint64 objectSerial)
 {
     if (!m_pipeWireRecord) {
         createPipeWireRecord();
@@ -57,10 +57,11 @@ bool RecordUtil::startRecording(int nodeId)
         return false;
     }
 
-    m_pipeWireRecord->setNodeId(nodeId);
+    m_pipeWireRecord->setObjectSerial(objectSerial);
     m_pipeWireRecord->start();
 
-    qDebug() << "Started recording screen with nodeId" << nodeId << "to file" << m_pipeWireRecord->output() << videoLocation("screen-recording.webm");
+    qDebug() << "Started recording screen with object serial" << objectSerial << "to file" << m_pipeWireRecord->output()
+             << videoLocation("screen-recording.webm");
     return true;
 }
 
