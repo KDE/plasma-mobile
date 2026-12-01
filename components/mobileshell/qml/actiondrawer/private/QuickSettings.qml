@@ -104,7 +104,7 @@ Item {
                     text: modelData.text
                     status: modelData.status
                     icon: modelData.icon
-                    enabled: modelData.enabled
+                    toggleEnabled: modelData.enabled
                     settingsCommand: modelData.settingsCommand
                     toggleFunction: modelData.toggle
 
@@ -169,7 +169,7 @@ Item {
                                     text: modelData.text
                                     status: modelData.status
                                     icon: modelData.icon
-                                    enabled: modelData.enabled
+                                    toggleEnabled: modelData.enabled
                                     settingsCommand: modelData.settingsCommand
                                     toggleFunction: modelData.toggle
 

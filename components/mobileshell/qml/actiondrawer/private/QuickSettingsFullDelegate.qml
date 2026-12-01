@@ -45,9 +45,9 @@ QuickSettingsDelegate {
             radius: Kirigami.Units.cornerRadius
             border.pixelAligned: false
             border.width: 1
-            border.color: root.enabled ? root.enabledButtonBorderColor : root.disabledButtonBorderColor
+            border.color: root.toggleEnabled ? root.enabledButtonBorderColor : root.disabledButtonBorderColor
             color: {
-                if (root.enabled) {
+                if (root.toggleEnabled) {
                     return mouseArea.pressed ? root.enabledButtonPressedColor : root.enabledButtonColor
                 } else {
                     return mouseArea.pressed ? root.disabledButtonPressedColor : root.disabledButtonColor

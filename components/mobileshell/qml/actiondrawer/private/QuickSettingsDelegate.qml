@@ -25,7 +25,7 @@ MobileShell.BaseItem {
     required property string text
     required property string status
     required property string icon
-    required property bool enabled
+    required property bool toggleEnabled
     required property string settingsCommand
     required property var toggleFunction
 
@@ -34,7 +34,7 @@ MobileShell.BaseItem {
     // set by children
     property var iconItem
 
-    readonly property string statusText: root.status ? root.status : (root.enabled ? i18nc("@info:status quick setting is on", "On") : i18nc("@info:status quick setting is off", "Off"))
+    readonly property string statusText: root.status ? root.status : (root.toggleEnabled ? i18nc("@info:status quick setting is on", "On") : i18nc("@info:status quick setting is off", "Off"))
 
     Accessible.role: Accessible.Button
     Accessible.name: root.text
