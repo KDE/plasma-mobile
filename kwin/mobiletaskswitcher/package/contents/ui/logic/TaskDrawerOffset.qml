@@ -89,7 +89,7 @@ QtObject {
 
     // Set the value, animated unless immediately. By default it speeds up and slows down,
     // except when the task drawer comes into view from the home screen or from out of view.
-    function set(newValue: real, immediately = false, newEasing = ((!navigator.onHomeScreen || (newValue != 0)) && (value != appValue)) ? Easing.InOutQuart : Easing.OutQuart): void {
+    function set(newValue, immediately = false, newEasing = ((!navigator.onHomeScreen || (newValue != 0)) && (value != appValue)) ? Easing.InOutQuart : Easing.OutQuart): void {
         if (value == newValue && immediately) {
             // change it anyway, so that a running animation towards the value stops
             value = newValue + 1;
