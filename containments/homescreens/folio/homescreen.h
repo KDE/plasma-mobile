@@ -33,6 +33,7 @@ class HomeScreen : public Plasma::Containment
 {
     Q_OBJECT
     QML_ELEMENT
+    QML_UNCREATABLE("HomeScreen is created by Plasma")
 
     Q_PROPERTY(FolioSettings *FolioSettings READ folioSettings CONSTANT)
     Q_PROPERTY(HomeScreenState *HomeScreenState READ homeScreenState CONSTANT)
