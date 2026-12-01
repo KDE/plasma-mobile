@@ -45,7 +45,8 @@ void TaskFilterModel::setWindowModel(TaskModel *taskModel)
 
 void TaskFilterModel::refresh()
 {
-    invalidateFilter();
+    beginFilterChange();
+    endFilterChange(Direction::Rows);
     sort(0);
 }
 
@@ -68,9 +69,10 @@ void TaskFilterModel::setScreenName(const QString &screen)
 {
     LogicalOutput *output = workspace()->findOutput(screen);
     if (m_output != output) {
+        beginFilterChange();
         m_output = output;
         Q_EMIT screenNameChanged();
-        invalidateFilter();
+        endFilterChange(Direction::Rows);
     }
 }
 

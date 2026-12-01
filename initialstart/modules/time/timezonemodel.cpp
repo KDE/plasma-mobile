@@ -28,10 +28,11 @@ bool TimeZoneFilterProxy::filterAcceptsRow(int source_row, const QModelIndex &so
 
 void TimeZoneFilterProxy::setFilterString(const QString &filterString)
 {
+    beginFilterChange();
     m_filterString = filterString;
     m_stringMatcher.setPattern(filterString);
     Q_EMIT filterStringChanged();
-    invalidateFilter();
+    endFilterChange(Direction::Rows);
 }
 
 TimeZoneModel::TimeZoneModel(QObject *parent)
