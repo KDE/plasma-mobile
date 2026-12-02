@@ -1,15 +1,14 @@
 // SPDX-FileCopyrightText: 2023 Devin Lin <devin@kde.org>
 // SPDX-License-Identifier: GPL-2.0-or-later
 
-import QtCore
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import QtQuick.Layouts 1.15
 
 import org.kde.kirigami as Kirigami
+import org.kde.plasma.wallpapers.image as Wallpaper
 
 import org.kde.plasma.mobileinitialstart.initialstart
-import org.kde.plasma.mobileinitialstart.prepare 1.0 as Prepare
 
 Item {
     id: root
@@ -41,26 +40,17 @@ Item {
         id: backgroundImage
         anchors.fill: parent
 
-        readonly property bool isLandscape: width >= height
-
-        source: {
-            // Default wallpaper background
-            // Needs to be in-sync with breeze/wallpapers/Next/contents/images
-            const imgFile = isLandscape ? '5120x2880.png' : '1440x2960.png';
-            const lightWallpaperFolder = 'wallpapers/Next/contents/images/';
-            const darkWallpaperFolder = 'wallpapers/Next/contents/images_dark/';
-
-            const wallpaperUrl = StandardPaths.locate(
-                StandardPaths.GenericDataLocation,
-                (Prepare.PrepareUtil.usingDarkTheme ? darkWallpaperFolder : lightWallpaperFolder) + imgFile
-            );
-
-            if (!wallpaperUrl) {
-                return StandardPaths.locate(StandardPaths.GenericDataLocation, lightWallpaperFolder + imgFile);
-            }
-            return wallpaperUrl;
-        }
+        source: wallpaper.modelImage
         fillMode: Image.PreserveAspectCrop
+
+        Wallpaper.MediaProxy {
+            id: wallpaper
+            // An empty source resolves the selected look-and-feel's default wallpaper.
+            source: ""
+            targetSize: Qt.size(backgroundImage.width * Screen.devicePixelRatio, backgroundImage.height * Screen.devicePixelRatio)
+            // Color-scheme changes update modelImage without emitting modelImageChanged.
+            onColorSchemeChanged: backgroundImage.source = Qt.binding(() => wallpaper.modelImage)
+        }
 
         opacity: 0
 
