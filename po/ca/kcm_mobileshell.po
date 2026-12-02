@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 04:33+0000\n"
-"PO-Revision-Date: 2026-11-11 09:45+0100\n"
+"PO-Revision-Date: 2026-12-01 09:14+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -85,30 +85,30 @@ msgstr ""
 #: ui/main.qml:97
 #, kde-format
 msgid "Task Switcher Layout"
-msgstr ""
+msgstr "Disposició del commutador de tasques"
 
 #: ui/main.qml:98
 #, kde-format
 msgid "How open apps are arranged in the task switcher."
-msgstr ""
+msgstr "Com s'organitzen les aplicacions obertes al commutador de tasques."
 
 #: ui/main.qml:101
 #, kde-format
 msgctxt "Task switcher layout"
 msgid "Automatic"
-msgstr ""
+msgstr "Automàtica"
 
 #: ui/main.qml:102
 #, kde-format
 msgctxt "Task switcher layout, a single row of apps"
 msgid "Carousel"
-msgstr ""
+msgstr "Carrusel"
 
 #: ui/main.qml:103
 #, kde-format
 msgctxt "Task switcher layout, multiple rows of apps"
 msgid "Grid"
-msgstr ""
+msgstr "Quadrícula"
 
 #: ui/main.qml:118
 #, kde-format
@@ -316,16 +316,14 @@ msgid "Reset to default duration"
 msgstr "Restableix a la durada predeterminada"
 
 #: ui/VibrationForm.qml:69
-#, fuzzy, kde-format
-#| msgid "Vibration duration (ms)"
+#, kde-format
 msgid "Notification Vibrations"
-msgstr "Durada de la vibració (ms)"
+msgstr "Vibració de les notificacions"
 
 #: ui/VibrationForm.qml:70
-#, fuzzy, kde-format
-#| msgid "Whether to hide the navigation panel."
+#, kde-format
 msgid "Whether to vibrate when a notification is shown."
-msgstr "Si s'ha d'ocultar el plafó de navegació."
+msgstr "Si vibrarà quan es mostra una notificació."
 
 #: ui/VibrationForm.qml:81
 #, kde-format

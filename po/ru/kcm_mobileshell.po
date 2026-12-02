@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 04:33+0000\n"
-"PO-Revision-Date: 2026-11-11 07:46+0200\n"
+"PO-Revision-Date: 2026-12-01 07:48+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -81,33 +81,32 @@ msgstr ""
 "переключения задач."
 
 #: ui/main.qml:97
-#, fuzzy, kde-format
-#| msgid "Task Switcher"
+#, kde-format
 msgid "Task Switcher Layout"
-msgstr "Переключение окон"
+msgstr "Расположение в режиме переключения задач"
 
 #: ui/main.qml:98
 #, kde-format
 msgid "How open apps are arranged in the task switcher."
-msgstr ""
+msgstr "Как расположены открытые приложения в режиме переключения задач."
 
 #: ui/main.qml:101
 #, kde-format
 msgctxt "Task switcher layout"
 msgid "Automatic"
-msgstr ""
+msgstr "Автоматически"
 
 #: ui/main.qml:102
 #, kde-format
 msgctxt "Task switcher layout, a single row of apps"
 msgid "Carousel"
-msgstr ""
+msgstr "Карусель"
 
 #: ui/main.qml:103
 #, kde-format
 msgctxt "Task switcher layout, multiple rows of apps"
 msgid "Grid"
-msgstr ""
+msgstr "Сетка"
 
 #: ui/main.qml:118
 #, kde-format
@@ -313,16 +312,14 @@ msgid "Reset to default duration"
 msgstr "Восстановить длительность по умолчанию"
 
 #: ui/VibrationForm.qml:69
-#, fuzzy, kde-format
-#| msgid "Vibration duration (ms)"
+#, kde-format
 msgid "Notification Vibrations"
-msgstr "Длительность вибрации (мс)"
+msgstr "Виброотклик уведомлений"
 
 #: ui/VibrationForm.qml:70
-#, fuzzy, kde-format
-#| msgid "Whether to hide the navigation panel."
+#, kde-format
 msgid "Whether to vibrate when a notification is shown."
-msgstr "Скрытие панели навигации."
+msgstr "Включение виброотклика при появлении уведомления."
 
 #: ui/VibrationForm.qml:81
 #, kde-format

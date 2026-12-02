@@ -304,16 +304,14 @@ msgid "Reset to default duration"
 msgstr "重置为默认时长"
 
 #: ui/VibrationForm.qml:69
-#, fuzzy, kde-format
-#| msgid "Vibration duration (ms)"
+#, kde-format
 msgid "Notification Vibrations"
-msgstr "振动持续时间 (毫秒)"
+msgstr ""
 
 #: ui/VibrationForm.qml:70
-#, fuzzy, kde-format
-#| msgid "Whether to have vibrations enabled in the shell."
+#, kde-format
 msgid "Whether to vibrate when a notification is shown."
-msgstr "是否在外壳程序中启用振动。"
+msgstr ""
 
 #: ui/VibrationForm.qml:81
 #, kde-format

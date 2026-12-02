@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 04:33+0000\n"
-"PO-Revision-Date: 2026-11-13 02:43+0100\n"
+"PO-Revision-Date: 2026-12-01 06:14+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -79,33 +79,32 @@ msgstr ""
 "დადასტურების მოთხოვნა ამოცანების გადამრთველში არსებული ყველა აპის დახურვამდე."
 
 #: ui/main.qml:97
-#, fuzzy, kde-format
-#| msgid "Task Switcher"
+#, kde-format
 msgid "Task Switcher Layout"
-msgstr "ამოცანების გადამრთველი"
+msgstr "ამოცანების გადამრთველის განლაგება"
 
 #: ui/main.qml:98
 #, kde-format
 msgid "How open apps are arranged in the task switcher."
-msgstr ""
+msgstr "როგორაა აპები განლაგებული ამოცანების გადამრთველში."
 
 #: ui/main.qml:101
 #, kde-format
 msgctxt "Task switcher layout"
 msgid "Automatic"
-msgstr ""
+msgstr "ავტომატური"
 
 #: ui/main.qml:102
 #, kde-format
 msgctxt "Task switcher layout, a single row of apps"
 msgid "Carousel"
-msgstr ""
+msgstr "კარუსელი"
 
 #: ui/main.qml:103
 #, kde-format
 msgctxt "Task switcher layout, multiple rows of apps"
 msgid "Grid"
-msgstr ""
+msgstr "ბადე"
 
 #: ui/main.qml:118
 #, kde-format
@@ -311,16 +310,14 @@ msgid "Reset to default duration"
 msgstr "ჩამოყრა ნაგულისხმევ ხანგრძლივობაზე"
 
 #: ui/VibrationForm.qml:69
-#, fuzzy, kde-format
-#| msgid "Vibration duration (ms)"
+#, kde-format
 msgid "Notification Vibrations"
-msgstr "ვიბრაციის ხანგრძლივობა (მწმ)"
+msgstr "გაფრთხილების ვიბრაციები"
 
 #: ui/VibrationForm.qml:70
-#, fuzzy, kde-format
-#| msgid "Whether to hide the navigation panel."
+#, kde-format
 msgid "Whether to vibrate when a notification is shown."
-msgstr "ნავიგაციის პანელის დამალვის ჩართ/გამორთ."
+msgstr "უნდა მოხდეს თუ არა ვიბრაცია გაფრთხილების ჩვენებისას."
 
 #: ui/VibrationForm.qml:81
 #, kde-format

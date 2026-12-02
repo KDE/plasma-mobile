@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 04:33+0000\n"
-"PO-Revision-Date: 2026-11-23 17:59+0300\n"
+"PO-Revision-Date: 2026-12-01 17:04+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -80,30 +80,30 @@ msgstr ""
 #: ui/main.qml:97
 #, kde-format
 msgid "Task Switcher Layout"
-msgstr ""
+msgstr "Görev Değiştiricisi Yerleşimi"
 
 #: ui/main.qml:98
 #, kde-format
 msgid "How open apps are arranged in the task switcher."
-msgstr ""
+msgstr "Görev değiştiricisinde, açık uygulamaların nasıl organize edildiği"
 
 #: ui/main.qml:101
 #, kde-format
 msgctxt "Task switcher layout"
 msgid "Automatic"
-msgstr ""
+msgstr "Otomatik"
 
 #: ui/main.qml:102
 #, kde-format
 msgctxt "Task switcher layout, a single row of apps"
 msgid "Carousel"
-msgstr ""
+msgstr "Atlıkarınca"
 
 #: ui/main.qml:103
 #, kde-format
 msgctxt "Task switcher layout, multiple rows of apps"
 msgid "Grid"
-msgstr ""
+msgstr "Izgara"
 
 #: ui/main.qml:118
 #, kde-format
@@ -308,16 +308,14 @@ msgid "Reset to default duration"
 msgstr "Varsayılan süreye sıfırla"
 
 #: ui/VibrationForm.qml:69
-#, fuzzy, kde-format
-#| msgid "Vibration duration (ms)"
+#, kde-format
 msgid "Notification Vibrations"
-msgstr "Titreşim süresi (ms)"
+msgstr "Bildirim titreşimleri"
 
 #: ui/VibrationForm.qml:70
-#, fuzzy, kde-format
-#| msgid "Whether to hide the navigation panel."
+#, kde-format
 msgid "Whether to vibrate when a notification is shown."
-msgstr "Dolaşım panelinin gizlenip gizlenmeyeceği."
+msgstr "Bir bildirim geldiğinde aygıtın titreyip titremeyeceği."
 
 #: ui/VibrationForm.qml:81
 #, kde-format

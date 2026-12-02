@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcm_mobileshell\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 04:33+0000\n"
-"PO-Revision-Date: 2026-11-11 11:43+0100\n"
+"PO-Revision-Date: 2026-12-01 22:22+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -86,30 +86,30 @@ msgstr ""
 #: ui/main.qml:97
 #, kde-format
 msgid "Task Switcher Layout"
-msgstr ""
+msgstr "Diseño del selector de tareas"
 
 #: ui/main.qml:98
 #, kde-format
 msgid "How open apps are arranged in the task switcher."
-msgstr ""
+msgstr "Cómo se organizan las aplicaciones abiertas en el selector de tareas."
 
 #: ui/main.qml:101
 #, kde-format
 msgctxt "Task switcher layout"
 msgid "Automatic"
-msgstr ""
+msgstr "Automático"
 
 #: ui/main.qml:102
 #, kde-format
 msgctxt "Task switcher layout, a single row of apps"
 msgid "Carousel"
-msgstr ""
+msgstr "Carrusel"
 
 #: ui/main.qml:103
 #, kde-format
 msgctxt "Task switcher layout, multiple rows of apps"
 msgid "Grid"
-msgstr ""
+msgstr "Cuadrícula"
 
 #: ui/main.qml:118
 #, kde-format
@@ -317,17 +317,14 @@ msgid "Reset to default duration"
 msgstr "Restablecer a la duración predeterminada"
 
 #: ui/VibrationForm.qml:69
-#, fuzzy, kde-format
-#| msgid "Vibration duration (ms)"
+#, kde-format
 msgid "Notification Vibrations"
-msgstr "Duración de la vibración (ms)"
+msgstr "Vibración de notificación"
 
 #: ui/VibrationForm.qml:70
-#, fuzzy, kde-format
-#| msgid "Whether to have vibrations enabled in the shell."
+#, kde-format
 msgid "Whether to vibrate when a notification is shown."
-msgstr ""
-"Controla si se deben activar las vibraciones en el intérprete de órdenes."
+msgstr "Indica si se debe vibrar cuando se muestra una notificación."
 
 #: ui/VibrationForm.qml:81
 #, kde-format
