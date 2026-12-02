@@ -212,6 +212,8 @@ Item {
             onPasswordRequested: flickable.goToOpenPosition()
 
             scrollLock: flickable.openFactor > 0.2
+            // Don't let the hidden content take touches meant for the keypad
+            enabled: !scrollLock
             z: scrollLock ? -1 : 0
 
             anchors.fill: parent
