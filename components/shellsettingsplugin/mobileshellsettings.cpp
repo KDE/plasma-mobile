@@ -163,7 +163,7 @@ void MobileShellSettings::setShowBatteryPercentage(bool showBatteryPercentage)
 bool MobileShellSettings::navigationPanelEnabled() const
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
-    return group.readEntry("navigationPanelEnabled", true);
+    return group.readEntry("navigationPanelEnabled", false);
 }
 
 void MobileShellSettings::setNavigationPanelEnabled(bool navigationPanelEnabled)
