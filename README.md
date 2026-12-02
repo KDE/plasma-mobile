@@ -65,6 +65,34 @@ QT_QPA_PLATFORM=wayland dbus-run-session kwin_wayland --xwayland "plasmashell -p
 
 See [/devices/README.md](/devices/README.md) for more details on setting device specific configuration (ex. notches, screen curves).
 
+### Distribution look-and-feel
+
+Plasma Mobile's environment manager selects `org.kde.breeze.mobile` by default.
+Distributions can select their own installed look-and-feel package in `/etc/xdg/plasmamobilerc`:
+
+```ini
+[General]
+lookAndFeelPackage=org.postmarketos.mobile
+```
+
+Users can override this distribution default in their own `plasmamobilerc` configuration file.
+
+Plasma Mobile uses the same `org.kde.image` wallpaper plugin as Plasma Desktop.
+
+When no explicit wallpaper is configured, the image plugin resolves the default wallpaper from the active look-and-feel package's `contents/defaults` file:
+
+```ini
+[Wallpaper]
+Image=postmarketos
+```
+
+`Image` is the directory name of an installed wallpaper package, such as `postmarketos` for `/usr/share/wallpapers/postmarketos/`, not an image path or a `file://` URL.
+Wallpaper packages are located through the standard data search paths, including user and system data directories.
+The wallpaper package contains its `metadata.json` at the package root and its images under `contents/images/`.
+It can also provide dark variants under `contents/images_dark/`.
+
+Changing the look-and-feel default does not replace an explicitly configured wallpaper from the user.
+
 ---
 
 <img src="https://invent.kde.org/plasma/plasma-mobile/-/wikis/uploads/19a607bb68faa76bbc9f888e33a3aa9a/konqi-calling.png" width=200px>

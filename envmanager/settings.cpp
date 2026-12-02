@@ -97,9 +97,19 @@ void Settings::applyMobileConfiguration()
     {
         setOptionsImmutable(false, MOBILE_KDEGLOBALS_FILE, KDEGLOBALS_SETTINGS);
 
+        // Read distribution defaults as well as user overrides without changing
+        // the non-cascading config used to save and restore session settings.
+        const auto mobileConfig = KSharedConfig::openConfig(CONFIG_FILE);
+        const auto generalGroup = mobileConfig->group(u"General"_s);
+        const auto lookAndFeelPackage = generalGroup.readEntry("lookAndFeelPackage", QString());
+        auto kdeglobalsSettings = KDEGLOBALS_SETTINGS;
+        if (!lookAndFeelPackage.isEmpty()) {
+            kdeglobalsSettings[u"KDE"_s][u"LookAndFeelPackage"_s] = lookAndFeelPackage;
+        }
+
         auto kdeglobals = KSharedConfig::openConfig(MOBILE_KDEGLOBALS_FILE, KConfig::SimpleConfig);
         writeKeys(MOBILE_KDEGLOBALS_FILE, kdeglobals, KDEGLOBALS_DEFAULT_SETTINGS); // only write, don't make immutable
-        writeKeys(MOBILE_KDEGLOBALS_FILE, kdeglobals, KDEGLOBALS_SETTINGS);
+        writeKeys(MOBILE_KDEGLOBALS_FILE, kdeglobals, kdeglobalsSettings);
         kdeglobals->sync();
 
         setOptionsImmutable(true, MOBILE_KDEGLOBALS_FILE, KDEGLOBALS_SETTINGS);
