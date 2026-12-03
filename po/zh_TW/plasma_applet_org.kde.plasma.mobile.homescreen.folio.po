@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-12 00:54+0000\n"
-"PO-Revision-Date: 2026-09-16 23:41+0900\n"
+"PO-Revision-Date: 2026-12-02 18:10+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #: applicationlistmodel.cpp:177
 #, kde-format
@@ -96,7 +96,7 @@ msgstr "移除"
 #: qml/FavouritesBar.qml:239 qml/FolderView.qml:407 qml/HomeScreenPage.qml:341
 #, kde-format
 msgid "App info"
-msgstr ""
+msgstr "應用程式資訊"
 
 #: qml/HomeScreenPage.qml:487
 #, kde-format
