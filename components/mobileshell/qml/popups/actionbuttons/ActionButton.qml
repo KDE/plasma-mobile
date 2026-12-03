@@ -48,7 +48,7 @@ Window {
         hideButton.restart();
     }
 
-    LayerShell.Window.scope: "overlay"
+    LayerShell.Window.scope: "utility"
     LayerShell.Window.margins.top: margins
     LayerShell.Window.margins.bottom: margins
     LayerShell.Window.margins.left: margins

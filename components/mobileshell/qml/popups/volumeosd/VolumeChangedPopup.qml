@@ -29,7 +29,7 @@ Window {
 
     visible: false
 
-    LayerShell.Window.scope: "overlay"
+    LayerShell.Window.scope: "utility"
     LayerShell.Window.anchors: LayerShell.Window.AnchorTop
     LayerShell.Window.layer: LayerShell.Window.LayerOverlay
     LayerShell.Window.exclusionZone: -1

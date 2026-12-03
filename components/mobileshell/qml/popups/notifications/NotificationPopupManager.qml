@@ -27,6 +27,7 @@ Window {
     visible: false
     color: isPopupDrawerOpen && visible ? backgroundColor : "transparent"
 
+    LayerShell.Window.scope: "utility"
     LayerShell.Window.anchors: LayerShell.Window.AnchorTop | LayerShell.Window.AnchorHorizontalCenter
     LayerShell.Window.layer: LayerShell.Window.LayerOverlay
     LayerShell.Window.exclusionZone: -1
