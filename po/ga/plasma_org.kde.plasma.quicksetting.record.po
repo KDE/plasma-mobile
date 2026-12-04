@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-03 01:52+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Irish Gaelic <kde-i18n-doc@kde.org>\n"
@@ -23,45 +23,45 @@ msgstr ""
 msgid "No encoders available for recording"
 msgstr ""
 
-#: recordutil.cpp:77
+#: recordutil.cpp:78
 #, kde-format
 msgid "New Screen Recording"
 msgstr ""
 
-#: recordutil.cpp:77
+#: recordutil.cpp:78
 #, kde-format
 msgid "New Screen Recording saved in %1"
 msgstr ""
 
-#: recordutil.cpp:124
+#: recordutil.cpp:125
 #, kde-format
 msgctxt "@action:button"
 msgid "Record Screen"
 msgstr ""
 
-#: recordutil.cpp:133
+#: recordutil.cpp:134
 #, kde-format
 msgctxt "@info:status"
 msgid "Recording…"
 msgstr ""
 
-#: recordutil.cpp:136
+#: recordutil.cpp:137
 #, kde-format
 msgctxt "@info:status"
 msgid "Writing…"
 msgstr ""
 
-#: recordutil.cpp:149
+#: recordutil.cpp:150
 #, kde-format
 msgid "Tap to start recording"
 msgstr ""
 
-#: recordutil.cpp:159
+#: recordutil.cpp:160
 #, kde-format
 msgid "Screen is being captured…"
 msgstr ""
 
-#: recordutil.cpp:162
+#: recordutil.cpp:163
 #, kde-format
 msgid "Please wait…"
 msgstr ""

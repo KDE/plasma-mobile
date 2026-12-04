@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-03 01:52+0000\n"
 "PO-Revision-Date: 2026-11-21 17:32+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -24,45 +24,45 @@ msgstr ""
 msgid "No encoders available for recording"
 msgstr "Δεν υπάρχει διαθέσιμος κωδικοποιητής για την εγγραφή"
 
-#: recordutil.cpp:77
+#: recordutil.cpp:78
 #, kde-format
 msgid "New Screen Recording"
 msgstr "Νέα εγγραφή οθόνης"
 
-#: recordutil.cpp:77
+#: recordutil.cpp:78
 #, kde-format
 msgid "New Screen Recording saved in %1"
 msgstr "Η νέα εγγραφή οθόνης αποθηκεύτηκε στο %1"
 
-#: recordutil.cpp:124
+#: recordutil.cpp:125
 #, kde-format
 msgctxt "@action:button"
 msgid "Record Screen"
 msgstr "Εγγραφή οθόνης"
 
-#: recordutil.cpp:133
+#: recordutil.cpp:134
 #, kde-format
 msgctxt "@info:status"
 msgid "Recording…"
 msgstr "Γίνεται εγγραφή…"
 
-#: recordutil.cpp:136
+#: recordutil.cpp:137
 #, kde-format
 msgctxt "@info:status"
 msgid "Writing…"
 msgstr "Γίνεται αποθήκευση…"
 
-#: recordutil.cpp:149
+#: recordutil.cpp:150
 #, kde-format
 msgid "Tap to start recording"
 msgstr "Αγγίξτε για να ξεκινήσει η εγγραφή"
 
-#: recordutil.cpp:159
+#: recordutil.cpp:160
 #, kde-format
 msgid "Screen is being captured…"
 msgstr "Γίνεται καταγραφή της οθόνης…"
 
-#: recordutil.cpp:162
+#: recordutil.cpp:163
 #, kde-format
 msgid "Please wait…"
 msgstr "Περιμένετε…"

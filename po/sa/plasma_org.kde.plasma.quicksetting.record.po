@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-03 01:52+0000\n"
 "PO-Revision-Date: 2024-12-13 19:10+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -22,48 +22,48 @@ msgstr ""
 msgid "No encoders available for recording"
 msgstr ""
 
-#: recordutil.cpp:77
+#: recordutil.cpp:78
 #, kde-format
 msgid "New Screen Recording"
 msgstr "नवीन स्क्रीन रिकॉर्डिंग"
 
-#: recordutil.cpp:77
+#: recordutil.cpp:78
 #, kde-format
 msgid "New Screen Recording saved in %1"
 msgstr "नूतनं Screen Recording %1 मध्ये रक्षितम्"
 
-#: recordutil.cpp:124
+#: recordutil.cpp:125
 #, fuzzy, kde-format
 #| msgid "Record Screen"
 msgctxt "@action:button"
 msgid "Record Screen"
 msgstr "रिकार्ड स्क्रीन"
 
-#: recordutil.cpp:133
+#: recordutil.cpp:134
 #, fuzzy, kde-format
 #| msgid "Recording…"
 msgctxt "@info:status"
 msgid "Recording…"
 msgstr "रिकार्डिङ्ग..."
 
-#: recordutil.cpp:136
+#: recordutil.cpp:137
 #, fuzzy, kde-format
 #| msgid "Writing…"
 msgctxt "@info:status"
 msgid "Writing…"
 msgstr "लेखन…"
 
-#: recordutil.cpp:149
+#: recordutil.cpp:150
 #, kde-format
 msgid "Tap to start recording"
 msgstr "रिकार्डिङ्ग् आरभ्य ट्याप् कुर्वन्तु"
 
-#: recordutil.cpp:159
+#: recordutil.cpp:160
 #, kde-format
 msgid "Screen is being captured…"
 msgstr "स्क्रीनः गृहीतः भवति..."
 
-#: recordutil.cpp:162
+#: recordutil.cpp:163
 #, kde-format
 msgid "Please wait…"
 msgstr "कृपया प्रतीक्ष्यताम्..."

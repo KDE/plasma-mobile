@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 04:33+0000\n"
-"PO-Revision-Date: 2026-11-11 20:51+0400\n"
+"PO-Revision-Date: 2026-12-03 10:19+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -78,33 +78,32 @@ msgid "Require confirmation before closing all apps in the task switcher."
 msgstr "اطلب التأكيد قبل إغلاق كل التطبيقات في مبدّل المهام."
 
 #: ui/main.qml:97
-#, fuzzy, kde-format
-#| msgid "Task Switcher"
+#, kde-format
 msgid "Task Switcher Layout"
-msgstr "مبدّل المهام"
+msgstr "تخطيط مبدّل المهام"
 
 #: ui/main.qml:98
 #, kde-format
 msgid "How open apps are arranged in the task switcher."
-msgstr ""
+msgstr "كيفية ترتيب التطبيقات المفتوحة في أداة التبديل بين المهام."
 
 #: ui/main.qml:101
 #, kde-format
 msgctxt "Task switcher layout"
 msgid "Automatic"
-msgstr ""
+msgstr "آليًّا"
 
 #: ui/main.qml:102
 #, kde-format
 msgctxt "Task switcher layout, a single row of apps"
 msgid "Carousel"
-msgstr ""
+msgstr "دوامة"
 
 #: ui/main.qml:103
 #, kde-format
 msgctxt "Task switcher layout, multiple rows of apps"
 msgid "Grid"
-msgstr ""
+msgstr "شبكة"
 
 #: ui/main.qml:118
 #, kde-format
@@ -308,16 +307,14 @@ msgid "Reset to default duration"
 msgstr "صفّر إلى المدة المبدئية"
 
 #: ui/VibrationForm.qml:69
-#, fuzzy, kde-format
-#| msgid "Vibration duration (ms)"
+#, kde-format
 msgid "Notification Vibrations"
-msgstr "مدة الاهتزاز (م ث)"
+msgstr "اهتزاز الإشعارات"
 
 #: ui/VibrationForm.qml:70
-#, fuzzy, kde-format
-#| msgid "Whether to hide the navigation panel."
+#, kde-format
 msgid "Whether to vibrate when a notification is shown."
-msgstr "ما إذا كنت تريد إخفاء لوحة التنقل أم لا."
+msgstr "ما إذا كان الجهاز سيهتز عند ظهور إشعار أم لا."
 
 #: ui/VibrationForm.qml:81
 #, kde-format

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-03 01:52+0000\n"
 "PO-Revision-Date: 2025-09-30 21:37+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -22,45 +22,45 @@ msgstr ""
 msgid "No encoders available for recording"
 msgstr "沒有錄製可用的編碼器"
 
-#: recordutil.cpp:77
+#: recordutil.cpp:78
 #, kde-format
 msgid "New Screen Recording"
 msgstr "新的螢幕錄製"
 
-#: recordutil.cpp:77
+#: recordutil.cpp:78
 #, kde-format
 msgid "New Screen Recording saved in %1"
 msgstr "新的螢幕錄製已儲存於 %1"
 
-#: recordutil.cpp:124
+#: recordutil.cpp:125
 #, kde-format
 msgctxt "@action:button"
 msgid "Record Screen"
 msgstr "錄製螢幕"
 
-#: recordutil.cpp:133
+#: recordutil.cpp:134
 #, kde-format
 msgctxt "@info:status"
 msgid "Recording…"
 msgstr "錄製中…"
 
-#: recordutil.cpp:136
+#: recordutil.cpp:137
 #, kde-format
 msgctxt "@info:status"
 msgid "Writing…"
 msgstr "寫入中…"
 
-#: recordutil.cpp:149
+#: recordutil.cpp:150
 #, kde-format
 msgid "Tap to start recording"
 msgstr "輕點以開始錄製"
 
-#: recordutil.cpp:159
+#: recordutil.cpp:160
 #, kde-format
 msgid "Screen is being captured…"
 msgstr "螢幕正被擷取…"
 
-#: recordutil.cpp:162
+#: recordutil.cpp:163
 #, kde-format
 msgid "Please wait…"
 msgstr "請稍候…"
