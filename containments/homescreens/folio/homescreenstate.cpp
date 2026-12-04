@@ -155,7 +155,10 @@ void HomeScreenState::init()
         calculateFolderGridLength();
     });
 
-    connect(m_homeScreen->folioSettings(), &FolioSettings::delegateIconSizeChanged, this, &HomeScreenState::calculateFolderGridLength);
+    connect(m_homeScreen->folioSettings(), &FolioSettings::delegateIconSizeChanged, this, [this]() {
+        calculatePageContentWidth();
+        calculateFolderGridLength();
+    });
 
     connect(this, &HomeScreenState::viewWidthChanged, this, [this]() {
         Q_EMIT favouritesBarLocationChanged();
@@ -371,7 +374,9 @@ qreal HomeScreenState::pageContentWidth() const
 
 void HomeScreenState::calculatePageContentWidth()
 {
-    const qreal pageContentWidth = std::round(m_pageWidth * 0.95); // 0.05 on both sides
+    const int columns = pageColumns();
+    const qreal iconSize = m_homeScreen->folioSettings()->delegateIconSize();
+    const qreal pageContentWidth = std::round(columns * (m_pageWidth + iconSize) / (columns + 1));
 
     if (m_pageContentWidth != pageContentWidth) {
         m_pageContentWidth = pageContentWidth;
