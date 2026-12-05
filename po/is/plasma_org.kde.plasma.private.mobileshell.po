@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 00:47+0000\n"
+"POT-Creation-Date: 2026-12-04 05:26+0000\n"
 "PO-Revision-Date: 2025-12-04 09:31+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -137,17 +137,17 @@ msgstr "%1: %2"
 msgid "Stream name not found"
 msgstr "Heiti streymis fannst ekki"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:161
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:162
 #, kde-format
 msgid "Unmute"
 msgstr "Afþagga"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:161
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:162
 #, kde-format
 msgid "Mute"
 msgstr "Þagga"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:210
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:216
 #, kde-format
 msgid "configure audio streams"
 msgstr "grunnstilla hljóðstreymi"

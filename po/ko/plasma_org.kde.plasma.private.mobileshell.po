@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 00:47+0000\n"
+"POT-Creation-Date: 2026-12-04 05:26+0000\n"
 "PO-Revision-Date: 2026-09-28 23:57+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -135,17 +135,17 @@ msgstr "%1: %2"
 msgid "Stream name not found"
 msgstr "스트림 이름을 찾을 수 없음"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:161
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:162
 #, kde-format
 msgid "Unmute"
 msgstr "음소거 해제"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:161
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:162
 #, kde-format
 msgid "Mute"
 msgstr "음소거"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:210
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:216
 #, kde-format
 msgid "configure audio streams"
 msgstr "오디오 스트림 설정"

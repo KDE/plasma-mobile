@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_org.kde.plasma.private.mobileshell\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 00:47+0000\n"
+"POT-Creation-Date: 2026-12-04 05:26+0000\n"
 "PO-Revision-Date: 2026-08-02 00:32+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -137,17 +137,17 @@ msgstr "%1: %2"
 msgid "Stream name not found"
 msgstr "Nombre de emisión no encontrado"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:161
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:162
 #, kde-format
 msgid "Unmute"
 msgstr "Reanudar el sonido"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:161
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:162
 #, kde-format
 msgid "Mute"
 msgstr "Silenciar"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:210
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:216
 #, kde-format
 msgid "configure audio streams"
 msgstr "Configurar emisiones de sonido"

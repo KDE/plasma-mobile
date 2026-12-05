@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 00:47+0000\n"
+"POT-Creation-Date: 2026-12-04 05:26+0000\n"
 "PO-Revision-Date: 2026-08-10 14:45+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -136,17 +136,17 @@ msgstr "%1: %2"
 msgid "Stream name not found"
 msgstr "اسم الدفق غير موجود"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:161
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:162
 #, kde-format
 msgid "Unmute"
 msgstr "ألغ الكتم"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:161
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:162
 #, kde-format
 msgid "Mute"
 msgstr "اكتم"
 
-#: qml/popups/volumeosd/VolumeChangedPopup.qml:210
+#: qml/popups/volumeosd/VolumeChangedPopup.qml:216
 #, kde-format
 msgid "configure audio streams"
 msgstr "اضبط تدفقات الصوت"
