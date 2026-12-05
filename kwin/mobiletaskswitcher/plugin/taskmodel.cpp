@@ -82,13 +82,12 @@ void TaskModel::handleWindowRemoved(Window *window)
 
 QHash<int, QByteArray> TaskModel::roleNames() const
 {
-    return {
-        {Qt::DisplayRole, QByteArrayLiteral("display")},
-        {WindowRole, QByteArrayLiteral("window")},
-        {OutputRole, QByteArrayLiteral("output")},
-        {DesktopRole, QByteArrayLiteral("desktop")},
-        {ActivityRole, QByteArrayLiteral("activity")},
-    };
+    return {{Qt::DisplayRole, QByteArrayLiteral("display")},
+            {WindowRole, QByteArrayLiteral("window")},
+            {OutputRole, QByteArrayLiteral("output")},
+            {DesktopRole, QByteArrayLiteral("desktop")},
+            {ActivityRole, QByteArrayLiteral("activity")},
+            {AppStreamIdRole, QByteArrayLiteral("appStreamId")}};
 }
 
 QVariant TaskModel::data(const QModelIndex &index, int role) const
@@ -111,6 +110,10 @@ QVariant TaskModel::data(const QModelIndex &index, int role) const
         return window->activities();
     case LastActivatedRole:
         return lastActivated;
+    case AppStreamIdRole:
+        // There is no good way to fetch the appstream id from a .desktop but according to the specification the
+        // id and the file name should be the same. We also already do this in folio anyway.
+        return window->desktopFileName() + ".desktop";
     default:
         return QVariant();
     }

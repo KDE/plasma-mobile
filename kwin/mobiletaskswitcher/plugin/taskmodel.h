@@ -27,7 +27,8 @@ public:
         OutputRole,
         DesktopRole,
         ActivityRole,
-        LastActivatedRole
+        LastActivatedRole,
+        AppStreamIdRole
     };
 
     explicit TaskModel(QObject *parent = nullptr);

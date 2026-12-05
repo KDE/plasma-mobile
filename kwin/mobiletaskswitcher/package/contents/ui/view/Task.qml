@@ -12,6 +12,7 @@ import org.kde.kirigami as Kirigami
 import org.kde.plasma.components 3.0 as PlasmaComponents
 import org.kde.kwin 3.0 as KWinComponents
 import org.kde.plasma.private.mobileshell.shellsettingsplugin as ShellSettings
+import org.kde.plasma.private.mobileshell as MobileShell
 import "../logic"
 
 Item {
@@ -22,6 +23,7 @@ Item {
     readonly property TaskSwitcherController controller: taskSwitcher.controller
 
     required property QtObject window
+    required property string appStreamId
 
     required property var model
 
@@ -190,10 +192,10 @@ Item {
                 PlasmaComponents.ToolButton {
                     Layout.alignment: Qt.AlignVCenter
                     z: 99
-                    icon.name: "window-close"
+                    icon.name: "overflow-menu-symbolic"
                     icon.width: Kirigami.Units.iconSizes.smallMedium
                     icon.height: Kirigami.Units.iconSizes.smallMedium
-                    onClicked: delegate.closeApp()
+                    onClicked: appMenu.open()
                 }
             }
 
@@ -240,6 +242,30 @@ Item {
                         color: Qt.rgba(0, 0, 0, delegate.darken)
                     }
                 }
+            }
+        }
+    }
+
+    PlasmaComponents.Menu {
+        id: appMenu
+        modal: true // prevent presses outside the menu from doing anything beside closing this menu
+
+        // Place menu in the inside of the top right corner of the appView
+        y: appView.y + Kirigami.Units.smallSpacing
+        x: appView.x + appView.width - width - Kirigami.Units.smallSpacing
+
+        PlasmaComponents.MenuItem {
+            icon.name: "window-close-symbolic"
+            text: i18n("Close")
+            onClicked: delegate.closeApp()
+        }
+
+        PlasmaComponents.MenuItem {
+            icon.name: "info-symbolic"
+            text: i18n("App Info")
+            onClicked: {
+                MobileShell.ShellUtil.showAppInfo(delegate.appStreamId);
+                taskSwitcher.controller.hide();
             }
         }
     }
