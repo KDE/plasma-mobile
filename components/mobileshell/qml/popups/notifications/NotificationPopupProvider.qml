@@ -11,6 +11,7 @@ import org.kde.plasma.private.mobileshell as MobileShell
 import org.kde.plasma.private.mobileshell.shellsettingsplugin as ShellSettings
 import org.kde.plasma.private.mobileshell.hapticsplugin as HapticsPlugin
 import org.kde.plasma.private.mobileshell.powerstateplugin as PowerStatePlugin
+import org.kde.plasma.private.mobileshell.dpmsplugin as DPMS
 
 import org.kde.notificationmanager as NotificationManager
 import org.kde.plasma.clock
@@ -70,6 +71,10 @@ QtObject {
         }
     }
 
+    property DPMS.DPMSUtil __dpms: DPMS.DPMSUtil {
+        id: dpms
+    }
+
     // Alert (sound hint + vibration) when new notification popups appear
     property QtObject __popupAlerts: Connections {
         target: notificationProvider.popupNotificationsModel
@@ -111,6 +116,9 @@ QtObject {
 
         // Plays the sound hint for notifications that don't play their own sound (ex. non-KNotification apps)
         model.playSoundHint(idx);
+
+        // turn the display on for notification visibility on the lockscreen
+        __dpms.turnDpmsOn();
 
         if (!ShellSettings.Settings.notificationVibrationsEnabled) {
             return;
