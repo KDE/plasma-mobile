@@ -10,6 +10,7 @@ import QtQuick.Layouts
 import org.kde.plasma.private.mobileshell as MobileShell
 import org.kde.plasma.private.mobileshell.shellsettingsplugin as ShellSettings
 import org.kde.plasma.private.mobileshell.hapticsplugin as HapticsPlugin
+import org.kde.plasma.private.mobileshell.powerstateplugin as PowerStatePlugin
 
 import org.kde.notificationmanager as NotificationManager
 import org.kde.plasma.clock
@@ -59,6 +60,13 @@ QtObject {
             }
 
             return urgencies;
+        }
+    }
+
+    // play a vibration to notify when the device is plugged in
+    property QtObject __powerStateUtil: PowerStatePlugin.PowerStateUtil {
+        onDevicePluggedIn: {
+            HapticsPlugin.VibrationManager.vibratePattern([[1.0, 100]]);
         }
     }
 

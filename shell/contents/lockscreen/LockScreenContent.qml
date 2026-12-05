@@ -10,6 +10,7 @@ import org.kde.plasma.workspace.keyboardlayout 1.0
 import org.kde.notificationmanager as Notifications
 import org.kde.plasma.private.mobileshell as MobileShell
 import org.kde.plasma.private.mobileshell.shellsettingsplugin as ShellSettings
+import org.kde.plasma.private.mobileshell.powerstateplugin as PowerStatePlugin
 
 Item {
     id: root
@@ -24,15 +25,70 @@ Item {
 
     property bool scrollLock: false
 
+    property real chargingIndicatorAnimationValue: 0
+
     readonly property string flashlightText: i18n("Flashlight")
     readonly property string cameraText: i18n("Camera")
 
     signal passwordRequested()
+    signal wakeUpScreenRequested()
+
+    function showChargingIndicator() {
+        if (chargingIndicatorSequence.running) {
+            return;
+        }
+
+        chargingIndicatorSequence.start();
+    }
+
+
+    function resetChargingIndicator() {
+        chargingIndicatorSequence.stop();
+        chargingIndicatorAnimationValue = 0;
+    }
+
+    // charging indicator animation sequence
+    SequentialAnimation {
+        id: chargingIndicatorSequence
+        running: false
+
+        ScriptAction {
+            script: root.wakeUpScreenRequested()
+        }
+
+        NumberAnimation {
+            target: root
+            property: "chargingIndicatorAnimationValue"
+            to: 1
+            duration: Kirigami.Units.longDuration
+        }
+
+        PauseAnimation {
+            duration: 2500
+        }
+
+        NumberAnimation {
+            target: root
+            property: "chargingIndicatorAnimationValue"
+            to: 0
+            duration: Kirigami.Units.longDuration
+        }
+    }
+
+    // when device is plugged in, play charging indicator animation
+    PowerStatePlugin.PowerStateUtil {
+        id: powerStateUtil
+
+        onDevicePluggedIn: {
+            root.showChargingIndicator();
+        }
+    }
 
     // Vertical layout
     ColumnLayout {
         id: verticalLayout
         visible: root.isVertical
+        opacity: 1 - chargingIndicator.opacity
         spacing: 0
 
         anchors.topMargin: Kirigami.Units.gridUnit * 3.5
@@ -49,6 +105,7 @@ Item {
         id: horizontalLayout
         anchors.fill: parent
         visible: !root.isVertical
+        opacity: 1 - chargingIndicator.opacity
 
         ColumnLayout {
             id: leftLayout
@@ -169,5 +226,11 @@ Item {
 
             Layout.alignment: Qt.AlignVCenter
         }
+    }
+
+    ChargingIndicator {
+        id: chargingIndicator
+        anchors.fill: parent
+        opacity: root.chargingIndicatorAnimationValue
     }
 }

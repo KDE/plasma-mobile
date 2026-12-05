@@ -93,6 +93,7 @@ Item {
             if (screen.name === Screen.name) {
                 flickable.goToClosePosition();
                 lockScreenState.resetPassword();
+                lockScreenContent.resetChargingIndicator();
             }
         }
     }
@@ -144,6 +145,8 @@ Item {
             onOpenFactorChanged: {
                 if (flickable.openFactor < 0.1 && !flickable.movingUp) {
                     root.passwordBar.clear();
+                } else if (flickable.openFactor > 0.9 && flickable.movingUp) {
+                    lockScreenContent.resetChargingIndicator();
                 }
             }
 
@@ -214,6 +217,7 @@ Item {
             notificationsModel: root.notifModel
             onNotificationsShownChanged: root.notificationsShown = notificationsShown
             onPasswordRequested: flickable.goToOpenPosition()
+            onWakeUpScreenRequested: dpms.turnDpmsOn()
 
             scrollLock: flickable.openFactor > 0.2
             // Don't let the hidden content take touches meant for the keypad
