@@ -20,15 +20,15 @@ AbstractAppDrawerGrid {
     cellWidth: Math.floor(effectiveContentWidth / columns)
     cellHeight: Math.max(folio.FolioSettings.delegateIconSize + folio.HomeScreenState.pageDelegateLabelHeight + Kirigami.Units.gridUnit * 2, cellWidth * 0.75)
 
-    // separate margins for portrait mode as aesthetically it does not look great to have excessive padding when the screen height is larger then the width
-    readonly property real __portraitHorizontalMargin: Math.max(Kirigami.Units.largeSpacing, horizontalMargin * 0.25)
     // the space above the icon within the cell to be able to subtract it from the top margin to line the icons up at the top of the grid list view
     readonly property real __appDelegateTopMargin: (cellHeight - (folio.FolioSettings.delegateIconSize + folio.HomeScreenState.pageDelegateLabelSpacing + folio.HomeScreenState.pageDelegateLabelHeight)) * 0.5
+    // the margin value to make the visable gap between edge to icon the same as the icon to icon gap within the app grid
+    readonly property real __containerEdgeMargin: (width - columns * folio.FolioSettings.delegateIconSize) / (2 * (columns + 1))
 
     topMargin: containerTopMargin + Kirigami.Units.largeSpacing - __appDelegateTopMargin
     bottomMargin: containerBottomMargin
-    leftMargin: Screen.height > Screen.width ? __portraitHorizontalMargin : horizontalMargin
-    rightMargin: leftMargin
+    leftMargin: __containerEdgeMargin
+    rightMargin: __containerEdgeMargin
 
     // keyboard navigation for moving to the page on the right
     Keys.onRightPressed: (event) => {

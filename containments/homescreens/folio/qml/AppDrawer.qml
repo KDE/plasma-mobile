@@ -148,7 +148,7 @@ Item {
                     width: swipeContainer.width
                     height: swipeContainer.height
                     containerTopMargin: Math.round(Kirigami.Units.gridUnit * 2.5)
-                    containerBottomMargin: swipeContainer.anchors.bottomMargin
+                    containerBottomMargin: swipeContainer.anchors.bottomMargin + Kirigami.Units.gridUnit
 
                     model: Folio.ApplicationListSearchModel {
                         sourceModel: root.folio.ApplicationListModel
@@ -173,7 +173,7 @@ Item {
                     height: swipeContainer.height
                     x: swipeContainer.width
                     containerTopMargin: Math.round(Kirigami.Units.gridUnit * 2.5)
-                    containerBottomMargin: swipeContainer.anchors.bottomMargin
+                    containerBottomMargin: swipeContainer.anchors.bottomMargin + Kirigami.Units.gridUnit
 
                     model: root.folio.ApplicationListModel.categories.slice(1)
 
