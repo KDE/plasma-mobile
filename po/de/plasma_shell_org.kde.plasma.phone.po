@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org.kde.plasma.phone\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-22 00:52+0000\n"
+"POT-Creation-Date: 2026-12-05 12:53+0000\n"
 "PO-Revision-Date: 2026-09-02 18:38+0200\n"
 "Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -80,6 +80,11 @@ msgstr "Neue Module holen …"
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "Layout-Änderungen sind vom Systemverwalter deaktiviert worden"
 
+#: contents/lockscreen/ChargingIndicator.qml:73
+msgctxt "%1 is battery percentage"
+msgid "%1% Charged"
+msgstr ""
+
 #: contents/lockscreen/Keypad.qml:174
 msgid "Backspace"
 msgstr "Rücktaste"
@@ -88,11 +93,11 @@ msgstr "Rücktaste"
 msgid "Enter"
 msgstr "Eingabe"
 
-#: contents/lockscreen/LockScreenContent.qml:27
+#: contents/lockscreen/LockScreenContent.qml:30
 msgid "Flashlight"
 msgstr "Taschenlampe"
 
-#: contents/lockscreen/LockScreenContent.qml:28
+#: contents/lockscreen/LockScreenContent.qml:31
 msgid "Camera"
 msgstr "Kamera"
 

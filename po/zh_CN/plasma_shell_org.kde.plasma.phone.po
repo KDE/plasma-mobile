@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-22 00:52+0000\n"
+"POT-Creation-Date: 2026-12-05 12:53+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -77,6 +77,11 @@ msgstr "获取新插件…"
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "布局更改操作已被系统管理员限制使用"
 
+#: contents/lockscreen/ChargingIndicator.qml:73
+msgctxt "%1 is battery percentage"
+msgid "%1% Charged"
+msgstr ""
+
 #: contents/lockscreen/Keypad.qml:174
 msgid "Backspace"
 msgstr "退格键"
@@ -85,11 +90,11 @@ msgstr "退格键"
 msgid "Enter"
 msgstr "回车键"
 
-#: contents/lockscreen/LockScreenContent.qml:27
+#: contents/lockscreen/LockScreenContent.qml:30
 msgid "Flashlight"
 msgstr "手电筒"
 
-#: contents/lockscreen/LockScreenContent.qml:28
+#: contents/lockscreen/LockScreenContent.qml:31
 msgid "Camera"
 msgstr "相机"
 

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org.kde.plasma.phone\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-22 00:52+0000\n"
+"POT-Creation-Date: 2026-12-05 12:53+0000\n"
 "PO-Revision-Date: 2023-07-22 15:27+0200\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -77,6 +77,11 @@ msgstr "Získať nové doplnky..."
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "Zmeny rozloženia boli zakázané systémovým administrátorom"
 
+#: contents/lockscreen/ChargingIndicator.qml:73
+msgctxt "%1 is battery percentage"
+msgid "%1% Charged"
+msgstr ""
+
 #: contents/lockscreen/Keypad.qml:174
 msgid "Backspace"
 msgstr "Backspace"
@@ -85,11 +90,11 @@ msgstr "Backspace"
 msgid "Enter"
 msgstr "Enter"
 
-#: contents/lockscreen/LockScreenContent.qml:27
+#: contents/lockscreen/LockScreenContent.qml:30
 msgid "Flashlight"
 msgstr "Baterka"
 
-#: contents/lockscreen/LockScreenContent.qml:28
+#: contents/lockscreen/LockScreenContent.qml:31
 msgid "Camera"
 msgstr "Fotoaparát"
 

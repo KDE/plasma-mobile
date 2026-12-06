@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-22 00:52+0000\n"
+"POT-Creation-Date: 2026-12-05 12:53+0000\n"
 "PO-Revision-Date: 2026-08-02 19:44+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -80,6 +80,11 @@ msgstr "Hent nye tillegg …"
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "Utformingsendringar er låste av systemadministratoren"
 
+#: contents/lockscreen/ChargingIndicator.qml:73
+msgctxt "%1 is battery percentage"
+msgid "%1% Charged"
+msgstr ""
+
 #: contents/lockscreen/Keypad.qml:174
 msgid "Backspace"
 msgstr "Rettetast"
@@ -88,11 +93,11 @@ msgstr "Rettetast"
 msgid "Enter"
 msgstr "Enter"
 
-#: contents/lockscreen/LockScreenContent.qml:27
+#: contents/lockscreen/LockScreenContent.qml:30
 msgid "Flashlight"
 msgstr "Lommelykt"
 
-#: contents/lockscreen/LockScreenContent.qml:28
+#: contents/lockscreen/LockScreenContent.qml:31
 msgid "Camera"
 msgstr "Kamera"
 
