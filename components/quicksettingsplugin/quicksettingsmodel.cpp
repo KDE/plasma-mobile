@@ -13,42 +13,17 @@
 #include <QFileInfo>
 #include <QQmlContext>
 #include <QQmlEngine>
+#include <utility>
 
 QuickSettingsModel::QuickSettingsModel(QObject *parent)
     : QAbstractListModel{parent}
     , m_savedQuickSettings{new SavedQuickSettings{this}}
 {
-    // Listen to events to enabled quicksettings, and update accordingly
-    connect(m_savedQuickSettings->enabledQuickSettingsModel(), &SavedQuickSettingsModel::modelReset, this, [this]() {
-        loadQuickSettings();
-    });
-    connect(m_savedQuickSettings->enabledQuickSettingsModel(), &SavedQuickSettingsModel::rowsInserted, this, [this](const QModelIndex &, int first, int last) {
-        for (int i = first; i <= last; ++i) {
-            KPluginMetaData metaData = m_savedQuickSettings->enabledQuickSettingsModel()->takeRow(i);
-            loadQuickSetting(metaData, true);
-        }
-    });
-    connect(m_savedQuickSettings->enabledQuickSettingsModel(),
-            &SavedQuickSettingsModel::rowsAboutToBeRemoved,
-            this,
-            [this](const QModelIndex &, int first, int last) {
-                for (int i = first; i <= last; ++i) {
-                    KPluginMetaData metaData = m_savedQuickSettings->enabledQuickSettingsModel()->takeRow(i);
-                    auto index = m_quickSettingsMetaData.indexOf(metaData);
-                    removeQuickSetting(index);
-                }
-            });
-    connect(m_savedQuickSettings->enabledQuickSettingsModel(),
-            &SavedQuickSettingsModel::rowsMoved,
-            this,
-            [this](const QModelIndex &, int sourceStart, int sourceEnd, const QModelIndex &, int) {
-                for (int i = sourceStart; i <= sourceEnd; ++i) {
-                    KPluginMetaData metaData = m_savedQuickSettings->enabledQuickSettingsModel()->takeRow(i);
-                    auto index = m_quickSettingsMetaData.indexOf(metaData);
-                    removeQuickSetting(index);
-                    loadQuickSetting(metaData, true);
-                }
-            });
+    auto *enabledModel = m_savedQuickSettings->enabledQuickSettingsModel();
+    connect(enabledModel, &SavedQuickSettingsModel::modelReset, this, &QuickSettingsModel::loadQuickSettings);
+    connect(enabledModel, &SavedQuickSettingsModel::rowsInserted, this, &QuickSettingsModel::loadQuickSettings);
+    connect(enabledModel, &SavedQuickSettingsModel::rowsRemoved, this, &QuickSettingsModel::loadQuickSettings);
+    connect(enabledModel, &SavedQuickSettingsModel::rowsMoved, this, &QuickSettingsModel::loadQuickSettings);
 }
 
 void QuickSettingsModel::classBegin()
@@ -114,17 +89,16 @@ QuickSetting *QuickSettingsModel::loadQuickSettingComponent(KPluginMetaData meta
         return nullptr;
     }
 
-    auto createdSetting = qobject_cast<QuickSetting *>(object);
-    if (createdSetting && createdSetting->isAvailable()) {
-        // Connect availability signal
-        connect(createdSetting, &QuickSetting::availableChanged, this, [this, metaData, createdSetting]() {
-            availabilityChanged(metaData, createdSetting);
-        });
-        return createdSetting;
-    } else {
+    auto *createdSetting = qobject_cast<QuickSetting *>(object);
+    if (!createdSetting) {
         object->deleteLater();
         return nullptr;
     }
+
+    // Keep unavailable settings alive so they can appear when availability changes.
+    createdSetting->setParent(this);
+    connect(createdSetting, &QuickSetting::availableChanged, this, &QuickSettingsModel::updateVisibleQuickSettings);
+    return createdSetting;
 }
 
 void QuickSettingsModel::loadQuickSettings()
@@ -133,87 +107,44 @@ void QuickSettingsModel::loadQuickSettings()
         return;
     }
 
-    beginResetModel();
-
-    for (auto *quickSetting : m_quickSettings) {
-        quickSetting->deleteLater();
-    }
-    m_quickSettings.clear();
-    m_quickSettingsMetaData.clear();
-
-    // Loop through enabled quick settings and load them synchronously
+    auto previousSettings = std::exchange(m_loadedSettings, {});
     for (const auto &metaData : m_savedQuickSettings->enabledQuickSettingsModel()->list()) {
-        if (auto *setting = loadQuickSettingComponent(metaData)) {
-            m_quickSettings.append(setting);
-            m_quickSettingsMetaData.append(metaData);
+        const auto id = metaData.pluginId();
+        if (m_loadedSettings.contains(id)) {
+            continue;
+        }
+        auto *setting = previousSettings.take(id);
+        if (!setting) {
+            setting = loadQuickSettingComponent(metaData);
+        }
+        if (setting) {
+            m_loadedSettings.insert(id, setting);
         }
     }
-
-    endResetModel();
-    Q_EMIT countChanged();
+    updateVisibleQuickSettings();
+    for (auto *setting : std::as_const(previousSettings)) {
+        disconnect(setting, nullptr, this, nullptr);
+        setting->deleteLater();
+    }
 }
 
-void QuickSettingsModel::loadQuickSetting(KPluginMetaData metaData, bool emitInsertSignal)
+void QuickSettingsModel::updateVisibleQuickSettings()
 {
-    if (!m_loaded) {
+    QList<QuickSetting *> visibleSettings;
+    for (const auto &metaData : m_savedQuickSettings->enabledQuickSettingsModel()->list()) {
+        auto *setting = m_loadedSettings.value(metaData.pluginId());
+        if (setting && setting->isAvailable() && !visibleSettings.contains(setting)) {
+            visibleSettings.append(setting);
+        }
+    }
+    if (m_quickSettings == visibleSettings) {
         return;
     }
-
-    if (auto *setting = loadQuickSettingComponent(metaData)) {
-        insertQuickSettingToModel(metaData, setting, emitInsertSignal);
-    }
-}
-
-void QuickSettingsModel::removeQuickSetting(int index)
-{
-    if (index >= 0) {
-        beginRemoveRows({}, index, index);
-        m_quickSettings.removeAt(index);
-        m_quickSettingsMetaData.removeAt(index);
-        endRemoveRows();
+    const bool countHasChanged = m_quickSettings.size() != visibleSettings.size();
+    beginResetModel();
+    m_quickSettings = std::move(visibleSettings);
+    endResetModel();
+    if (countHasChanged) {
         Q_EMIT countChanged();
-    }
-}
-
-void QuickSettingsModel::insertQuickSettingToModel(KPluginMetaData metaData, QuickSetting *quickSetting, bool emitInsertSignal)
-{
-    // Insert into correct position based on the saved quick settings order
-    int insertIndex = 0;
-    auto list = m_savedQuickSettings->enabledQuickSettingsModel()->list();
-    for (int i = 0; i < list.size(); ++i) {
-        if (insertIndex >= m_quickSettingsMetaData.size()) {
-            break;
-        }
-
-        if (list[i].pluginId() == m_quickSettingsMetaData[insertIndex].pluginId()) {
-            if (metaData.pluginId() == list[i].pluginId()) {
-                break;
-            }
-            ++insertIndex;
-        }
-    }
-
-    if (emitInsertSignal) {
-        beginInsertRows({}, insertIndex, insertIndex);
-    }
-
-    m_quickSettings.insert(insertIndex, quickSetting);
-    m_quickSettingsMetaData.insert(insertIndex, metaData);
-
-    if (emitInsertSignal) {
-        endInsertRows();
-    }
-    Q_EMIT countChanged();
-}
-
-void QuickSettingsModel::availabilityChanged(KPluginMetaData metaData, QuickSetting *quickSetting)
-{
-    if (quickSetting->isAvailable()) {
-        if (!m_quickSettings.contains(quickSetting)) {
-            insertQuickSettingToModel(metaData, quickSetting, true);
-        }
-    } else {
-        auto idx = m_quickSettings.indexOf(quickSetting);
-        removeQuickSetting(idx);
     }
 }

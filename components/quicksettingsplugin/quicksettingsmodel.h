@@ -11,9 +11,9 @@
 #include "quicksetting.h"
 #include "savedquicksettings.h"
 #include "savedquicksettingsmodel.h"
-
 #include <KPluginMetaData>
 #include <QAbstractListModel>
+#include <QHash>
 #include <QQmlComponent>
 #include <QQmlListProperty>
 #include <qqmlregistration.h>
@@ -41,19 +41,13 @@ Q_SIGNALS:
 
 private:
     void loadQuickSettings();
-    void availabilityChanged(KPluginMetaData metaData, QuickSetting *quickSetting);
-
-    void loadQuickSetting(KPluginMetaData metaData, bool emitInsertSignal);
-    void removeQuickSetting(int index);
-
-    void insertQuickSettingToModel(KPluginMetaData metaData, QuickSetting *quickSetting, bool emitInsertSignal);
+    void updateVisibleQuickSettings();
     QuickSetting *loadQuickSettingComponent(KPluginMetaData metaData);
 
     bool m_loaded{false};
 
-    // m_quickSettings and m_quickSettingsMetaData indices match to same quick setting
+    QHash<QString, QuickSetting *> m_loadedSettings;
     QList<QuickSetting *> m_quickSettings;
-    QList<KPluginMetaData> m_quickSettingsMetaData;
 
     SavedQuickSettings *m_savedQuickSettings{nullptr};
 };
