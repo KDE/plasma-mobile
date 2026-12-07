@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 12:53+0000\n"
-"PO-Revision-Date: 2026-08-01 14:04+0300\n"
+"PO-Revision-Date: 2026-12-06 11:27+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -82,7 +82,7 @@ msgstr "Можливість зміни компонування було обм
 #: contents/lockscreen/ChargingIndicator.qml:73
 msgctxt "%1 is battery percentage"
 msgid "%1% Charged"
-msgstr ""
+msgstr "Заряджено на %1%"
 
 #: contents/lockscreen/Keypad.qml:174
 msgid "Backspace"
