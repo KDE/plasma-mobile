@@ -154,7 +154,7 @@ Window {
                 anchors.leftMargin: Kirigami.Units.smallSpacing * 2
                 anchors.rightMargin: Kirigami.Units.smallSpacing
 
-                property int volumePercent: PreferredDevice.sink ? PreferredDevice.sink.volume / PulseAudio.NormalVolume * 100.0 : 0
+                property int volumePercent: PreferredDevice.sink ? PreferredDevice.sink.volume / VolumeInfo.normalVolume * 100.0 : 0
 
                 PlasmaComponents.ToolButton {
                     enabled: !!PreferredDevice.sink
@@ -181,9 +181,9 @@ Window {
                     Layout.alignment: Qt.AlignVCenter
                     Layout.rightMargin: Kirigami.Units.smallSpacing * 2
 
-                    from: PulseAudio.MinimalVolume
-                    to: PulseAudio.NormalVolume
-                    stepSize: to / (to / PulseAudio.NormalVolume * 100.0)
+                    from: VolumeInfo.minimumVolume
+                    to: VolumeInfo.normalVolume
+                    stepSize: to / (to / VolumeInfo.normalVolume * 100.0)
 
                     volumeObject: PreferredDevice.sink
                     enabled: !!PreferredDevice.sink

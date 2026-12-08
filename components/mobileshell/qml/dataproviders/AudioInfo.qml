@@ -30,10 +30,10 @@ QtObject {
     readonly property int maxVolumePercent: config.raiseMaximumVolume ? 150 : 100
 
     // the maximum volume amount
-    readonly property int maxVolumeValue: maxVolumePercent * PulseAudio.NormalVolume / 100
+    readonly property int maxVolumeValue: maxVolumePercent * VolumeInfo.normalVolume / 100
 
     // The current audio volume (updated by connecting to sinks)
-    readonly property int volumeValue: PreferredDevice.sink ? (PreferredDevice.sink.volume / PulseAudio.NormalVolume) * 100 : 0
+    readonly property int volumeValue: PreferredDevice.sink ? (PreferredDevice.sink.volume / VolumeInfo.normalVolume) * 100 : 0
 
     function isDummyOutput(output) {
         return output && output.name === dummyOutputName;

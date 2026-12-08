@@ -159,10 +159,10 @@ Controls.AbstractButton {
                     id: slider
 
                     Layout.fillWidth: true
-                    from: PulseAudio.MinimalVolume
-                    to: model.Volume >= PulseAudio.NormalVolume * 1.01 ? PulseAudio.MaximalVolume : PulseAudio.NormalVolume
-                    stepSize: PulseAudio.NormalVolume / 100.0
-                    property real myStepSize: PulseAudio.NormalVolume / 100.0
+                    from: VolumeInfo.minimumVolume
+                    to: model.Volume >= VolumeInfo.normalVolume * 1.01 ? VolumeInfo.maximumVolume : VolumeInfo.normalVolume
+                    stepSize: VolumeInfo.normalVolume / 100.0
+                    property real myStepSize: VolumeInfo.normalVolume / 100.0
                     visible: model.HasVolume !== false // Devices always have volume but Streams don't necessarily
                     enabled: model.VolumeWritable
                     muted: model.Muted
@@ -186,8 +186,8 @@ Controls.AbstractButton {
                     }
 
                     function updateVolume() {
-                        if (model.Volume > PulseAudio.NormalVolume) {
-                            model.Volume = PulseAudio.NormalVolume;
+                        if (model.Volume > VolumeInfo.normalVolume) {
+                            model.Volume = VolumeInfo.normalVolume;
                         }
                     }
 
@@ -208,7 +208,7 @@ Controls.AbstractButton {
                 PlasmaComponents.Label {
                     id: percentText
                     readonly property real value: model.PulseObject.volume > slider.to ? model.PulseObject.volume : slider.value
-                    readonly property real displayValue: Math.round(value / PulseAudio.NormalVolume * 100.0)
+                    readonly property real displayValue: Math.round(value / VolumeInfo.normalVolume * 100.0)
                     Layout.alignment: Qt.AlignHCenter
                     Layout.minimumWidth: percentMetrics.advanceWidth
                     horizontalAlignment: Qt.AlignRight
