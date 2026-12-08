@@ -6,6 +6,7 @@ ecm_add_qml_module(screenbrightnessplugin URI org.kde.plasma.private.mobileshell
 qt_add_dbus_interfaces(DBUS_SRCS dbus/org.kde.Solid.PowerManagement.Actions.BrightnessControl.xml)
 
 target_sources(screenbrightnessplugin PRIVATE
+    automaticbrightness.cpp
     screenbrightnessutil.cpp
     ${DBUS_SRCS}
 )

@@ -105,6 +105,32 @@ Item {
             Layout.preferredWidth: Kirigami.Units.iconSizes.smallMedium
             Layout.preferredHeight: width
             source: "high-brightness"
+            visible: !ScreenBrightness.AutomaticBrightness.available
+        }
+
+        PC3.ToolButton {
+            id: autoBrightnessButton
+            Layout.alignment: Qt.AlignVCenter
+            Layout.minimumWidth: Kirigami.Units.gridUnit * 2
+            Layout.minimumHeight: Kirigami.Units.gridUnit * 2
+
+            visible: ScreenBrightness.AutomaticBrightness.available
+            flat: false
+            display: PC3.ToolButton.IconOnly
+            icon.name: "high-brightness"
+            icon.width: Kirigami.Units.iconSizes.smallMedium
+            icon.height: Kirigami.Units.iconSizes.smallMedium
+            text: i18ndc("plasma_org.kde.plasma.private.mobileshell", "@action:button", "Automatic Brightness")
+
+            // Only show a new state once the display backend reports it.
+            checked: ScreenBrightness.AutomaticBrightness.enabled
+            Accessible.checkable: true
+            Accessible.checked: checked
+            onClicked: ScreenBrightness.AutomaticBrightness.toggle()
+
+            PC3.ToolTip {
+                text: autoBrightnessButton.text
+            }
         }
     }
 }
