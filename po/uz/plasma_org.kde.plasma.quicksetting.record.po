@@ -1,0 +1,65 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_org.kde.plasma.quicksetting.record\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-03 01:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: recordutil.cpp:54
+#, kde-format
+msgid "No encoders available for recording"
+msgstr "Yozib oliş uçun kodlovçilar mavjud emas"
+
+#: recordutil.cpp:78
+#, kde-format
+msgid "New Screen Recording"
+msgstr "Yangi ekran yozuvi"
+
+#: recordutil.cpp:78
+#, kde-format
+msgid "New Screen Recording saved in %1"
+msgstr "Yangi ekran yozuvi %1 ga saqlandi"
+
+#: recordutil.cpp:125
+#, kde-format
+msgctxt "@action:button"
+msgid "Record Screen"
+msgstr "Ekranni yozib oliş"
+
+#: recordutil.cpp:134
+#, kde-format
+msgctxt "@info:status"
+msgid "Recording…"
+msgstr "Yozib olinmoqda…"
+
+#: recordutil.cpp:137
+#, kde-format
+msgctxt "@info:status"
+msgid "Writing…"
+msgstr "Yozilmoqda…"
+
+#: recordutil.cpp:150
+#, kde-format
+msgid "Tap to start recording"
+msgstr "Yozişni boşlaş uçun bosing"
+
+#: recordutil.cpp:160
+#, kde-format
+msgid "Screen is being captured…"
+msgstr "Ekran yozib olinmoqda…"
+
+#: recordutil.cpp:163
+#, kde-format
+msgid "Please wait…"
+msgstr "Iltimos, kuting…"

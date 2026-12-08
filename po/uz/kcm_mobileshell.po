@@ -1,0 +1,327 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_mobileshell\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-30 04:33+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ui/main.qml:18
+#, kde-format
+msgid "Shell"
+msgstr "Qobiq (Shell)"
+
+#: ui/main.qml:27
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: ui/main.qml:33 ui/VibrationForm.qml:18 ui/VibrationForm.qml:25
+#, kde-format
+msgid "Shell Vibrations"
+msgstr "Qobiq tebranişlari"
+
+#: ui/main.qml:41
+#, kde-format
+msgid "Animations"
+msgstr "Animatsiyalar"
+
+#: ui/main.qml:42
+#, kde-format
+msgid "If this is off, animations will be reduced as much as possible."
+msgstr "Öçirilsa, animatsiyalar imkon qadar kamaytiriladi."
+
+#: ui/main.qml:55
+#, kde-format
+msgid "Auto Hide Panels"
+msgstr "Panellarni avtomatik yaşiriş"
+
+#: ui/main.qml:56
+#, kde-format
+msgid ""
+"Auto-hide the status and navigation panels to allow applications to always "
+"be in fullscreen."
+msgstr ""
+"Ilovalar doimo töliq ekranda bölişi uçun holat va navigatsiya panellarini "
+"avtomatik yaşiriş."
+
+#: ui/main.qml:69
+#, kde-format
+msgid "Double Tap to Wakeup"
+msgstr "Uyğotiş uçun ikki marta bosing"
+
+#: ui/main.qml:70
+#, kde-format
+msgid "When the screen is off, double tap to wakeup the device."
+msgstr "Ekran öçiq bölganda qurilmani uyğotiş uçun ikki marta bosing."
+
+#: ui/main.qml:83
+#, kde-format
+msgid "Confirm Close All"
+msgstr "Barçasini yopişni tasdiqlaş"
+
+#: ui/main.qml:84
+#, kde-format
+msgid "Require confirmation before closing all apps in the task switcher."
+msgstr ""
+"Vazifalar almaştirgiçida barça ilovalarni yopişdan oldin tasdiqlaşni talab "
+"qiliş."
+
+#: ui/main.qml:97
+#, kde-format
+msgid "Task Switcher Layout"
+msgstr "Vazifalar almaştirgiçi joylaşuvi"
+
+#: ui/main.qml:98
+#, kde-format
+msgid "How open apps are arranged in the task switcher."
+msgstr "Oçiq ilovalarning vazifalar almaştirgiçida joylaşiş tartibi."
+
+#: ui/main.qml:101
+#, kde-format
+msgctxt "Task switcher layout"
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: ui/main.qml:102
+#, kde-format
+msgctxt "Task switcher layout, a single row of apps"
+msgid "Carousel"
+msgstr "Karusel"
+
+#: ui/main.qml:103
+#, kde-format
+msgctxt "Task switcher layout, multiple rows of apps"
+msgid "Grid"
+msgstr "Tör"
+
+#: ui/main.qml:118
+#, kde-format
+msgid "Status Bar"
+msgstr "Holat paneli"
+
+#: ui/main.qml:124
+#, kde-format
+msgid "Date in status bar"
+msgstr "Holat panelidagi sana"
+
+#: ui/main.qml:125
+#, kde-format
+msgid "If on, date will be shown next to the clock in the status bar."
+msgstr "Yoqilgan bölsa, sana holat panelidagi soat yonida körsatiladi."
+
+#: ui/main.qml:138
+#, kde-format
+msgid "Battery Percentage"
+msgstr "Batareya foizi"
+
+#: ui/main.qml:139
+#, kde-format
+msgid "Show battery percentage in the status bar."
+msgstr "Holat panelida batareya foizini körsatiş."
+
+#: ui/main.qml:153
+#, kde-format
+msgid "Status Bar Size"
+msgstr "Holat paneli ölçami"
+
+#: ui/main.qml:154
+#, kde-format
+msgid "Size of the top panel (needs restart)."
+msgstr "Yuqori panel ölçami (qayta işga tuşiriş talab qilinadi)."
+
+#: ui/main.qml:157
+#, kde-format
+msgctxt "Status bar height"
+msgid "Tiny"
+msgstr "Juda kiçik"
+
+#: ui/main.qml:158
+#, kde-format
+msgctxt "Status bar height"
+msgid "Small"
+msgstr "Kiçik"
+
+#: ui/main.qml:159
+#, kde-format
+msgctxt "Status bar height"
+msgid "Normal"
+msgstr "Oddiy"
+
+#: ui/main.qml:160
+#, kde-format
+msgctxt "Status bar height"
+msgid "Large"
+msgstr "Katta"
+
+#: ui/main.qml:161
+#, kde-format
+msgctxt "Status bar height"
+msgid "Very Large"
+msgstr "Juda katta"
+
+#: ui/main.qml:177
+#, kde-format
+msgid "Action Drawer"
+msgstr "Harakatlar tortmasi"
+
+#: ui/main.qml:183
+#, kde-format
+msgctxt "Pinned action drawer mode"
+msgid "Pinned Mode"
+msgstr "Qadalgan rejim"
+
+#: ui/main.qml:184
+#, kde-format
+msgctxt "Expanded action drawer mode"
+msgid "Expanded Mode"
+msgstr "Kengaytirilgan rejim"
+
+#: ui/main.qml:188 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
+#, kde-format
+msgid "Quick Settings"
+msgstr "Tezkor sozlamalar"
+
+#: ui/main.qml:196
+#, kde-format
+msgid "Top Left Drawer Mode"
+msgstr "Yuqori çap tortma rejimi"
+
+#: ui/main.qml:197
+#, kde-format
+msgid "Mode when opening from the top left."
+msgstr "Yuqori çap tomondan oçilgandagi rejim."
+
+#: ui/main.qml:218
+#, kde-format
+msgid "Top Right Drawer Mode"
+msgstr "Yuqori öng tortma rejimi"
+
+#: ui/main.qml:219
+#, kde-format
+msgid "Mode when opening from the top right."
+msgstr "Yuqori öng tomondan oçilgandagi rejim."
+
+#: ui/main.qml:238
+#, kde-format
+msgctxt "@title:group, shortcuts available from lock screen"
+msgid "Lock Screen Shortcuts"
+msgstr "Qulf ekrani yorliqlari"
+
+#: ui/main.qml:243
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "None"
+msgstr "Yöq"
+
+#: ui/main.qml:244
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Flashlight"
+msgstr "Fonarçik"
+
+#: ui/main.qml:245
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Camera"
+msgstr "Kamera"
+
+#: ui/main.qml:249
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Left button"
+msgstr "Çap tugma"
+
+#: ui/main.qml:271
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Right button"
+msgstr "Öng tugma"
+
+#: ui/QuickSettingsForm.qml:89
+#, kde-format
+msgctxt "@action:button"
+msgid "Hide"
+msgstr "Yaşiriş"
+
+#: ui/QuickSettingsForm.qml:89
+#, kde-format
+msgctxt "@action:button"
+msgid "Show"
+msgstr "Körsatiş"
+
+#: ui/QuickSettingsForm.qml:114
+#, kde-format
+msgid "Quick Settings Columns"
+msgstr "Tezkor sozlamalar ustunlari"
+
+#: ui/QuickSettingsForm.qml:115
+#, kde-format
+msgid "Maximum number of columns in landscape orientation."
+msgstr "Gorizontal (manzara) yönalişdagi ustunlarning maksimal soni."
+
+#: ui/QuickSettingsForm.qml:128
+#, kde-format
+msgid ""
+"Customize the order of quick settings in the pull-down panel and hide them."
+msgstr ""
+"Pastga tortiladigan paneldagi tezkor sozlamalar tartibini sozlang va ularni "
+"yaşiring."
+
+#: ui/QuickSettingsForm.qml:166
+#, kde-format
+msgid "Disabled Quick Settings"
+msgstr "Öçirilgan tezkor sozlamalar"
+
+#: ui/QuickSettingsForm.qml:171
+#, kde-format
+msgid "Re-enable previously disabled quick settings."
+msgstr "Avval öçirilgan tezkor sozlamalarni qayta yoqiş."
+
+#: ui/VibrationForm.qml:26
+#, kde-format
+msgid "Whether to have vibrations enabled in the shell."
+msgstr "Qobiqda tebranişlar yoqilgan bölişi kerakmi yoki yöq."
+
+#: ui/VibrationForm.qml:39
+#, kde-format
+msgid "Vibration duration (ms)"
+msgstr "Tebraniş davomiyligi (ms)"
+
+#: ui/VibrationForm.qml:40
+#, kde-format
+msgid "How long shell vibrations should be."
+msgstr "Qobiq tebranişlari qança davom etişi kerak."
+
+#: ui/VibrationForm.qml:55
+#, kde-format
+msgid "Reset to default duration"
+msgstr "Standart davomiylikka tiklaş"
+
+#: ui/VibrationForm.qml:69
+#, kde-format
+msgid "Notification Vibrations"
+msgstr "Bildirişnoma tebranişlari"
+
+#: ui/VibrationForm.qml:70
+#, kde-format
+msgid "Whether to vibrate when a notification is shown."
+msgstr "Bildirişnoma körsatilganda tebraniş bölişi kerakmi yoki yöq."
+
+#: ui/VibrationForm.qml:81
+#, kde-format
+msgid ""
+"Keyboard vibrations are controlled separately in the keyboard settings "
+"module."
+msgstr ""
+"Klaviatura tebranişlari klaviatura sozlamalari modulida alohida boşqariladi."

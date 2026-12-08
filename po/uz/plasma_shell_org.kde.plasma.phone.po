@@ -1,0 +1,133 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_shell_org.kde.plasma.phone\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-05 12:53+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: contents/applet/AppletError.qml:168
+msgid "Copy to Clipboard"
+msgstr "Almaşiş buferiga nusxalaş"
+
+#: contents/applet/AppletError.qml:191
+msgid "View Error Details…"
+msgstr "Xato tafsilotlarini köriş…"
+
+#: contents/applet/CompactApplet.qml:88
+msgid "Open %1"
+msgstr "%1 ni oçiş"
+
+#: contents/configuration/AppletConfiguration.qml:96
+msgctxt "The title of the applet configuration window"
+msgid "Configure %1"
+msgstr "%1 moslamasi"
+
+#: contents/configuration/ContainmentConfiguration.qml:30
+msgid "Wallpaper"
+msgstr "Fon rasmi"
+
+#: contents/configuration/ContainmentConfiguration.qml:35
+msgid "Change Homescreen"
+msgstr "Boş ekranni özgartiriş"
+
+#: contents/configuration/private/ChangeContainmentModule.qml:26
+msgid "Select Homescreen"
+msgstr "Boş ekranni tanlaş"
+
+#: contents/configuration/private/ChangeContainmentModule.qml:58
+msgid "Change homescreen to %1?"
+msgstr "Boş ekran %1 ga özgartirilsinmi?"
+
+#: contents/configuration/private/ChangeContainmentModule.qml:59
+msgid ""
+"Your current homescreen's settings are saved, and will be restored if you "
+"switch back."
+msgstr "Joriy boş ekran sozlamalari saqlandi va qaytib ötsangiz tiklanadi."
+
+#: contents/configuration/private/ChangeWallpaperModule.qml:48
+msgid "Wallpaper Plugin"
+msgstr "Fon rasmi plagini"
+
+#: contents/configuration/private/ChangeWallpaperModule.qml:49
+msgid "The wallpaper plugin to use."
+msgstr "Foydalaniladigan fon rasmi plagini."
+
+#: contents/configuration/private/ChangeWallpaperModule.qml:84
+msgid "Wallpaper Plugins"
+msgstr "Fon rasmi plaginlari"
+
+#: contents/configuration/private/ChangeWallpaperModule.qml:89
+msgid "Get New Plugins…"
+msgstr "Yangi plaginlarni oliş…"
+
+#: contents/configuration/private/ConfigListPage.qml:44
+msgid "Layout changes have been restricted by the system administrator"
+msgstr "Tartibni özgartiriş tizim maʼmuri tomonidan çeklangan"
+
+#: contents/lockscreen/ChargingIndicator.qml:73
+msgctxt "%1 is battery percentage"
+msgid "%1% Charged"
+msgstr "%1% quvvatlangan"
+
+#: contents/lockscreen/Keypad.qml:174
+msgid "Backspace"
+msgstr "Backspace"
+
+#: contents/lockscreen/Keypad.qml:175
+msgid "Enter"
+msgstr "Enter"
+
+#: contents/lockscreen/LockScreenContent.qml:30
+msgid "Flashlight"
+msgstr "Fonarçik"
+
+#: contents/lockscreen/LockScreenContent.qml:31
+msgid "Camera"
+msgstr "Kamera"
+
+#: contents/lockscreen/LockScreenState.qml:37
+msgid "Enter PIN"
+msgstr "PIN kodni kiriting"
+
+#: contents/lockscreen/LockScreenState.qml:38
+msgid "Wrong PIN"
+msgstr "Notöğri PIN kod"
+
+#: contents/lockscreen/PasswordBar.qml:196
+msgid "Show keypad"
+msgstr "Raqamli klaviaturani körsatiş"
+
+#: contents/lockscreen/PasswordBar.qml:196
+msgid "Show keyboard"
+msgstr "Klaviaturani körsatiş"
+
+#: contents/logout/Logout.qml:185
+msgid "Restart"
+msgstr "Qayta işga tuşiriş"
+
+#: contents/logout/Logout.qml:194
+msgid "Shut Down"
+msgstr "Öçiriş"
+
+#: contents/logout/Logout.qml:203
+msgid "Log Out"
+msgstr "Tizimdan çiqiş"
+
+#: contents/logout/Logout.qml:213
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: contents/views/Panel.qml:318
+msgid "Panel Focus Indicator"
+msgstr "Panel fokusi körsatkiçi"
