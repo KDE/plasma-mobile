@@ -41,6 +41,7 @@
         "Description[tr]": "Yazılım Sürümleri",
         "Description[ug]": "يۇمشاق دېتال نەشرى",
         "Description[uk]": "Версії програмного забезпечення",
+        "Description[uz]": "Dasturiy taʼminot versiyalari",
         "Description[zh_CN]": "软件版本",
         "Description[zh_TW]": "軟體版本",
         "FormFactors": [
@@ -89,6 +90,7 @@
         "Name[tr]": "Bilgi",
         "Name[ug]": "ئۇچۇر",
         "Name[uk]": "Інформація",
+        "Name[uz]": "Maʼlumot",
         "Name[zh_CN]": "信息",
         "Name[zh_TW]": "資訊"
     },
@@ -130,6 +132,7 @@
     "X-KDE-Keywords[tr]": "bilgi,dağıtım,distro,sistem",
     "X-KDE-Keywords[ug]": "ئۇچۇر، تارقىتىش نەشرى، سىستېما",
     "X-KDE-Keywords[uk]": "info, distro, system, інфо, відомості, дистрибутив, система",
+    "X-KDE-Keywords[uz]": "maʼlumot, distributiv, tizim",
     "X-KDE-Keywords[zh_CN]": "info, distro, system, xinxi, faxingban, xitong, 信息, 发行版, 系统",
     "X-KDE-Keywords[zh_TW]": "資訊,系統,發行版",
     "X-KDE-System-Settings-Parent-Category": "system-administration"

@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Bir taşınabilir arayüzden çalışan görevler arasında geçiş yapmanıza izin verir.",
         "Description[ug]": "كۆچمە ئارايۈزدە ئىجرا بولۇۋاتقان ۋەزىپىلەر ئارىسىدا ئالماشتۇرۇشقا يول قويىدۇ.",
         "Description[uk]": "Надає вам змогу перемикати запущені завдання за допомогою інтерфейсу для мобільних пристроїв.",
+        "Description[uz]": "Mobil interfeys bilan işlayotgan vazifalar orasida almaşiş imkonini beradi.",
         "Description[zh_CN]": "允许您使用移动界面在正在运行的任务之间切换。",
         "Description[zh_TW]": "讓您用手機介面在執行中的工作項目之間切換。",
         "EnabledByDefault": false,
@@ -135,6 +137,7 @@
         "Name[tr]": "Taşınabilir Görev Değiştiricisi",
         "Name[ug]": "كۆچمە ۋەزىپە ئالماشتۇرغۇچ",
         "Name[uk]": "Мобільний перемикач завдань",
+        "Name[uz]": "Mobil vazifalarni almaştirgiç",
         "Name[zh_CN]": "移动任务切换",
         "Name[zh_TW]": "行動工作切換器"
     },

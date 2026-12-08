@@ -37,6 +37,7 @@
                 "Name[tr]": "Florian RICHER",
                 "Name[ug]": "Florian RICHER",
                 "Name[uk]": "Florian RICHER",
+                "Name[uz]": "Florian RICHER",
                 "Name[zh_CN]": "Florian RICHER",
                 "Name[zh_TW]": "Florian RICHER"
             }
@@ -76,6 +77,7 @@
         "Description[tr]": "Waydroid yapılandırması",
         "Description[ug]": "Waydroid سەپلىمىسى",
         "Description[uk]": "Налаштовування Waydroid",
+        "Description[uz]": "Waydroid sozlamalari",
         "Description[zh_CN]": "Waydroid 配置",
         "Description[zh_TW]": "Waydroid 設定",
         "EnabledByDefault": true,
@@ -119,6 +121,7 @@
         "Name[tr]": "Waydroid Tümleştirmesi",
         "Name[ug]": "Waydroid يۈرۈشلەشتۈرۈلۈشى",
         "Name[uk]": "Інтеграція з Waydroid",
+        "Name[uz]": "Waydroid integratsiyasi",
         "Name[zh_CN]": "Waydroid 集成",
         "Name[zh_TW]": "Waydroid 整合",
         "Website": "https://plasma-mobile.org/"
@@ -157,6 +160,7 @@
     "X-KDE-Keywords[tr]": "waydroid",
     "X-KDE-Keywords[ug]": "waydroid",
     "X-KDE-Keywords[uk]": "waydroid",
+    "X-KDE-Keywords[uz]": "waydroid",
     "X-KDE-Keywords[zh_CN]": "waydroid",
     "X-KDE-Keywords[zh_TW]": "waydroid",
     "X-KDE-System-Settings-Parent-Category": "system-administration"

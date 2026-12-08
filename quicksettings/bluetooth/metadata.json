@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Cep Bluetooth tez ayarı",
         "Description[ug]": "Plasma كۆچمە كۆكچىش تېز تەڭشىكى",
         "Description[uk]": "Швидке налаштовування Bluetooth для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun Bluetooth tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的蓝牙快捷设置",
         "Description[zh_TW]": "Plasma 行動的藍牙快速設定",
         "Icon": "network-bluetooth",
@@ -138,6 +140,7 @@
         "Name[tr]": "Bluetooth",
         "Name[ug]": "كۆكچىش",
         "Name[uk]": "Bluetooth",
+        "Name[uz]": "Bluetooth",
         "Name[zh_CN]": "蓝牙",
         "Name[zh_TW]": "藍牙",
         "Website": "https://kde.org"

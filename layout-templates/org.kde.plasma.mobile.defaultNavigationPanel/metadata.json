@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Cep için varsayılan dolaşım paneli",
         "Description[ug]": "تېلېفوننىڭ كۆڭۈلدىكى يولباشچى كۆزنەكچىسى",
         "Description[uk]": "Типова панель навігації для мобільних",
+        "Description[uz]": "Mobil uçun standart navigatsiya paneli",
         "Description[zh_CN]": "手机的默认导航面板",
         "Description[zh_TW]": "手機用的預設導覽面板",
         "EnabledByDefault": true,
@@ -132,6 +134,7 @@
         "Name[tr]": "Varsayılan Taşınabilir Dolaşım Paneli",
         "Name[ug]": "كۆڭۈلدىكى كۆچمە يولباشچى كۆزنەكچە",
         "Name[uk]": "Типова панель навігації для мобільних",
+        "Name[uz]": "Standart mobil navigatsiya paneli",
         "Name[zh_CN]": "默认手机导航面板",
         "Name[zh_TW]": "預設手機導覽面板",
         "Website": "https://www.kde.org/plasma-desktop"

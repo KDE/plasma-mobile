@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Cep ses tez ayarı",
         "Description[ug]": "Plasma كۆچمە ئاۋاز تېز تەڭشىكى",
         "Description[uk]": "Швидке налаштовування звуку для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun audio tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的声音快捷设置",
         "Description[zh_TW]": "Plasma 行動的音效快速設定",
         "Icon": "audio-speakers-symbolic",
@@ -137,6 +139,7 @@
         "Name[tr]": "Ses",
         "Name[ug]": "ئۈن",
         "Name[uk]": "Звук",
+        "Name[uz]": "Audio",
         "Name[zh_CN]": "声音",
         "Name[zh_TW]": "音效",
         "Website": "https://kde.org"

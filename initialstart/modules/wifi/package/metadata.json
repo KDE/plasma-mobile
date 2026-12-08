@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -88,6 +89,7 @@
         "Description[tr]": "Plasma Cep için Wi-Fi başlangıç modülü",
         "Description[ug]": "Plasma كۆچمە WiFi دەسلەپلەشتۈرۈش بۆلىكى",
         "Description[uk]": "Модуль WiFi початкового запуску для мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun WiFi dastlabki sozlaş moduli",
         "Description[zh_CN]": "Plasma Mobile 的 WiFi 模块初始化",
         "Description[zh_TW]": "Plasma 行動的 WiFi 初始設定模組",
         "Id": "org.kde.plasma.mobileinitialstart.wifi",
@@ -133,6 +135,7 @@
         "Name[tr]": "Wi-Fi",
         "Name[ug]": "WiFi",
         "Name[uk]": "WiFi",
+        "Name[uz]": "WiFi",
         "Name[zh_CN]": "WiFi",
         "Name[zh_TW]": "WiFi",
         "Website": "https://kde.org"

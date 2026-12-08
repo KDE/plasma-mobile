@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Cep için varsayılan durum çubuğu",
         "Description[ug]": "تېلېفوننىڭ كۆڭۈلدىكى ھالەت بالدىقى",
         "Description[uk]": "Типова смужка стану для мобільних",
+        "Description[uz]": "Mobil uçun standart holat paneli",
         "Description[zh_CN]": "手机的默认状态栏",
         "Description[zh_TW]": "手機用的預設狀態列",
         "EnabledByDefault": true,
@@ -132,6 +134,7 @@
         "Name[tr]": "Varsayılan Taşınabilir Durum Çubuğu",
         "Name[ug]": "كۆڭۈلدىكى كۆچمە ھالەت بالداق",
         "Name[uk]": "Типова смужка стану для мобільних",
+        "Name[uz]": "Standart mobil holat paneli",
         "Name[zh_CN]": "默认手机状态栏",
         "Name[zh_TW]": "預設手機狀態列",
         "Website": "https://www.kde.org/plasma-desktop"
