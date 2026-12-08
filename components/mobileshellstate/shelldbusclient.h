@@ -55,6 +55,7 @@ public:
     Q_INVOKABLE void resetHomeScreenPosition();
     Q_INVOKABLE void showVolumeOSD();
     Q_INVOKABLE void openLockScreenKeypad();
+    Q_INVOKABLE void closeLockScreenKeypad();
 
 Q_SIGNALS:
     void panelStateChanged();
@@ -70,6 +71,7 @@ Q_SIGNALS:
     void resetHomeScreenPositionRequested();
     void showVolumeOSDRequested();
     void openLockScreenKeypadRequested();
+    void closeLockScreenKeypadRequested();
 
 private Q_SLOTS:
     void updateDoNotDisturb();

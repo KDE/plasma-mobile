@@ -155,3 +155,8 @@ void ShellDBusObject::openLockScreenKeypad()
 {
     Q_EMIT openLockScreenKeypadRequested();
 }
+
+void ShellDBusObject::closeLockScreenKeypad()
+{
+    Q_EMIT closeLockScreenKeypadRequested();
+}

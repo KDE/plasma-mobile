@@ -128,11 +128,22 @@ Item {
     signal permissionsRequested()
 
     /**
-     * Runs the held notification action that was pending for authentication.
+     * The pending action (callback function) to run once the device is unlocked.
+     */
+    property var pendingUnlockAction: null
+
+    /**
+     * Runs the held action that was pending for authentication.
      *
      * Should be called by users if authentication is successful after permissionsRequested() was emitted.
      */
-    signal runPendingNotificationAction()
+    function runPendingUnlockAction() {
+        if (pendingUnlockAction) {
+            let action = pendingUnlockAction;
+            pendingUnlockAction = null;
+            action();
+        }
+    }
 
     property real oldOffset
     onOffsetChanged: {

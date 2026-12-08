@@ -55,20 +55,15 @@ Item {
         historyModelType: actionDrawer.notificationModelType
         notificationSettings: actionDrawer.notificationSettings
         actionsRequireUnlock: actionDrawer.restrictedPermissions
-        onUnlockRequested: actionDrawer.permissionsRequested()
+        onUnlockRequested: (action) => {
+            actionDrawer.pendingUnlockAction = action;
+            actionDrawer.permissionsRequested();
+        }
         topPadding: root.topPadding
         showHeader: actionDrawer.mode != MobileShell.ActionDrawer.Portrait
         listView.interactive: !actionDrawer.dragging && root.listOverflowing
 
         cardColorScheme: Kirigami.Theme.View
-
-        Connections {
-            target: actionDrawer
-
-            function onRunPendingNotificationAction() {
-                notificationWidget.runPendingAction();
-            }
-        }
 
         // the first swipe when at the top of the notification list is handled using a MouseArea, not the flickable
         // this is so one can swipe down from the top of the notification drawer to expand the action drawer

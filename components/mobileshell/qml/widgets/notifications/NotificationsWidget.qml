@@ -110,7 +110,7 @@ Item {
      *
      * Only emitted if actionsRequireUnlock is enabled.
      */
-    signal unlockRequested()
+    signal unlockRequested(var action)
 
     /**
      * Run pending action that was pending for authentication when unlockRequested() was emitted.
@@ -385,9 +385,9 @@ Item {
                         clockSource: clock
 
                         requestToInvoke: root.actionsRequireUnlock
-                        onRunActionRequested: {
+                        onRunActionRequested: (action) => {
                             list.pendingNotificationWithAction = notificationItem;
-                            root.unlockRequested();
+                            root.unlockRequested(action);
                         }
                     }
 

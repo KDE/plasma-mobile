@@ -51,6 +51,7 @@ void ShellDBusClient::connectSignals()
     connect(m_interface, &OrgKdePlasmashellInterface::resetHomeScreenPositionRequested, this, &ShellDBusClient::resetHomeScreenPositionRequested);
     connect(m_interface, &OrgKdePlasmashellInterface::showVolumeOSDRequested, this, &ShellDBusClient::showVolumeOSDRequested);
     connect(m_interface, &OrgKdePlasmashellInterface::openLockScreenKeypadRequested, this, &ShellDBusClient::openLockScreenKeypadRequested);
+    connect(m_interface, &OrgKdePlasmashellInterface::closeLockScreenKeypadRequested, this, &ShellDBusClient::closeLockScreenKeypadRequested);
 
     // Initial state fetch
     updatePanelState();
@@ -160,6 +161,11 @@ void ShellDBusClient::showVolumeOSD()
 void ShellDBusClient::openLockScreenKeypad()
 {
     m_interface->openLockScreenKeypad();
+}
+
+void ShellDBusClient::closeLockScreenKeypad()
+{
+    m_interface->closeLockScreenKeypad();
 }
 
 void ShellDBusClient::updatePanelState()

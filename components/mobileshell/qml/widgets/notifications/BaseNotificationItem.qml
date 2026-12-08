@@ -102,7 +102,7 @@ Item {
      * This signal is emitted and intended for the parent to make its own decision
      * on whether to run the requested notification action.
      */
-    signal runActionRequested()
+    signal runActionRequested(var action)
 
     signal actionInvoked(string actionName)
     signal replied(string text)
@@ -162,7 +162,7 @@ Item {
 
         if (notificationItem.requestToInvoke) {
             pendingAction = action;
-            runActionRequested();
+            runActionRequested(action);
         } else {
             action();
         }
@@ -176,7 +176,7 @@ Item {
 
         if (notificationItem.requestToInvoke) {
             pendingAction = action;
-            runActionRequested();
+            runActionRequested(action);
         } else {
             action();
         }
@@ -193,7 +193,7 @@ Item {
 
         if (notificationItem.requestToInvoke) {
             pendingAction = action;
-            runActionRequested();
+            runActionRequested(action);
         } else {
             action();
         }
@@ -204,7 +204,7 @@ Item {
 
         if (notificationItem.requestToInvoke) {
             pendingAction = action;
-            runActionRequested();
+            runActionRequested(action);
         } else {
             action();
         }
@@ -215,7 +215,7 @@ Item {
 
         if (notificationItem.requestToInvoke) {
             pendingAction = action;
-            runActionRequested();
+            runActionRequested(action);
         } else {
             action();
         }
@@ -226,7 +226,7 @@ Item {
 
         if (notificationItem.requestToInvoke) {
             pendingAction = action;
-            runActionRequested();
+            runActionRequested(action);
         } else {
             action();
         }

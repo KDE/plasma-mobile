@@ -30,6 +30,31 @@ MobileShell.BaseItem {
     required property var toggleFunction
 
     signal closeRequested()
+    signal permissionsRequested(var action)
+
+    function openSettings() {
+        closeRequested();
+
+        MobileShellState.ShellDBusClient.openAppLaunchAnimationWithPosition(
+            __getCurrentScreenNumber(),
+            root.icon,
+            root.text,
+            'org.kde.mobile.plasmasettings', // settings window id
+            -1,
+            -1,
+            Math.min(root.iconItem.width, root.iconItem.height));
+        MobileShell.ShellUtil.executeCommand(root.settingsCommand);
+    }
+
+    function requestUnlockAndOpenSettings() {
+        if (!root.settingsCommand) {
+            return;
+        }
+        closeRequested();
+        permissionsRequested(() => {
+            root.openSettings();
+        });
+    }
 
     // set by children
     property var iconItem
@@ -80,33 +105,22 @@ MobileShell.BaseItem {
             root.toggle();
         } else if (root.toggleFunction) {
             root.toggleFunction();
-        } else if (root.settingsCommand && !root.restrictedPermissions) {
-            closeRequested();
-
-            MobileShellState.ShellDBusClient.openAppLaunchAnimationWithPosition(
-                __getCurrentScreenNumber(),
-                root.icon,
-                root.text,
-                'org.kde.mobile.plasmasettings', // settings window id
-                -1,
-                -1,
-                Math.min(root.iconItem.width, root.iconItem.height));
-            MobileShell.ShellUtil.executeCommand(root.settingsCommand);
+        } else if (root.settingsCommand) {
+            if (!root.restrictedPermissions) {
+                openSettings();
+            } else {
+                requestUnlockAndOpenSettings();
+            }
         }
     }
 
     function delegatePressAndHold() {
-        if (root.settingsCommand && !root.restrictedPermissions) {
-            closeRequested();
-            MobileShellState.ShellDBusClient.openAppLaunchAnimationWithPosition(
-                __getCurrentScreenNumber(),
-                root.icon,
-                root.text,
-                'org.kde.mobile.plasmasettings', // settings window id
-                -1,
-                -1,
-                Math.min(root.iconItem.width, root.iconItem.height));
-            MobileShell.ShellUtil.executeCommand(root.settingsCommand);
+        if (root.settingsCommand) {
+            if (!root.restrictedPermissions) {
+                openSettings();
+            } else {
+                requestUnlockAndOpenSettings();
+            }
         } else if (root.toggleFunction) {
             root.toggleFunction();
         }

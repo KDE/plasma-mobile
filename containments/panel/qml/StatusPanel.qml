@@ -182,11 +182,24 @@ Item {
         }
 
         Connections {
+            target: MobileShellState.ShellDBusClient
+
+            function onCloseLockScreenKeypadRequested() {
+                drawer.actionDrawer.pendingUnlockAction = null;
+            }
+        }
+
+        Connections {
             target: MobileShellState.LockscreenDBusClient
 
             function onLockscreenUnlocked() {
                 // Run pending actions after the lockscreen gets unlocked
-                drawer.actionDrawer.runPendingNotificationAction();
+                drawer.actionDrawer.runPendingUnlockAction();
+            }
+
+            function onLockscreenLocked() {
+                // Clear any pending actions if screen locks
+                drawer.actionDrawer.pendingUnlockAction = null;
             }
         }
     }

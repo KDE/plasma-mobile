@@ -111,6 +111,10 @@ Item {
                     onCloseRequested: {
                         actionDrawer.close();
                     }
+                    onPermissionsRequested: (action) => {
+                        actionDrawer.pendingUnlockAction = action;
+                        actionDrawer.permissionsRequested();
+                    }
                 }
             }
         }
@@ -175,6 +179,10 @@ Item {
 
                                     onCloseRequested: {
                                         actionDrawer.close();
+                                    }
+                                    onPermissionsRequested: (action) => {
+                                        actionDrawer.pendingUnlockAction = action;
+                                        actionDrawer.permissionsRequested();
                                     }
                                 }
                             }

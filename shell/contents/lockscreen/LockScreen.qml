@@ -50,6 +50,7 @@ Item {
         target: MobileShellState.ShellDBusClient
 
         function onOpenLockScreenKeypadRequested() {
+            flickable.keypadOpened = true;
             flickable.goToOpenPosition();
         }
     }
@@ -141,10 +142,20 @@ Item {
                 }
             }
 
-            // Clear entered password after closing keypad
+            property bool keypadOpened: false
+
+            // Clear entered password and notify keypad closed after closing keypad
             onOpenFactorChanged: {
+                if (flickable.openFactor > 0.5) {
+                    flickable.keypadOpened = true;
+                }
+
                 if (flickable.openFactor < 0.1 && !flickable.movingUp) {
                     root.passwordBar.clear();
+                    if (flickable.keypadOpened) {
+                        flickable.keypadOpened = false;
+                        MobileShellState.ShellDBusClient.closeLockScreenKeypad();
+                    }
                 } else if (flickable.openFactor > 0.9 && flickable.movingUp) {
                     lockScreenContent.resetChargingIndicator();
                 }
