@@ -138,11 +138,6 @@ Item {
         notificationsModel.configure(notificationsModel.index(modelIndex, 0))
     }
 
-    property var pendingAction: () => {}
-    function runPendingAction() {
-        pendingAction();
-    }
-
     onActionInvoked: {
         let action = () => {
             if (notificationsModelType === NotificationsModelType.WatchedNotificationsModel) {
@@ -161,7 +156,6 @@ Item {
         }
 
         if (notificationItem.requestToInvoke) {
-            pendingAction = action;
             runActionRequested(action);
         } else {
             action();
@@ -175,7 +169,6 @@ Item {
         }
 
         if (notificationItem.requestToInvoke) {
-            pendingAction = action;
             runActionRequested(action);
         } else {
             action();
@@ -192,7 +185,6 @@ Item {
         }
 
         if (notificationItem.requestToInvoke) {
-            pendingAction = action;
             runActionRequested(action);
         } else {
             action();
@@ -203,7 +195,6 @@ Item {
         let action = () => notificationsModel.suspendJob(notificationsModel.index(modelIndex, 0));
 
         if (notificationItem.requestToInvoke) {
-            pendingAction = action;
             runActionRequested(action);
         } else {
             action();
@@ -214,7 +205,6 @@ Item {
         let action = () => notificationsModel.resumeJob(notificationsModel.index(modelIndex, 0));
 
         if (notificationItem.requestToInvoke) {
-            pendingAction = action;
             runActionRequested(action);
         } else {
             action();
@@ -225,7 +215,6 @@ Item {
         let action = () => notificationsModel.killJob(notificationsModel.index(modelIndex, 0));
 
         if (notificationItem.requestToInvoke) {
-            pendingAction = action;
             runActionRequested(action);
         } else {
             action();

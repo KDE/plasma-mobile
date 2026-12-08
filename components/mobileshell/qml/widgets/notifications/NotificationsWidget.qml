@@ -61,9 +61,8 @@ Item {
     /**
      * Whether invoking notification actions requires authentiation of some sort.
      *
-     * If set to true, any attempted invoking will trigger the unlockRequested() signal.
-     * Any consumers can then call the runPendingAction() function if authenticated to proceed
-     * executing the notification action.
+     * If set to true, any attempted invoking will trigger the unlockRequested() signal
+     * instead of running the action.
      */
     property bool actionsRequireUnlock: false
 
@@ -106,21 +105,11 @@ Item {
 
     /**
      * Signal emitted when authentication is requested for an action.
-     * Listeners should call runPendingAction() if authentication is successful.
+     * Listeners should call action() if authentication is successful.
      *
      * Only emitted if actionsRequireUnlock is enabled.
      */
     signal unlockRequested(var action)
-
-    /**
-     * Run pending action that was pending for authentication when unlockRequested() was emitted.
-     */
-    function runPendingAction() {
-        if (list.pendingNotificationWithAction) {
-            list.pendingNotificationWithAction.runPendingAction();
-            list.pendingNotificationWithAction = null;
-        }
-    }
 
     /**
      * Clears the history of the notification model.
@@ -187,8 +176,6 @@ Item {
         clip: true
 
         currentIndex: 0
-
-        property NotificationItem pendingNotificationWithAction: null
 
         readonly property int animationDuration: ShellSettings.Settings.animationsEnabled ? Kirigami.Units.longDuration : 0
 
@@ -385,10 +372,7 @@ Item {
                         clockSource: clock
 
                         requestToInvoke: root.actionsRequireUnlock
-                        onRunActionRequested: (action) => {
-                            list.pendingNotificationWithAction = notificationItem;
-                            root.unlockRequested(action);
-                        }
+                        onRunActionRequested: (action) => root.unlockRequested(action)
                     }
 
                     // Every item has got an instance of this loader, but it becomes active only for last ones that take place in big enough groups.

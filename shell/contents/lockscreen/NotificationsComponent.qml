@@ -30,6 +30,9 @@ Loader {
 
     property var notificationsList: item ? item.notificationsList : null
 
+    // notification action waiting for unlock
+    property var pendingAction: null
+
     signal passwordRequested()
 
     // perform delayed loading of notifications
@@ -45,14 +48,15 @@ Loader {
 
         function onUnlockSucceeded() {
             // run pending action if successfully unlocked
-            if (notificationsList.requestNotificationAction) {
-                notificationsList.runPendingAction();
-                notificationsList.requestNotificationAction = false;
+            if (root.pendingAction) {
+                const action = root.pendingAction;
+                root.pendingAction = null;
+                action();
             }
         }
 
         function onUnlockFailed() {
-            notificationsList.requestNotificationAction = false;
+            root.pendingAction = null;
         }
     }
 
@@ -91,10 +95,8 @@ Loader {
 
                 cardColorScheme: Kirigami.Theme.Window
 
-                property bool requestNotificationAction: false
-
-                onUnlockRequested: {
-                    requestNotificationAction = true;
+                onUnlockRequested: (action) => {
+                    root.pendingAction = action;
                     root.passwordRequested();
                 }
             }
