@@ -26,8 +26,10 @@ Q_SIGNALS:
     void pluggedInChanged(bool pluggedIn);
     void availableChanged(bool available);
 
-    // emitted only for an observed transition from a unplugged to a plugged in state
+    // emitted only for an observed transition from a unplugged to plugged in state
     void devicePluggedIn();
+    // emitted only for an observed transition from a plugged in to unplugged state
+    void deviceUnplugged();
 
 private Q_SLOTS:
     void onPropertiesChanged(const QString &interfaceName, const QVariantMap &changedProperties, const QStringList &invalidatedProperties);

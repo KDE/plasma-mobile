@@ -75,12 +75,17 @@ Item {
         }
     }
 
-    // when device is plugged in, play charging indicator animation
     PowerStatePlugin.PowerStateUtil {
         id: powerStateUtil
 
+        // when device is plugged in, play charging indicator animation
         onDevicePluggedIn: {
             root.showChargingIndicator();
+        }
+
+        // when device is unplugged, wake up the display to help notify of the state change
+        onDeviceUnplugged: {
+            root.wakeUpScreenRequested();
         }
     }
 

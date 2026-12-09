@@ -48,22 +48,30 @@ void PowerStateUtil::refresh()
 
 void PowerStateUtil::setPluggedIn(bool pluggedIn)
 {
-    const bool hadState = m_available;
-    const bool wasPluggedIn = m_pluggedIn;
+    const bool wasAvailable = m_available;
+    const bool valueChanged = m_pluggedIn != pluggedIn;
 
     m_available = true;
     m_pluggedIn = pluggedIn;
 
-    if (!hadState) {
+    if (!wasAvailable) {
         Q_EMIT availableChanged(true);
     }
 
-    if (!hadState || wasPluggedIn != pluggedIn) {
-        Q_EMIT pluggedInChanged(pluggedIn);
+    if (!valueChanged) {
+        return;
     }
 
-    if (hadState && !wasPluggedIn && pluggedIn) {
+    Q_EMIT pluggedInChanged(pluggedIn);
+
+    if (!wasAvailable) {
+        return; // initial state, we return since this was not an observed transition
+    }
+
+    if (pluggedIn) {
         Q_EMIT devicePluggedIn();
+    } else {
+        Q_EMIT deviceUnplugged();
     }
 }
 
