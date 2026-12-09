@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_org.kde.plasma.private.mobileshell\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 05:26+0000\n"
+"POT-Creation-Date: 2026-12-08 04:05+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -53,13 +53,13 @@ msgstr "Xususiyatlar"
 msgid "Clear All Notifications"
 msgstr "Barça bildirişnomalarni tozalaş"
 
-#: qml/actiondrawer/private/QuickSettingsDelegate.qml:37
+#: qml/actiondrawer/private/QuickSettingsDelegate.qml:62
 #, kde-format
 msgctxt "@info:status quick setting is on"
 msgid "On"
 msgstr "Yoqilgan"
 
-#: qml/actiondrawer/private/QuickSettingsDelegate.qml:37
+#: qml/actiondrawer/private/QuickSettingsDelegate.qml:62
 #, kde-format
 msgctxt "@info:status quick setting is off"
 msgid "Off"
@@ -376,23 +376,23 @@ msgctxt "hours remaining, keep short"
 msgid "%1h remaining"
 msgstr "%1 soat qoldi"
 
-#: qml/widgets/notifications/NotificationsWidget.qml:258
+#: qml/widgets/notifications/NotificationsWidget.qml:245
 #, kde-format
 msgid "Notification service not available"
 msgstr "Bildirişnoma xizmati mavjud emas"
 
-#: qml/widgets/notifications/NotificationsWidget.qml:267
+#: qml/widgets/notifications/NotificationsWidget.qml:254
 #, kde-format
 msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2'"
 msgstr "Bildirişnomalar ayni paytda '%1 %2' tomonidan taqdim etilmoqda"
 
-#: qml/widgets/notifications/NotificationsWidget.qml:429
+#: qml/widgets/notifications/NotificationsWidget.qml:413
 #, kde-format
 msgid "Show Fewer"
 msgstr "Kamroq körsatiş"
 
-#: qml/widgets/notifications/NotificationsWidget.qml:431
+#: qml/widgets/notifications/NotificationsWidget.qml:415
 #, kde-format
 msgctxt "Expand to show n more notifications"
 msgid "Show %1 More"

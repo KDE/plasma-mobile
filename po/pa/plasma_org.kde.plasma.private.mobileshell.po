@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 05:26+0000\n"
+"POT-Creation-Date: 2026-12-08 04:05+0000\n"
 "PO-Revision-Date: 2023-04-01 19:29-0700\n"
 "Last-Translator: A S Alam <aalam@satluj.org>\n"
 "Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
@@ -54,14 +54,14 @@ msgstr "ਵਿਸ਼ੇਸ਼ਤਾ"
 msgid "Clear All Notifications"
 msgstr "ਸਾਰੇ ਨੋਟੀਫਿਕੇਸ਼ਨ ਮਿਟਾਓ"
 
-#: qml/actiondrawer/private/QuickSettingsDelegate.qml:37
+#: qml/actiondrawer/private/QuickSettingsDelegate.qml:62
 #, fuzzy, kde-format
 #| msgid "On"
 msgctxt "@info:status quick setting is on"
 msgid "On"
 msgstr "ਚਾਲੂ"
 
-#: qml/actiondrawer/private/QuickSettingsDelegate.qml:37
+#: qml/actiondrawer/private/QuickSettingsDelegate.qml:62
 #, fuzzy, kde-format
 #| msgid "Off"
 msgctxt "@info:status quick setting is off"
@@ -388,23 +388,23 @@ msgctxt "hours remaining, keep short"
 msgid "%1h remaining"
 msgstr "%1 ਘੰਟਾ ਬਾਕੀ"
 
-#: qml/widgets/notifications/NotificationsWidget.qml:258
+#: qml/widgets/notifications/NotificationsWidget.qml:245
 #, kde-format
 msgid "Notification service not available"
 msgstr "ਨੋਟੀਫਿਕੇਸ਼ਨ ਸੇਵਾ ਉਪਲਬਧ ਨਹੀਂ ਹੈ"
 
-#: qml/widgets/notifications/NotificationsWidget.qml:267
+#: qml/widgets/notifications/NotificationsWidget.qml:254
 #, kde-format
 msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2'"
 msgstr "ਨੋਟੀਫਿਕੇਸ਼ਨ ਇਸ ਵੇਲੇ '%1 %2' ਵਲੋਂ ਦਿੱਤੇ ਜਾ ਰਹੇ ਹਨ"
 
-#: qml/widgets/notifications/NotificationsWidget.qml:429
+#: qml/widgets/notifications/NotificationsWidget.qml:413
 #, kde-format
 msgid "Show Fewer"
 msgstr "ਘੱਟ ਵੇਖਾਓ"
 
-#: qml/widgets/notifications/NotificationsWidget.qml:431
+#: qml/widgets/notifications/NotificationsWidget.qml:415
 #, kde-format
 msgctxt "Expand to show n more notifications"
 msgid "Show %1 More"

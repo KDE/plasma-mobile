@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 05:26+0000\n"
+"POT-Creation-Date: 2026-12-08 04:05+0000\n"
 "PO-Revision-Date: 2024-12-15 15:58+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
@@ -54,13 +54,13 @@ msgstr ""
 msgid "Clear All Notifications"
 msgstr ""
 
-#: qml/actiondrawer/private/QuickSettingsDelegate.qml:37
+#: qml/actiondrawer/private/QuickSettingsDelegate.qml:62
 #, kde-format
 msgctxt "@info:status quick setting is on"
 msgid "On"
 msgstr ""
 
-#: qml/actiondrawer/private/QuickSettingsDelegate.qml:37
+#: qml/actiondrawer/private/QuickSettingsDelegate.qml:62
 #, kde-format
 msgctxt "@info:status quick setting is off"
 msgid "Off"
@@ -377,23 +377,23 @@ msgctxt "hours remaining, keep short"
 msgid "%1h remaining"
 msgstr ""
 
-#: qml/widgets/notifications/NotificationsWidget.qml:258
+#: qml/widgets/notifications/NotificationsWidget.qml:245
 #, kde-format
 msgid "Notification service not available"
 msgstr ""
 
-#: qml/widgets/notifications/NotificationsWidget.qml:267
+#: qml/widgets/notifications/NotificationsWidget.qml:254
 #, kde-format
 msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2'"
 msgstr ""
 
-#: qml/widgets/notifications/NotificationsWidget.qml:429
+#: qml/widgets/notifications/NotificationsWidget.qml:413
 #, kde-format
 msgid "Show Fewer"
 msgstr ""
 
-#: qml/widgets/notifications/NotificationsWidget.qml:431
+#: qml/widgets/notifications/NotificationsWidget.qml:415
 #, kde-format
 msgctxt "Expand to show n more notifications"
 msgid "Show %1 More"
