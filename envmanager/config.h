@@ -7,6 +7,7 @@
 #include <utility>
 
 #include <QMap>
+#include <QStandardPaths>
 #include <QString>
 #include <QVariant>
 
@@ -33,11 +34,18 @@ const QMap<QString, QMap<QString, QVariant>> KDEGLOBALS_DEFAULT_SETTINGS = {{"Ge
 const QMap<QString, QMap<QString, QVariant>> KDEGLOBALS_SETTINGS = {{"KDE", {{"LookAndFeelPackage", "org.kde.breeze.mobile"}}}};
 
 // .config/plasma-mobile/kwinrc - non-immutable settings:
-const QMap<QString, QMap<QString, QVariant>> KWINRC_DEFAULT_SETTINGS = {
-    {"Wayland",
-     {
-         {"InputMethod", "/usr/share/applications/org.kde.plasma.keyboard.desktop"} // ensure plasma-keyboard is our default vkbd
-     }}};
+inline QMap<QString, QMap<QString, QVariant>> getKwinrcDefaultSettings()
+{
+    const QString keyboardDesktop = QStandardPaths::locate(QStandardPaths::ApplicationsLocation, QStringLiteral("org.kde.plasma.keyboard.desktop"));
+    if (keyboardDesktop.isEmpty()) {
+        return {};
+    }
+
+    return {{"Wayland",
+             {
+                 {"InputMethod", keyboardDesktop} // ensure plasma-keyboard is our default vkbd
+             }}};
+}
 
 // .config/plasma-mobile/kwinrc - immutable settings:
 QMap<QString, QMap<QString, QVariant>> getKwinrcSettings(KSharedConfig::Ptr m_mobileConfig)

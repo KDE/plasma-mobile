@@ -78,7 +78,7 @@ void Settings::applyMobileConfiguration()
 
         auto kwinrc = KSharedConfig::openConfig(MOBILE_KWINRC_FILE, KConfig::SimpleConfig);
         writeKeys(MOBILE_KWINRC_FILE, kwinrc, kwinSettings);
-        writeKeys(MOBILE_KWINRC_FILE, kwinrc, KWINRC_DEFAULT_SETTINGS); // only write, don't make immutable
+        writeKeys(MOBILE_KWINRC_FILE, kwinrc, getKwinrcDefaultSettings()); // only write, don't make immutable
         kwinrc->sync();
         reloadKWinConfig(kwinrc);
 
