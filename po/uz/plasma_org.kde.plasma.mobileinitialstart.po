@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_org.kde.plasma.mobileinitialstart\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-19 00:48+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -291,17 +291,17 @@ msgstr "Tarmoqqa kiriş uçun Wi-Fi tarmoğiga ulaning."
 msgid "Password…"
 msgstr "Parol…"
 
-#: qml/LandingComponent.qml:105
+#: qml/LandingComponent.qml:95
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Mobile</b>"
 msgstr "<b>Plasma Mobile</b> ga<br/>xuş kelibsiz"
 
-#: qml/LandingComponent.qml:131
+#: qml/LandingComponent.qml:121
 #, kde-format
 msgid "Powered by<br/><b>%1</b>"
 msgstr "<b>%1</b><br/>asosida işlaydi"
 
-#: qml/LandingComponent.qml:152 qml/Wizard.qml:297
+#: qml/LandingComponent.qml:142 qml/Wizard.qml:297
 #, kde-format
 msgid "Next"
 msgstr "Keyingi"

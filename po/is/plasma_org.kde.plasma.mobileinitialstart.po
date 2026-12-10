@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-19 00:48+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-02-16 15:16+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -289,17 +289,17 @@ msgstr "Tengjast WiFi-netkerfi til að fá aðgang að neti."
 msgid "Password…"
 msgstr "Lykilorð…"
 
-#: qml/LandingComponent.qml:105
+#: qml/LandingComponent.qml:95
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Mobile</b>"
 msgstr "Velkomin í<br/><b>Plasma Mobile</b>"
 
-#: qml/LandingComponent.qml:131
+#: qml/LandingComponent.qml:121
 #, kde-format
 msgid "Powered by<br/><b>%1</b>"
 msgstr "Keyrt með<br/><b>%1</b>"
 
-#: qml/LandingComponent.qml:152 qml/Wizard.qml:297
+#: qml/LandingComponent.qml:142 qml/Wizard.qml:297
 #, kde-format
 msgid "Next"
 msgstr "Næsta"

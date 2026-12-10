@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-19 00:48+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-05-16 12:29+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -290,17 +290,17 @@ msgstr "Podłącz się do WiFi, aby uzyskać dostęp do sieci."
 msgid "Password…"
 msgstr "Hasło…"
 
-#: qml/LandingComponent.qml:105
+#: qml/LandingComponent.qml:95
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Mobile</b>"
 msgstr "Witaj w<br/><b>Przenośnej Plazmie</b>"
 
-#: qml/LandingComponent.qml:131
+#: qml/LandingComponent.qml:121
 #, kde-format
 msgid "Powered by<br/><b>%1</b>"
 msgstr "Napędzane przez<br/><b>%1</b>"
 
-#: qml/LandingComponent.qml:152 qml/Wizard.qml:297
+#: qml/LandingComponent.qml:142 qml/Wizard.qml:297
 #, kde-format
 msgid "Next"
 msgstr "Następny"

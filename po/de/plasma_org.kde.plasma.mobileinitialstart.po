@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_org.kde.plasma.mobileinitialstart\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-19 00:48+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-05-21 16:37+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -294,17 +294,17 @@ msgstr "Verbinden Sie sich mit einem WLAN-Netzwerk für den Netzwerkzugang."
 msgid "Password…"
 msgstr "Passwort …"
 
-#: qml/LandingComponent.qml:105
+#: qml/LandingComponent.qml:95
 #, kde-format
 msgid "Welcome to<br/><b>Plasma Mobile</b>"
 msgstr "Willkommen bei<br/><b>Plasma Mobile</b>"
 
-#: qml/LandingComponent.qml:131
+#: qml/LandingComponent.qml:121
 #, kde-format
 msgid "Powered by<br/><b>%1</b>"
 msgstr "Ermöglicht durch<br/><b>%1</b>"
 
-#: qml/LandingComponent.qml:152 qml/Wizard.qml:297
+#: qml/LandingComponent.qml:142 qml/Wizard.qml:297
 #, kde-format
 msgid "Next"
 msgstr "Weiter"
