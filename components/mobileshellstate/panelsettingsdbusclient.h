@@ -5,7 +5,6 @@
 
 #include "plasmashellmobilepanelsinterface.h"
 
-#include <QDBusServiceWatcher>
 #include <QObject>
 #include <QString>
 #include <qqmlregistration.h>
@@ -67,7 +66,6 @@ private:
     void connectSignals();
 
     OrgKdePlasmashellMobilePanelsInterface *m_interface;
-    QDBusServiceWatcher *m_watcher;
 
     QString m_screenName;
 

@@ -3,8 +3,6 @@
 
 #include "panelsettingsdbusclient.h"
 
-#include <QDBusServiceWatcher>
-
 PanelSettingsDBusClient::PanelSettingsDBusClient(QObject *parent)
     : QObject{parent}
     , m_interface{nullptr}

@@ -47,6 +47,6 @@ private:
     QList<InitialStartModule *> m_availableModuleItems;
     QList<InitialStartModule *> m_moduleItems;
 
-    bool m_testingMode;
+    bool m_testingMode = false;
     QQmlEngine *m_engine;
 };

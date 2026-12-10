@@ -19,7 +19,7 @@ class FolioDelegate;
 
 struct FavouritesDelegate {
     std::shared_ptr<FolioDelegate> delegate;
-    qreal xPosition;
+    qreal xPosition{};
 };
 
 class FavouritesModel : public QAbstractListModel

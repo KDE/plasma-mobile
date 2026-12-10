@@ -234,6 +234,8 @@ void FolioPageDelegate::init()
     });
 }
 
+// This factory intentionally hides the base factory to return a page delegate with grid coordinates.
+// cppcheck-suppress duplInheritedMember
 FolioPageDelegate::Ptr FolioPageDelegate::fromJson(QJsonObject &obj, HomeScreen *homeScreen)
 {
     FolioDelegate::Ptr fd = FolioDelegate::fromJson(obj, homeScreen);

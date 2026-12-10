@@ -125,7 +125,7 @@ private:
     QPointF m_lastPos;
 
     // whether to skip trying to measure the swipe threshold
-    bool m_skipSwipeThreshold;
+    bool m_skipSwipeThreshold = false;
 
     // the total amount of distance scrolled
     QPointF m_totalScrollDelta;

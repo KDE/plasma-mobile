@@ -79,9 +79,9 @@ private:
 
 struct ApplicationDelegate {
     std::shared_ptr<FolioDelegate> delegate;
-    int columnIndex;
-    int rowIndex;
-    int pageIndex;
+    int columnIndex{};
+    int rowIndex{};
+    int pageIndex{};
 };
 
 class ApplicationFolderModel : public QAbstractListModel

@@ -16,8 +16,8 @@ public:
     QString region;
     QString city;
     QString comment;
-    bool checked;
-    int offsetFromUtc;
+    bool checked = false;
+    int offsetFromUtc{};
 };
 
 #endif // TIMEZONEDATA_H
