@@ -97,7 +97,7 @@ Loader {
         }
 
         function onWindowActivated(window) {
-            if (window.normalWindow) {
+            if (window && window.normalWindow) {
                 currentWindow = window;
                 window.interactiveMoveResizeFinished.connect((window) => {
                     root.run(window);
