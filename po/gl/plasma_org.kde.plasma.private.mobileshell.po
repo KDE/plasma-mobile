@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 04:05+0000\n"
+"POT-Creation-Date: 2026-12-10 05:26+0000\n"
 "PO-Revision-Date: 2024-11-13 21:22+0100\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -48,6 +48,12 @@ msgstr "Copiar a localización"
 #, kde-format
 msgid "Properties"
 msgstr "Propiedades"
+
+#: qml/actiondrawer/private/BrightnessItem.qml:123
+#, kde-format
+msgctxt "@action:button"
+msgid "Automatic Brightness"
+msgstr ""
 
 #: qml/actiondrawer/private/ContentContainer.qml:151
 #, kde-format

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_org.kde.plasma.private.mobileshell\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 04:05+0000\n"
+"POT-Creation-Date: 2026-12-10 05:26+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -47,6 +47,12 @@ msgstr "Joylaşuvni nusxalaş"
 #, kde-format
 msgid "Properties"
 msgstr "Xususiyatlar"
+
+#: qml/actiondrawer/private/BrightnessItem.qml:123
+#, kde-format
+msgctxt "@action:button"
+msgid "Automatic Brightness"
+msgstr ""
 
 #: qml/actiondrawer/private/ContentContainer.qml:151
 #, kde-format
