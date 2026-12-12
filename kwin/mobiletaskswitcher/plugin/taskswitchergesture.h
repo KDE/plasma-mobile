@@ -132,6 +132,9 @@ private:
     // Whether the switcher was invoked from an app, or the drawer is opened
     bool notHomeScreen() const;
     void updateVelocity(qreal x, qreal y);
+    // Whether the touch was released right after a fast upwards flick
+    bool releasedFromUpwardsFlick() const;
+    qreal now() const;
 
     Intent m_intent = Intent::Undecided;
     bool m_scrubbing = false;
@@ -146,10 +149,17 @@ private:
     qreal m_yVelocity = 0;
     // the first touch event has no velocity yet, it is measured from the second one
     bool m_velocityKnown = false;
-    // the touch position the velocity was last measured at, and the time since
+
+    // the last touch position and when it was handled (ms), -1 before the first touch event
     qreal m_sampleX = 0;
     qreal m_sampleY = 0;
-    QElapsedTimer m_touchTimer;
+    qreal m_sampleTime = -1;
+    // when the velocity was last measured reliably (ms), see updateVelocity()
+    qreal m_velocityTime = -1;
+    // when the velocity last was an upwards flick (ms), -1 if it was not yet
+    qreal m_upwardsFlickTime = -1;
+
+    QElapsedTimer m_clock;
 
     bool m_startedInApp = false;
     bool m_taskDrawerOpened = false;

@@ -14,6 +14,18 @@ static constexpr qreal FLICK_VELOCITY_THRESHOLD = 0.5 * 0.5;
 // Time constant of the velocity filter (s)
 static constexpr qreal VELOCITY_FILTER_TIME_CONSTANT = 0.03;
 
+// Touch events handled closer together than this (ms) arrived in a burst, after the compositor was
+// busy: their timing says nothing about how fast the finger moved, so they are left out of the velocity.
+static constexpr qreal BURST_INTERVAL = 1;
+
+// A gap between touch events longer than this (ms) is most likely the compositor being busy rather
+// than the finger slowing down (that still sends events). It is left out of the velocity as well.
+static constexpr qreal STALL_INTERVAL = 50;
+
+// Releasing the touch within this time (ms) of an upwards flick still counts as a flick,
+// as fingers tend to slow down right before they leave the screen.
+static constexpr qreal RELEASE_FLICK_WINDOW = 80;
+
 // Ratio between the y and x velocity that separates vertical and horizontal flicks.
 // With 1.7, swipes up to ~60 degrees from horizontal are counted as horizontal.
 static constexpr qreal FLICK_DIRECTION_RATIO = 1.7;
@@ -28,6 +40,12 @@ static constexpr qreal SCRUB_MAX_VELOCITY = 2.5;
 TaskSwitcherGesture::TaskSwitcherGesture(QObject *parent)
     : QObject{parent}
 {
+    m_clock.start();
+}
+
+qreal TaskSwitcherGesture::now() const
+{
+    return m_clock.nsecsElapsed() / 1e6;
 }
 
 TaskSwitcherGesture::Intent TaskSwitcherGesture::intent() const
@@ -78,7 +96,9 @@ qreal TaskSwitcherGesture::yVelocity() const
 
 void TaskSwitcherGesture::resetTouch()
 {
-    m_touchTimer.invalidate();
+    m_sampleTime = -1;
+    m_velocityTime = -1;
+    m_upwardsFlickTime = -1;
     m_touchX = 0;
     m_touchY = 0;
     m_xVelocity = 0;
@@ -97,26 +117,45 @@ void TaskSwitcherGesture::moveTouch(qreal x, qreal y)
 
 void TaskSwitcherGesture::updateVelocity(qreal x, qreal y)
 {
-    if (!m_touchTimer.isValid()) {
-        m_sampleX = x;
-        m_sampleY = y;
-        m_touchTimer.start();
+    const qreal time = now();
+    const qreal previousTime = m_sampleTime;
+    const qreal dx = x - m_sampleX;
+    const qreal dy = y - m_sampleY;
+    m_sampleX = x;
+    m_sampleY = y;
+    m_sampleTime = time;
+    if (previousTime < 0) {
         return;
     }
-    const qint64 frameTime = m_touchTimer.restart();
-    if (frameTime == 0) {
-        // Skip because otherwise we get NaN later on. Not sure why this triggers as often as it does
+
+    const qreal frameTime = time - previousTime;
+    if (frameTime < BURST_INTERVAL || frameTime > STALL_INTERVAL) {
+        // the timing is unreliable, keep the velocity from before
         return;
     }
 
     // Implements an exponentially weighted moving average (EWMA) filter (= exponential smoothing)
     // Smoothing factor is approximated each event to achieve a chosen filter time constant
     const qreal smoothingFactor = std::min(frameTime / (1000 * VELOCITY_FILTER_TIME_CONSTANT), 0.8);
-    m_xVelocity += smoothingFactor * ((x - m_sampleX) / frameTime - m_xVelocity);
-    m_yVelocity += smoothingFactor * ((y - m_sampleY) / frameTime - m_yVelocity);
-    m_sampleX = x;
-    m_sampleY = y;
+    m_xVelocity += smoothingFactor * (dx / frameTime - m_xVelocity);
+    m_yVelocity += smoothingFactor * (dy / frameTime - m_yVelocity);
     m_velocityKnown = true;
+    m_velocityTime = time;
+
+    const bool fast = m_xVelocity * m_xVelocity + m_yVelocity * m_yVelocity > FLICK_VELOCITY_THRESHOLD;
+    if (fast && -m_yVelocity > std::abs(m_xVelocity) * FLICK_DIRECTION_RATIO) {
+        m_upwardsFlickTime = time;
+    }
+}
+
+bool TaskSwitcherGesture::releasedFromUpwardsFlick() const
+{
+    if (m_upwardsFlickTime < 0) {
+        return false;
+    }
+    const qreal flickAge = m_velocityTime - m_upwardsFlickTime;
+    const qreal restTime = now() - m_sampleTime;
+    return flickAge < RELEASE_FLICK_WINDOW && restTime < RELEASE_FLICK_WINDOW;
 }
 
 bool TaskSwitcherGesture::notHomeScreen() const
@@ -279,6 +318,9 @@ TaskSwitcherGesture::EndAction TaskSwitcherGesture::endAction() const
     case Intent::HorizontalSwipe:
         return EndAction::QuickSwitch;
     case Intent::TaskSwitcher:
+        if (notHomeScreen() && releasedFromUpwardsFlick()) {
+            return EndAction::Close;
+        }
         return EndAction::OpenSwitcher;
     case Intent::Home:
         return EndAction::Close;
