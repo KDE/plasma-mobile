@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 05:26+0000\n"
-"PO-Revision-Date: 2026-08-01 03:55+0200\n"
+"PO-Revision-Date: 2026-12-11 06:03+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: notifications/notificationfileinfo.cpp:169
 #, kde-format
@@ -54,7 +54,7 @@ msgstr "პარამეტრები"
 #, kde-format
 msgctxt "@action:button"
 msgid "Automatic Brightness"
-msgstr ""
+msgstr "ავტომატური სიკაშკაშე"
 
 #: qml/actiondrawer/private/ContentContainer.qml:151
 #, kde-format

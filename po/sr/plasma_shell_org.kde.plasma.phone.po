@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 12:53+0000\n"
-"PO-Revision-Date: 2026-11-14 19:40+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -81,7 +81,7 @@ msgstr "Системски администратор је ограничио и
 #: contents/lockscreen/ChargingIndicator.qml:73
 msgctxt "%1 is battery percentage"
 msgid "%1% Charged"
-msgstr ""
+msgstr "%1% напуњено"
 
 #: contents/lockscreen/Keypad.qml:174
 msgid "Backspace"
