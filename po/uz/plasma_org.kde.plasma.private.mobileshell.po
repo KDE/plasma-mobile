@@ -52,7 +52,7 @@ msgstr "Xususiyatlar"
 #, kde-format
 msgctxt "@action:button"
 msgid "Automatic Brightness"
-msgstr ""
+msgstr "Avtomatik yorqinlik"
 
 #: qml/actiondrawer/private/ContentContainer.qml:151
 #, kde-format

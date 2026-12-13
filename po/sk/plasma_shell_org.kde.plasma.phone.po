@@ -80,7 +80,7 @@ msgstr "Zmeny rozloženia boli zakázané systémovým administrátorom"
 #: contents/lockscreen/ChargingIndicator.qml:73
 msgctxt "%1 is battery percentage"
 msgid "%1% Charged"
-msgstr ""
+msgstr "Nabité na %1 %"
 
 #: contents/lockscreen/Keypad.qml:174
 msgid "Backspace"

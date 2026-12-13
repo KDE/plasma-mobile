@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 05:26+0000\n"
-"PO-Revision-Date: 2026-11-11 23:01+0200\n"
+"PO-Revision-Date: 2026-12-12 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -55,7 +55,7 @@ msgstr "Свойства"
 #, kde-format
 msgctxt "@action:button"
 msgid "Automatic Brightness"
-msgstr ""
+msgstr "Автояркость"
 
 #: qml/actiondrawer/private/ContentContainer.qml:151
 #, kde-format

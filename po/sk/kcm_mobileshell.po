@@ -77,33 +77,32 @@ msgstr ""
 "Vyžadovať potvrdenie pred zatvorením všetkých aplikácií v prepínači úloh."
 
 #: ui/main.qml:97
-#, fuzzy, kde-format
-#| msgid "Task Switcher"
+#, kde-format
 msgid "Task Switcher Layout"
-msgstr "Prepínač úloh"
+msgstr "Rozloženie prepínača úloh"
 
 #: ui/main.qml:98
 #, kde-format
 msgid "How open apps are arranged in the task switcher."
-msgstr ""
+msgstr "Ako sú otvorené aplikácie usporiadané v prepínači úloh."
 
 #: ui/main.qml:101
 #, kde-format
 msgctxt "Task switcher layout"
 msgid "Automatic"
-msgstr ""
+msgstr "Automatické"
 
 #: ui/main.qml:102
 #, kde-format
 msgctxt "Task switcher layout, a single row of apps"
 msgid "Carousel"
-msgstr ""
+msgstr "Karusel"
 
 #: ui/main.qml:103
 #, kde-format
 msgctxt "Task switcher layout, multiple rows of apps"
 msgid "Grid"
-msgstr ""
+msgstr "Mriežka"
 
 #: ui/main.qml:118
 #, kde-format
@@ -308,16 +307,14 @@ msgid "Reset to default duration"
 msgstr "Obnoviť predvolené trvanie"
 
 #: ui/VibrationForm.qml:69
-#, fuzzy, kde-format
-#| msgid "Vibration duration (ms)"
+#, kde-format
 msgid "Notification Vibrations"
-msgstr "Trvanie vibrácie (ms)"
+msgstr "Vibrácie pri upozorneniach"
 
 #: ui/VibrationForm.qml:70
-#, fuzzy, kde-format
-#| msgid "Whether to hide the navigation panel."
+#, kde-format
 msgid "Whether to vibrate when a notification is shown."
-msgstr "Či sa má skryť navigačný panel."
+msgstr "Či sa má pri zobrazení upozornenia vibrovať."
 
 #: ui/VibrationForm.qml:81
 #, kde-format

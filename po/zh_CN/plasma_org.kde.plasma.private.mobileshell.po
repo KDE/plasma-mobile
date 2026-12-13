@@ -54,7 +54,7 @@ msgstr "属性"
 #, kde-format
 msgctxt "@action:button"
 msgid "Automatic Brightness"
-msgstr ""
+msgstr "自动调整亮度"
 
 #: qml/actiondrawer/private/ContentContainer.qml:151
 #, kde-format
