@@ -66,6 +66,16 @@ ContainmentItem {
         screenGeometry: Plasmoid.containment.screenGeometry
     }
 
+    readonly property bool wallpaperSelectorActive: wallpaperSelectorLoader.active
+
+    function closeWallpaperSelector() {
+        if (wallpaperSelectorLoader.item) {
+            wallpaperSelectorLoader.item.close();
+        } else {
+            wallpaperSelectorLoader.active = false;
+        }
+    }
+
     function homeAction() {
         const isInWindow = (!WindowPlugin.WindowUtil.isShowingDesktop && windowMaximizedTracker.showingWindow);
 
@@ -85,12 +95,20 @@ ContainmentItem {
                 WindowPlugin.WindowUtil.minimizeAll();
             }
 
-            // Always ensure settings view is closed
+            // Always ensure settings view and wallpaper selector are closed
             if (folio.HomeScreenState.viewState == Folio.HomeScreenState.SettingsView) {
                 folio.HomeScreenState.closeSettingsView();
             }
+            if (wallpaperSelectorLoader.active) {
+                closeWallpaperSelector();
+            }
 
         } else { // If we are already on the homescreen
+            if (wallpaperSelectorLoader.active) {
+                closeWallpaperSelector();
+                return;
+            }
+
             switch (folio.HomeScreenState.viewState) {
                 case Folio.HomeScreenState.PageView:
                     if (folio.HomeScreenState.currentPage === 0) {
@@ -160,6 +178,7 @@ ContainmentItem {
                 folio: root.folio
                 maskManager: root.maskManager
                 anchors.fill: parent
+                interactive: !root.wallpaperSelectorActive
 
                 topMargin: homeScreen.topMargin
                 bottomMargin: homeScreen.bottomMargin

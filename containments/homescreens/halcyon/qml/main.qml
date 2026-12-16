@@ -26,6 +26,16 @@ ContainmentItem {
         forceActiveFocus();
     }
 
+    readonly property bool wallpaperSelectorActive: wallpaperSelectorLoader.active
+
+    function closeWallpaperSelector() {
+        if (wallpaperSelectorLoader.item) {
+            wallpaperSelectorLoader.item.close();
+        } else {
+            wallpaperSelectorLoader.active = false;
+        }
+    }
+
     Plasmoid.onActivated: {
         // there's a couple of steps:
         // - minimize windows (only if we are in an app)
@@ -38,14 +48,19 @@ ContainmentItem {
         }
 
         if (!WindowPlugin.WindowUtil.isShowingDesktop && windowMaximizedTracker.showingWindow || search.isOpen) {
-            // Always close the search widget as well
+            // Always close the search widget and wallpaper selector as well
             if (search.isOpen) {
                 search.close();
+            }
+            if (wallpaperSelectorLoader.active) {
+                closeWallpaperSelector();
             }
 
             halcyonHomeScreen.page = 0;
 
             WindowPlugin.WindowUtil.isShowingDesktop = true;
+        } else if (wallpaperSelectorLoader.active) {
+            closeWallpaperSelector();
         } else if (halcyonHomeScreen.page == 0) {
             halcyonHomeScreen.page = 1;
         } else {
@@ -118,6 +133,9 @@ ContainmentItem {
 
         onHomeTriggered: {
             search.close();
+            if (root.wallpaperSelectorActive) {
+                root.closeWallpaperSelector();
+            }
         }
 
         // homescreen component
@@ -133,7 +151,7 @@ ContainmentItem {
                 rightMargin: homeScreen.rightMargin
 
                 searchWidget: search
-                interactive: true
+                interactive: !root.wallpaperSelectorActive
 
                 onWallpaperSelectorTriggered: wallpaperSelectorLoader.active = true
             }
