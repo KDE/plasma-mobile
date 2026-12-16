@@ -4,6 +4,13 @@
 #include "foliodelegate.h"
 #include "homescreenstate.h"
 
+#include <QQmlEngine>
+
+static void setCppOwnership(FolioDelegate *delegate)
+{
+    QQmlEngine::setObjectOwnership(delegate, QQmlEngine::CppOwnership);
+}
+
 FolioDelegate::FolioDelegate(QObject *parent)
     : QObject{parent}
     , m_type{FolioDelegate::None}
@@ -11,6 +18,7 @@ FolioDelegate::FolioDelegate(QObject *parent)
     , m_folder{nullptr}
     , m_widget{nullptr}
 {
+    setCppOwnership(this);
 }
 
 FolioDelegate::FolioDelegate(FolioApplication::Ptr application, QObject *parent)
@@ -20,6 +28,7 @@ FolioDelegate::FolioDelegate(FolioApplication::Ptr application, QObject *parent)
     , m_folder{nullptr}
     , m_widget{nullptr}
 {
+    setCppOwnership(this);
 }
 
 FolioDelegate::FolioDelegate(FolioApplicationFolder::Ptr folder, QObject *parent)
@@ -29,6 +38,7 @@ FolioDelegate::FolioDelegate(FolioApplicationFolder::Ptr folder, QObject *parent
     , m_folder{folder}
     , m_widget{nullptr}
 {
+    setCppOwnership(this);
 }
 
 FolioDelegate::FolioDelegate(FolioWidget::Ptr widget, QObject *parent)
@@ -38,6 +48,7 @@ FolioDelegate::FolioDelegate(FolioWidget::Ptr widget, QObject *parent)
     , m_folder{nullptr}
     , m_widget{widget}
 {
+    setCppOwnership(this);
 }
 
 FolioDelegate::Ptr FolioDelegate::fromJson(QJsonObject &obj, HomeScreen *homeScreen)
