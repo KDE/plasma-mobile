@@ -42,9 +42,9 @@ ColumnLayout {
         Layout.bottomMargin: Kirigami.Units.largeSpacing
 
         FormCard.FormCard {
+            autoSeparators: true
 
             FormCard.FormComboBoxDelegate {
-                id: wallpaperPluginSelectComboBox
                 text: i18nd("plasma_shell_org.kde.plasma.desktop", "Wallpaper Plugin")
                 description: i18n("The wallpaper plugin to use.")
 
@@ -70,8 +70,6 @@ ColumnLayout {
                     return -1;
                 }
             }
-
-            FormCard.FormDelegateSeparator { above: wallpaperPluginSelectComboBox }
 
             FormCard.AbstractFormDelegate {
                 id: wallpaperPluginButton

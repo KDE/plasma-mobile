@@ -108,6 +108,8 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormComboBoxDelegate {
             id: statusBarScaleFactorDelegate
 
@@ -130,6 +132,7 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
         visible: enabledRepeater.count > 0
 
         ListView {
@@ -173,6 +176,7 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
         visible: disabledRepeater.count > 0
 
         ListView {

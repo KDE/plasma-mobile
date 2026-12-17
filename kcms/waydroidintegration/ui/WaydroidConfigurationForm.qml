@@ -20,6 +20,8 @@ ColumnLayout {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormTextDelegate {
             text: i18n("IP address")
             description: AIP.WaydroidDBusClient.ipAddress
@@ -94,6 +96,7 @@ ColumnLayout {
 
     FormCard.FormCard {
         id: infoMessage
+        autoSeparators: true
         visible: false
 
         Kirigami.Theme.inherit: false
@@ -115,6 +118,8 @@ ColumnLayout {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormSwitchDelegate {
             id: multiWindows
             text: i18n("Multi Windows")
@@ -126,8 +131,6 @@ ColumnLayout {
             }
         }
 
-        FormCard.FormDelegateSeparator { above: multiWindows; below: suspend }
-
         FormCard.FormSwitchDelegate {
             id: suspend
             text: i18n("Suspend")
@@ -138,8 +141,6 @@ ColumnLayout {
                 infoMessage.visible = true
             }
         }
-
-        FormCard.FormDelegateSeparator { above: suspend; below: uevent }
 
         FormCard.FormSwitchDelegate {
             id: uevent

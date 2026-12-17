@@ -28,16 +28,14 @@ KCM.SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             FormCard.FormButtonDelegate {
-                id: shellVibrationsButton
                 text: i18n("Shell Vibrations")
                 onClicked: kcm.push("VibrationForm.qml")
             }
 
-            FormCard.FormDelegateSeparator { above: shellVibrationsButton; below: animationsSwitch }
-
             FormCard.FormSwitchDelegate {
-                id: animationsSwitch
                 text: i18n("Animations")
                 description: i18n("If this is off, animations will be reduced as much as possible.")
                 checked: ShellSettings.Settings.animationsEnabled
@@ -48,10 +46,7 @@ KCM.SimpleKCM {
                 }
             }
 
-            FormCard.FormDelegateSeparator { above: shellVibrationsButton; below: animationsSwitch }
-
             FormCard.FormSwitchDelegate {
-                id: autoHidePanels
                 text: i18n("Auto Hide Panels")
                 description: i18n("Auto-hide the status and navigation panels to allow applications to always be in fullscreen.")
                 checked: ShellSettings.Settings.autoHidePanelsEnabled
@@ -61,8 +56,6 @@ KCM.SimpleKCM {
                     }
                 }
             }
-
-            FormCard.FormDelegateSeparator { above: autoHidePanels; below: doubleTapWakeup }
 
             FormCard.FormSwitchDelegate {
                 id: doubleTapWakeup
@@ -76,10 +69,7 @@ KCM.SimpleKCM {
                 }
             }
 
-            FormCard.FormDelegateSeparator { above: autoHidePanels; below: doubleTapWakeup }
-
             FormCard.FormSwitchDelegate {
-                id: confirmCloseAll
                 text: i18n("Confirm Close All")
                 description: i18n("Require confirmation before closing all apps in the task switcher.")
                 checked: ShellSettings.Settings.confirmCloseAllEnabled
@@ -90,10 +80,7 @@ KCM.SimpleKCM {
                 }
             }
 
-            FormCard.FormDelegateSeparator { above: confirmCloseAll; below: taskSwitcherLayoutDelegate }
-
             FormCard.FormComboBoxDelegate {
-                id: taskSwitcherLayoutDelegate
                 text: i18n("Task Switcher Layout")
                 description: i18n("How open apps are arranged in the task switcher.")
 
@@ -119,6 +106,8 @@ KCM.SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             FormCard.FormSwitchDelegate {
                 id: dateInStatusBar
                 text: i18n("Date in status bar")
@@ -131,8 +120,6 @@ KCM.SimpleKCM {
                 }
             }
 
-            FormCard.FormDelegateSeparator { above: quickSettingsButton; below: topLeftActionDrawerModeDelegate }
-
             FormCard.FormSwitchDelegate {
                 id: showBatteryPercentage
                 text: i18n("Battery Percentage")
@@ -144,8 +131,6 @@ KCM.SimpleKCM {
                     }
                 }
             }
-
-            FormCard.FormDelegateSeparator { above: quickSettingsButton; below: topLeftActionDrawerModeDelegate }
 
             FormCard.FormComboBoxDelegate {
                 id: statusBarScaleFactorDelegate
@@ -179,20 +164,17 @@ KCM.SimpleKCM {
 
         FormCard.FormCard {
             id: quickSettings
+            autoSeparators: true
 
             property string pinnedString: i18nc("Pinned action drawer mode", "Pinned Mode")
             property string expandedString: i18nc("Expanded action drawer mode", "Expanded Mode")
 
             FormCard.FormButtonDelegate {
-                id: quickSettingsButton
                 text: i18n("Quick Settings")
                 onClicked: kcm.push("QuickSettingsForm.qml")
             }
 
-            FormCard.FormDelegateSeparator { above: quickSettingsButton; below: topLeftActionDrawerModeDelegate }
-
             FormCard.FormComboBoxDelegate {
-                id: topLeftActionDrawerModeDelegate
                 text: i18n("Top Left Drawer Mode")
                 description: i18n("Mode when opening from the top left.")
 
@@ -211,10 +193,7 @@ KCM.SimpleKCM {
                 onCurrentValueChanged: ShellSettings.Settings.actionDrawerTopLeftMode = currentValue
             }
 
-            FormCard.FormDelegateSeparator { above: topLeftActionDrawerModeDelegate; below: topRightActionDrawerModeDelegate }
-
             FormCard.FormComboBoxDelegate {
-                id: topRightActionDrawerModeDelegate
                 text: i18n("Top Right Drawer Mode")
                 description: i18n("Mode when opening from the top right.")
 
@@ -240,12 +219,13 @@ KCM.SimpleKCM {
 
         FormCard.FormCard {
             id: quickActionButtons
+            autoSeparators: true
+
             property string noneString: i18nc("@item:inlistbox", "None")
             property string flashlightString: i18nc("@item:inlistbox", "Flashlight")
             property string cameraString: i18nc("@item:inlistbox", "Camera")
 
             FormCard.FormComboBoxDelegate {
-                id: lockscreenLeftButtonDelegate
                 text: i18nc("@label:listbox", "Left button")
 
                 model: [
@@ -264,10 +244,7 @@ KCM.SimpleKCM {
                 onCurrentValueChanged: ShellSettings.Settings.lockscreenLeftButtonAction = currentValue
             }
 
-            FormCard.FormDelegateSeparator { above: lockscreenRightButtonDelegate; below: lockscreenLeftButtonDelegate }
-
             FormCard.FormComboBoxDelegate {
-                id: lockscreenRightButtonDelegate
                 text: i18nc("@label:listbox", "Right button")
 
                 model: [

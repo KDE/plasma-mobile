@@ -32,6 +32,8 @@ SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             Kirigami.Theme.inherit: false
             Kirigami.Theme.colorSet: Kirigami.Theme.Complementary
 
@@ -57,6 +59,8 @@ SimpleKCM {
 
         FormCard.FormCard {
             id: iconsCard
+            autoSeparators: true
+
             readonly property bool isVerticalOrientation: folio.HomeScreenState.pageOrientation === Folio.HomeScreenState.RegularPosition ||
                                                             folio.HomeScreenState.pageOrientation === Folio.HomeScreenState.RotateUpsideDown
 
@@ -112,8 +116,9 @@ SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             FormCard.FormSwitchDelegate {
-                id: showLabelsOnHomeScreen
                 text: i18n("Show labels on homescreen")
                 checked: folio.FolioSettings.showPagesAppLabels
                 onCheckedChanged: {
@@ -123,10 +128,7 @@ SimpleKCM {
                 }
             }
 
-            FormCard.FormDelegateSeparator { above: showLabelsOnHomeScreen; below: showLabelsInFavourites }
-
             FormCard.FormSwitchDelegate {
-                id: showLabelsInFavourites
                 text: i18n("Show labels in favorites bar")
                 checked: folio.FolioSettings.showFavouritesAppLabels
                 onCheckedChanged: {
@@ -135,8 +137,6 @@ SimpleKCM {
                     }
                 }
             }
-
-            FormCard.FormDelegateSeparator { above: showLabelsInFavourites; below: lockLayout }
 
             FormCard.FormSwitchDelegate {
                 id: lockLayout
@@ -148,8 +148,6 @@ SimpleKCM {
                     }
                 }
             }
-
-            FormCard.FormDelegateSeparator { above: lockLayout; below: pageTransitionCombobox }
 
             FormCard.FormComboBoxDelegate {
                 id: pageTransitionCombobox
@@ -176,10 +174,7 @@ SimpleKCM {
                 onCurrentValueChanged: folio.FolioSettings.pageTransitionEffect = currentValue
             }
 
-            FormCard.FormDelegateSeparator { above: pageTransitionCombobox; below: doubleTapToLockSwitch }
-
             FormCard.FormSwitchDelegate {
-                id: doubleTapToLockSwitch
                 text: i18n("Double tap to lock device")
                 checked: folio.FolioSettings.doubleTapToLock
                 onCheckedChanged: {
@@ -195,6 +190,8 @@ SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             FormCard.FormSwitchDelegate {
                 text: i18n("Show background")
                 checked: folio.FolioSettings.showFavouritesBarBackground
@@ -211,6 +208,8 @@ SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             FormCard.FormComboBoxDelegate {
                 id: wallpaperBlurCombobox
                 text: i18n("Wallpaper blur effect")
@@ -236,19 +235,16 @@ SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
             Layout.bottomMargin: Kirigami.Units.gridUnit
 
             FormCard.FormButtonDelegate {
-                id: exportSettings
                 text: i18n("Export layout")
                 icon.name: 'document-export'
                 onClicked: exportFileDialog.open()
             }
 
-            FormCard.FormDelegateSeparator { above: exportSettings; below: importSettings }
-
             FormCard.FormButtonDelegate {
-                id: importSettings
                 text: i18n("Import layout")
                 icon.name: 'document-import'
                 onClicked: importFileDialog.open()

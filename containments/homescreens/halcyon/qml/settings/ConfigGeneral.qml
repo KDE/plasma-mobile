@@ -27,8 +27,9 @@ Kirigami.ScrollablePage {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             FormCard.FormComboBoxDelegate {
-                id: wallpaperBlurCombobox
                 text: i18n("Wallpaper blur effect")
 
                 model: [
@@ -47,10 +48,7 @@ Kirigami.ScrollablePage {
                 onCurrentValueChanged: Plasmoid.settings.wallpaperBlurEffect = currentValue
             }
 
-            FormCard.FormDelegateSeparator { above: wallpaperBlurCombobox; below: doubleTapToSleepSwitch }
-
             FormCard.FormSwitchDelegate {
-                id: doubleTapToSleepSwitch
                 text: i18n("Double tap to lock device")
                 checked: Plasmoid.settings.doubleTapToLock
                 onCheckedChanged: {

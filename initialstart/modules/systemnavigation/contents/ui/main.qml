@@ -41,6 +41,7 @@ InitialStartModule {
             }
 
             FormCard.FormCard {
+                autoSeparators: true
                 maximumWidth: root.cardWidth
                 Layout.topMargin: Kirigami.Units.gridUnit
                 Layout.fillWidth: true
@@ -62,6 +63,7 @@ InitialStartModule {
             }
 
             FormCard.FormCard {
+                autoSeparators: true
                 maximumWidth: root.cardWidth
                 Layout.topMargin: Kirigami.Units.largeSpacing
                 Layout.fillWidth: true

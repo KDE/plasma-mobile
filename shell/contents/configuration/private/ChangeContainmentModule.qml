@@ -27,6 +27,8 @@ ColumnLayout {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         Repeater {
             model: configDialog.containmentPluginsConfigModel
             delegate: FormCard.FormRadioDelegate {
