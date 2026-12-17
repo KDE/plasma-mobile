@@ -21,8 +21,6 @@
 #include <QTimer>
 #include <QtConcurrent/QtConcurrentRun>
 
-constexpr int SCREENSHOT_DELAY = 200;
-
 /* -- Static Helpers --------------------------------------------------------------------------- */
 
 static QImage allocateImage(const QVariantMap &metadata)
@@ -77,34 +75,31 @@ ScreenShotUtil::ScreenShotUtil(QObject *parent)
 
 void ScreenShotUtil::takeScreenShot()
 {
-    // wait ~200 ms to wait for rest of animations
-    QTimer::singleShot(SCREENSHOT_DELAY, [this]() {
-        int lPipeFds[2];
-        if (pipe2(lPipeFds, O_CLOEXEC) != 0) {
-            qWarning() << "Could not take screenshot";
-            return;
+    int lPipeFds[2];
+    if (pipe2(lPipeFds, O_CLOEXEC) != 0) {
+        qWarning() << "Could not take screenshot";
+        return;
+    }
+
+    // We don't have access to the ScreenPool so we'll just take the first screen
+    QVariantMap options;
+    options.insert(QStringLiteral("native-resolution"), true);
+    options.insert(QStringLiteral("hide-caller-windows"), false);
+
+    auto pendingCall = m_screenshotInterface->CaptureScreen(qGuiApp->screens().constFirst()->name(), options, QDBusUnixFileDescriptor(lPipeFds[1]));
+    close(lPipeFds[1]);
+    auto pipeFileDescriptor = lPipeFds[0];
+
+    auto watcher = new QDBusPendingCallWatcher(pendingCall, this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, pipeFileDescriptor]() {
+        watcher->deleteLater();
+        const QDBusPendingReply<QVariantMap> reply = *watcher;
+
+        if (reply.isError()) {
+            qWarning() << "Screenshot request failed:" << reply.error().message();
+        } else {
+            handleMetaDataReceived(reply, pipeFileDescriptor);
         }
-
-        // We don't have access to the ScreenPool so we'll just take the first screen
-        QVariantMap options;
-        options.insert(QStringLiteral("native-resolution"), true);
-        options.insert(QStringLiteral("hide-caller-windows"), false);
-
-        auto pendingCall = m_screenshotInterface->CaptureScreen(qGuiApp->screens().constFirst()->name(), options, QDBusUnixFileDescriptor(lPipeFds[1]));
-        close(lPipeFds[1]);
-        auto pipeFileDescriptor = lPipeFds[0];
-
-        auto watcher = new QDBusPendingCallWatcher(pendingCall, this);
-        connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, pipeFileDescriptor]() {
-            watcher->deleteLater();
-            const QDBusPendingReply<QVariantMap> reply = *watcher;
-
-            if (reply.isError()) {
-                qWarning() << "Screenshot request failed:" << reply.error().message();
-            } else {
-                handleMetaDataReceived(reply, pipeFileDescriptor);
-            }
-        });
     });
 }
 
