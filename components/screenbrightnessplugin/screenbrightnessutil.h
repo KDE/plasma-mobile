@@ -27,6 +27,7 @@ public:
 
     int brightness() const;
     void setBrightness(int brightness);
+    Q_INVOKABLE void setBrightnessSilent(int brightness);
 
     int maxBrightness() const;
 

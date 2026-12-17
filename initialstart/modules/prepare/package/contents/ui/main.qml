@@ -76,7 +76,7 @@ InitialStartModule {
                                 from: 1
                                 to: screenBrightness.maxBrightness
                                 value: screenBrightness.brightness
-                                onMoved: screenBrightness.brightness = value;
+                                onMoved: screenBrightness.setBrightnessSilent(Math.round(value));
 
                                 // HACK: for some reason, the slider initial value doesn't set without being done after the component completes loading
                                 Timer {

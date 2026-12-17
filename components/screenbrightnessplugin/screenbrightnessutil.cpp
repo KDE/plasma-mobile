@@ -54,6 +54,11 @@ void ScreenBrightnessUtil::setBrightness(int brightness)
     m_brightnessInterface->setBrightness(brightness);
 }
 
+void ScreenBrightnessUtil::setBrightnessSilent(int brightness)
+{
+    m_brightnessInterface->setBrightnessSilent(brightness);
+}
+
 int ScreenBrightnessUtil::maxBrightness() const
 {
     return m_maxBrightness;
