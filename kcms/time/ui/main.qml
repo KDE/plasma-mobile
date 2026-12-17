@@ -32,8 +32,9 @@ SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             FormCard.FormSwitchDelegate {
-                id: hourFormatSwitch
                 text: i18n("24-Hour Format")
                 description: i18n("Whether to use a 24-hour format for clocks.")
                 checked: kcm.twentyFour
@@ -43,10 +44,7 @@ SimpleKCM {
                 }
             }
 
-            FormCard.FormDelegateSeparator { above: hourFormatSwitch; below: timeZoneSelect }
-
             FormCard.FormButtonDelegate {
-                id: timeZoneSelect
                 text: i18n("Timezone")
                 description: kcm.timeZone
                 onClicked: timeZonePickerDialog.open()
@@ -58,6 +56,8 @@ SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             FormCard.FormSwitchDelegate {
                 id: ntpCheckBox
                 text: i18n("Automatic Time Synchronization")
@@ -69,10 +69,7 @@ SimpleKCM {
                 }
             }
 
-            FormCard.FormDelegateSeparator { above: ntpCheckBox; below: timeSelect }
-
             FormCard.FormButtonDelegate {
-                id: timeSelect
                 enabled: !ntpCheckBox.checked
                 icon.name: "clock"
                 text: i18n("System Time")
@@ -80,10 +77,7 @@ SimpleKCM {
                 onClicked: timePickerDialog.open()
             }
 
-            FormCard.FormDelegateSeparator { above: timeSelect; below: dateSelect }
-
             FormCard.FormButtonDelegate {
-                id: dateSelect
                 text: i18n("System Date")
                 description: kcm.currentDate.toLocaleDateString(Qt.locale(), Locale.LongFormat)
                 icon.name: "view-calendar"

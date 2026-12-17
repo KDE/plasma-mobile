@@ -85,6 +85,8 @@ KCM.SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             Repeater {
                 model: AIP.WaydroidDBusClient.applicationListModel
 

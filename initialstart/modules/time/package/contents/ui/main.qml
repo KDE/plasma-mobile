@@ -40,6 +40,7 @@ InitialStartModule {
             }
 
             FormCard.FormCard {
+                autoSeparators: true
                 maximumWidth: root.cardWidth
 
                 Layout.alignment: Qt.AlignTop | Qt.AlignHCenter
@@ -58,6 +59,7 @@ InitialStartModule {
             }
 
             FormCard.FormCard {
+                autoSeparators: true
                 maximumWidth: root.cardWidth
 
                 Layout.fillHeight: true

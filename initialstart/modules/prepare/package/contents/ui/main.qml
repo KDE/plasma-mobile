@@ -52,6 +52,7 @@ InitialStartModule {
 
                 FormCard.FormCard {
                     id: brightnessCard
+                    autoSeparators: true
                     visible: screenBrightness.brightnessAvailable
                     maximumWidth: root.cardWidth
 
@@ -108,6 +109,7 @@ InitialStartModule {
 
                 FormCard.FormCard {
                     id: scalingCard
+                    autoSeparators: true
                     maximumWidth: root.cardWidth
 
                     Layout.alignment: Qt.AlignTop | Qt.AlignHCenter
@@ -128,6 +130,7 @@ InitialStartModule {
 
                 FormCard.FormCard {
                     id: darkThemeCard
+                    autoSeparators: true
                     maximumWidth: root.cardWidth
 
                     Layout.alignment: Qt.AlignTop | Qt.AlignHCenter

@@ -71,6 +71,7 @@ InitialStartModule {
             }
 
             FormCard.FormCard {
+                autoSeparators: true
                 visible: root.modem && root.modem.mobileDataSupported
                 maximumWidth: root.cardWidth
 
@@ -88,6 +89,7 @@ InitialStartModule {
             }
 
             FormCard.FormCard {
+                autoSeparators: true
                 visible: root.modem && !root.modem.simEmpty
                 maximumWidth: root.cardWidth
 

@@ -90,7 +90,7 @@ find_package(QCoro6 REQUIRED COMPONENTS DBus Qml)
 qcoro_enable_coroutines()
 kde_enable_exceptions()
 
-find_package(KF6KirigamiAddons 0.6 REQUIRED)
+find_package(KF6KirigamiAddons 1.15.0 REQUIRED)
 find_package(epoxy REQUIRED)
 find_package(XCB REQUIRED COMPONENTS XCB)
 find_package(KWin ${PROJECT_DEP_VERSION} REQUIRED COMPONENTS

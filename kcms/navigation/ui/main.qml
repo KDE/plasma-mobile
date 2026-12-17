@@ -167,6 +167,7 @@ KCM.SimpleKCM {
         }
         FormCard.FormCard {
             id: gestureSelectionCard
+            autoSeparators: true
 
             Controls.ButtonGroup {
                 id: positionGroup
@@ -187,10 +188,7 @@ KCM.SimpleKCM {
                 onClicked: ShellSettings.Settings.navigationPanelEnabled = false;
             }
 
-            FormCard.FormDelegateSeparator { visible: keyboardToggleDelegate.visible; above: gesturesRadio; below: keyboardToggleDelegate }
-
             FormCard.FormSwitchDelegate {
-                id: keyboardToggleDelegate
                 visible: ShellSettings.Settings.navigationPanelEnabled
                 text: i18n("Always show keyboard toggle")
                 description: i18n("Whether to always show the keyboard toggle button on the navigation panel.")
@@ -202,10 +200,7 @@ KCM.SimpleKCM {
                 }
             }
 
-            FormCard.FormDelegateSeparator { visible: gesturePanelToggleDelegate.visible }
-
             FormCard.FormSwitchDelegate {
-                id: gesturePanelToggleDelegate
                 visible: !ShellSettings.Settings.navigationPanelEnabled
                 text: i18n("Show gesture handle")
                 description: i18n("Whether to add a panel on the bottom with a gesture handle.")

@@ -41,6 +41,7 @@ KCM.SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
             Layout.fillWidth: true
 
             FormCard.FormTextDelegate {
@@ -48,12 +49,7 @@ KCM.SimpleKCM {
                 description: kcm.distroInfo.name
             }
 
-            FormCard.FormDelegateSeparator {
-                visible: webpageDelegate.visible
-            }
-
             FormCard.FormButtonDelegate {
-                id: webpageDelegate
                 visible: kcm.distroInfo.homeUrl
                 text: i18n("Webpage")
                 description: kcm.distroInfo.homeUrl
@@ -69,21 +65,16 @@ KCM.SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
             visible: kcm.vendorInfoTitle !== ""
+
             Repeater {
                 model: kcm.vendorInfo
-                ColumnLayout {
-                    id: delegate
-
+                FormCard.FormTextDelegate {
                     required property var modelData
 
-                    spacing: 0
-
-                    FormCard.FormTextDelegate {
-                        text: delegate.modelData.Key
-                        description: delegate.modelData.Value
-                    }
-                    FormCard.FormDelegateSeparator {}
+                    text: modelData.Key
+                    description: modelData.Value
                 }
             }
         }
@@ -93,33 +84,27 @@ KCM.SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             FormCard.FormTextDelegate {
                 text: i18n("KDE Plasma Version")
                 description: kcm.softwareInfo.plasmaVersion
             }
-
-            FormCard.FormDelegateSeparator {}
 
             FormCard.FormTextDelegate {
                 text: i18n("KDE Frameworks Version")
                 description: kcm.softwareInfo.frameworksVersion
             }
 
-            FormCard.FormDelegateSeparator {}
-
             FormCard.FormTextDelegate {
                 text: i18n("Qt Version")
                 description: kcm.softwareInfo.qtVersion
             }
 
-            FormCard.FormDelegateSeparator {}
-
             FormCard.FormTextDelegate {
                 text: i18n("Kernel Version")
                 description: kcm.softwareInfo.kernelRelease
             }
-
-            FormCard.FormDelegateSeparator {}
 
             FormCard.FormTextDelegate {
                 text: i18n("OS Type")
@@ -132,12 +117,12 @@ KCM.SimpleKCM {
         }
 
         FormCard.FormCard {
+            autoSeparators: true
+
             FormCard.FormTextDelegate {
                 text: i18np("Processor", "Processors", kcm.hardwareInfo.processorCount);
                 description: kcm.hardwareInfo.processors
             }
-
-            FormCard.FormDelegateSeparator {}
 
             FormCard.FormTextDelegate {
                 text: i18n("Memory")

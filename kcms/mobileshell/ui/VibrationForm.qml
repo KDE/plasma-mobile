@@ -18,10 +18,10 @@ FormCard.FormCardPage {
     title: i18n("Shell Vibrations")
 
     FormCard.FormCard {
+        autoSeparators: true
         Layout.topMargin: Kirigami.Units.gridUnit
 
         FormCard.FormSwitchDelegate {
-            id: shellVibrationsSwitch
             text: i18n("Shell Vibrations")
             description: i18n("Whether to have vibrations enabled in the shell.")
             checked: ShellSettings.Settings.vibrationsEnabled
@@ -31,8 +31,6 @@ FormCard.FormCardPage {
                 }
             }
         }
-
-        FormCard.FormDelegateSeparator { above: shellVibrationsSwitch; below: vibrationDurationDelegate }
 
         FormCard.FormSpinBoxDelegate {
             id: vibrationDurationDelegate
@@ -47,10 +45,7 @@ FormCard.FormCardPage {
             onValueModified: ShellSettings.Settings.vibrationDuration = value
         }
 
-        FormCard.FormDelegateSeparator { above: vibrationDurationDelegate; below: resetDurationButton }
-
         FormCard.FormButtonDelegate {
-            id: resetDurationButton
             icon.name: "edit-reset"
             text: i18n("Reset to default duration")
             enabled: ShellSettings.Settings.vibrationsEnabled
@@ -62,6 +57,7 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
         Layout.topMargin: Kirigami.Units.gridUnit
 
         FormCard.FormSwitchDelegate {

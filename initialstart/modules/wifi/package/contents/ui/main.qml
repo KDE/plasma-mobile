@@ -76,6 +76,7 @@ InitialStartModule {
 
             FormCard.FormCard {
                 id: savedCard
+                autoSeparators: true
                 maximumWidth: root.cardWidth
                 visible: enabledConnections.wirelessEnabled && count > 0
 
@@ -108,6 +109,7 @@ InitialStartModule {
             }
 
             FormCard.FormCard {
+                autoSeparators: true
                 Layout.fillHeight: true
                 maximumWidth: root.cardWidth
                 visible: enabledConnections.wirelessEnabled

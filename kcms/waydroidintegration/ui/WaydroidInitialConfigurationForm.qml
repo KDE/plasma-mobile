@@ -16,6 +16,8 @@ ColumnLayout {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormComboBoxDelegate {
             id: systemType
             text: i18n("System type")
