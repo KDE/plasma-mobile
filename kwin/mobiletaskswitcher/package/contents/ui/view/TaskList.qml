@@ -5,6 +5,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
+import QtQuick.Layouts
 
 import org.kde.kirigami as Kirigami
 
@@ -29,6 +30,7 @@ MouseArea {
 
         // animate the item from the rectangle (in scene coordinates, see contentRect()) to where it is now
         function animateFrom(item: Item, rect: rect): void {
+            tasksGrid.ensurePolished();
             animation.stop();
             progress = 0;
             if (rect.width <= 0) {
@@ -170,73 +172,93 @@ MouseArea {
         }
     }
 
-    Repeater {
-        id: repeater
-        model: root.taskSwitcher.tasksModel
+    GridLayout {
+        id: tasksGrid
+
+        readonly property TaskSwitcherPlugin.TaskLayout layout: root.geometry.layout
 
         // left margin from root edge such that the task is centered
         readonly property real leftMargin: (root.width / 2) - (root.geometry.taskWidth / 2)
 
-        delegate: Task {
-            id: task
+        // the first column is on the right, centered when not scrolled
+        x: leftMargin - layout.displayedScrollPosition - layout.contentWidth + layout.taskWidth
+        y: root.taskY - layout.rowsOverhang
+        width: layout.contentWidth
+        height: layout.rows * layout.taskHeight + (layout.rows - 1) * layout.spacing
 
-            readonly property bool isCurrentTask: currentIndex == root.navigator.displayedTaskIndex
-            readonly property bool launching: root.controller.launchingTask === currentIndex
+        flow: GridLayout.TopToBottom
+        layoutDirection: Qt.RightToLeft
+        rows: layout.rows
+        rowSpacing: layout.spacing
+        columnSpacing: layout.spacing
 
-            taskSwitcher: root.taskSwitcher
+        Repeater {
+            id: repeater
+            model: root.taskSwitcher.tasksModel
 
-            width: root.geometry.taskWidth
-            height: root.geometry.taskHeight
+            delegate: Task {
+                id: task
 
-            // ~~ position ~~
+                readonly property bool isCurrentTask: currentIndex == root.navigator.displayedTaskIndex
+                readonly property bool launching: root.controller.launchingTask === currentIndex
 
-            // where this task is placed in the layout
-            readonly property TaskSwitcherPlugin.TaskPlacement placement: TaskSwitcherPlugin.TaskPlacement {
-                layout: root.geometry.layout
-                index: task.currentIndex
-            }
+                taskSwitcher: root.taskSwitcher
 
-            // how the task moves in the carousel while opening and closing
-            readonly property CarouselTaskMotion motion: CarouselTaskMotion {
-                active: !root.geometry.isGridLayout
-                taskList: root
-                taskIndex: task.currentIndex
-                placement: task.placement
-                taskX: task.x
-            }
+                Layout.preferredWidth: root.geometry.taskWidth
+                Layout.preferredHeight: root.geometry.taskHeight
 
-            // the place in the layout, with the motion on top of it
-            x: placement.x + repeater.leftMargin - root.geometry.layout.displayedScrollPosition + motion.xOffset
-            y: root.taskY + placement.rowOffset + motion.yOffset
-            scale: motion.scale
-            darken: motion.darken
+                // ~~ position ~~
 
-            // ~~ transitions ~~
+                // where this task is placed in the layout
+                readonly property TaskSwitcherPlugin.TaskPlacement placement: TaskSwitcherPlugin.TaskPlacement {
+                    layout: root.geometry.layout
+                    index: task.currentIndex
+                }
 
-            // when launching a task in the grid, it grows from its place to the window, without the rest of the grid moving
-            readonly property TaskSwitcherPlugin.RectTransition launchTransition: TaskSwitcherPlugin.RectTransition {
-                anchorY: root.geometry.taskHeaderHeight
-                progress: task.launching ? root.controller.launchProgress : 0
-            }
-            // when the layout changes, it is drawn at its old place on the screen and animates to the new one
-            readonly property MorphTransition morphTransition: MorphTransition {
-                anchorY: root.geometry.taskHeaderHeight
-            }
-            transform: [launchTransition, morphTransition]
+                // how the task moves in the carousel while opening and closing
+                readonly property CarouselTaskMotion motion: CarouselTaskMotion {
+                    active: !root.geometry.isGridLayout
+                    taskList: root
+                    taskIndex: task.currentIndex
+                    placement: task.placement
+                    taskX: tasksGrid.x + task.x + xOffset
+                }
 
-            // ~~ appearance ~~
+                scale: motion.scale
+                darken: motion.darken
 
-            // the current task is above the others, then a task being swiped away, and the launched task above all
-            z: launching ? 3 : (dragOffset > 0 ? 2 : (isCurrentTask ? 1 : 0))
+                // ~~ transitions ~~
 
-            // only show header once task switcher is opened
-            showHeader: !root.taskSwitcherState.gestureInProgress && !root.taskSwitcherState.closing && !root.controller.isInTaskScrubMode
+                // when launching a task in the grid, it grows from its place to the window, without the rest of the grid moving
+                readonly property TaskSwitcherPlugin.RectTransition launchTransition: TaskSwitcherPlugin.RectTransition {
+                    anchorY: root.geometry.taskHeaderHeight
+                    progress: task.launching ? root.controller.launchProgress : 0
+                }
+                // when the layout changes, it is drawn at its old place on the screen and animates to the new one
+                readonly property MorphTransition morphTransition: MorphTransition {
+                    anchorY: root.geometry.taskHeaderHeight
+                }
+                // the motion on top of the place in the layout, applied last, like an offset to x and y
+                readonly property Translate motionTranslate: Translate {
+                    x: task.motion.xOffset
+                    y: task.motion.yOffset
+                }
+                transform: [launchTransition, morphTransition, motionTranslate]
 
-            // fade out as the task switcher closes
-            opacity: root.controller.closingFactor
+                // ~~ appearance ~~
 
-            onInteractingActiveChanged: {
-                root.taskInteractingCount = Math.max(0, root.taskInteractingCount + (interactingActive ? 1 : -1));
+                // the current task is above the others, then a task being swiped away, and the launched task above all
+                z: launching ? 3 : (dragOffset > 0 ? 2 : (isCurrentTask ? 1 : 0))
+
+                // only show header once task switcher is opened
+                showHeader: !root.taskSwitcherState.gestureInProgress && !root.taskSwitcherState.closing && !root.controller.isInTaskScrubMode
+
+                // fade out as the task switcher closes
+                opacity: root.controller.closingFactor
+
+                onInteractingActiveChanged: {
+                    root.taskInteractingCount = Math.max(0, root.taskInteractingCount + (interactingActive ? 1 : -1));
+                }
             }
         }
     }
