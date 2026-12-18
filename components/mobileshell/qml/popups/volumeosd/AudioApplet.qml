@@ -14,6 +14,7 @@ import org.kde.kirigami as Kirigami
 import org.kde.plasma.components 3.0 as PlasmaComponents
 import org.kde.kquickcontrolsaddons as KQCAddons
 import org.kde.plasma.private.mobileshell as MobileShell
+import org.kde.kitemmodels as KItemModels
 
 import org.kde.plasma.private.volume
 
@@ -40,7 +41,7 @@ ColumnLayout {
     readonly property SourceOutputModel paSourceOutputModel: SourceOutputModel { id: paSourceOutputModel }
 
     // Active input devices
-    readonly property PulseObjectFilterModel paSourceFilterModel: PulseObjectFilterModel {
+    readonly property DeviceFilterModel paSourceFilterModel: DeviceFilterModel {
         id: paSourceFilterModel
         filterOutInactiveDevices: true
         filterVirtualDevices: true
@@ -48,7 +49,7 @@ ColumnLayout {
     }
 
     // Active output devices
-    readonly property PulseObjectFilterModel paSinkFilterModel: PulseObjectFilterModel {
+    readonly property DeviceFilterModel paSinkFilterModel: DeviceFilterModel {
         id: paSinkFilterModel
         filterOutInactiveDevices: true
         filterVirtualDevices: true
@@ -56,19 +57,17 @@ ColumnLayout {
     }
 
     // non-virtual streams going to output devices
-    readonly property PulseObjectFilterModel paSinkInputFilterModel: PulseObjectFilterModel {
+    readonly property StreamFilterModel paSinkInputFilterModel: StreamFilterModel {
         id: paSinkInputFilterModel
-        filters: [
-            { role: "VirtualStream", value: false },
-            { role: "Client", value: (client) => client.name !== "libcanberra" },
-        ]
+        filterVirtualStreams: true
+        excludedClients: ["libcanberra"]
         sourceModel: paSinkInputModel
     }
 
     // non-virtual streams coming from input devices
-    readonly property PulseObjectFilterModel paSourceOutputFilterModel: PulseObjectFilterModel {
+    readonly property StreamFilterModel paSourceOutputFilterModel: StreamFilterModel {
         id: paSourceOutputFilterModel
-        filters: [ { role: "VirtualStream", value: false } ]
+        filterVirtualStreams: true
         sourceModel: paSourceOutputModel
     }
 
@@ -155,9 +154,9 @@ ColumnLayout {
                 id: sourceMediaInputView
                 Layout.fillWidth: true
 
-                model: PulseObjectFilterModel {
-                    filters: [ { role: "Name", value: "sink-input-by-media-role:event" } ]
+                model: KItemModels.KSortFilterProxyModel {
                     sourceModel: StreamRestoreModel {}
+                    filterString: "sink-input-by-media-role:event"
                 }
                 delegate: StreamListItem {
                     Layout.fillWidth: true
