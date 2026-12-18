@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-02-20 00:47+0000\n"
+"POT-Creation-Date: 2026-12-17 02:19+0000\n"
 "PO-Revision-Date: 2022-12-23 21:11+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -17,22 +17,18 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Lokalize 22.12.0\n"
 
-#: package/contents/ui/main.qml:11
+#: contents/ui/main.qml:11
 #, kde-format
 msgid "Screenshot"
 msgstr "Ekran Görüntüsü"
 
-#: package/contents/ui/main.qml:12
+#: contents/ui/main.qml:12
 #, kde-format
 msgid "Tap to screenshot"
 msgstr "Ekran görüntüsü almak için dokun"
 
-#: screenshotutil.cpp:140
-#, kde-format
-msgid "New Screenshot"
-msgstr "Yeni Ekran Görüntüsü"
+#~ msgid "New Screenshot"
+#~ msgstr "Yeni Ekran Görüntüsü"
 
-#: screenshotutil.cpp:142
-#, kde-format
-msgid "New screenshot saved to %1"
-msgstr "Yeni ekran görüntüsü, %1 konumuna kaydedildi"
+#~ msgid "New screenshot saved to %1"
+#~ msgstr "Yeni ekran görüntüsü, %1 konumuna kaydedildi"

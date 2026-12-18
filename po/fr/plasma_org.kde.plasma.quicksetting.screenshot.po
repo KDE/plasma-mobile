@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-02-20 00:47+0000\n"
+"POT-Creation-Date: 2026-12-17 02:19+0000\n"
 "PO-Revision-Date: 2026-05-03 12:15+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -14,22 +14,18 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Lokalize 25.12.3\n"
 
-#: package/contents/ui/main.qml:11
+#: contents/ui/main.qml:11
 #, kde-format
 msgid "Screenshot"
 msgstr "Capture d'écran"
 
-#: package/contents/ui/main.qml:12
+#: contents/ui/main.qml:12
 #, kde-format
 msgid "Tap to screenshot"
 msgstr "Tapoter pour réaliser une capture d'écran"
 
-#: screenshotutil.cpp:140
-#, kde-format
-msgid "New Screenshot"
-msgstr "Nouvelle capture d'écran"
+#~ msgid "New Screenshot"
+#~ msgstr "Nouvelle capture d'écran"
 
-#: screenshotutil.cpp:142
-#, kde-format
-msgid "New screenshot saved to %1"
-msgstr "Nouvelle capture d'écran enregistrée dans %1"
+#~ msgid "New screenshot saved to %1"
+#~ msgstr "Nouvelle capture d'écran enregistrée dans %1"

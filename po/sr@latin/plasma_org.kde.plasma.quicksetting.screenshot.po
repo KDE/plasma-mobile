@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-02-20 00:47+0000\n"
+"POT-Creation-Date: 2026-12-17 02:19+0000\n"
 "PO-Revision-Date: 2026-11-14 19:40+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -17,22 +17,18 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: package/contents/ui/main.qml:11
+#: contents/ui/main.qml:11
 #, kde-format
 msgid "Screenshot"
 msgstr "Snimak ekrana"
 
-#: package/contents/ui/main.qml:12
+#: contents/ui/main.qml:12
 #, kde-format
 msgid "Tap to screenshot"
 msgstr "Tapnite da snimite ekran"
 
-#: screenshotutil.cpp:140
-#, kde-format
-msgid "New Screenshot"
-msgstr "Novi snimak ekrana"
+#~ msgid "New Screenshot"
+#~ msgstr "Novi snimak ekrana"
 
-#: screenshotutil.cpp:142
-#, kde-format
-msgid "New screenshot saved to %1"
-msgstr "Novi snimak ekrana sačuvan je u %1"
+#~ msgid "New screenshot saved to %1"
+#~ msgstr "Novi snimak ekrana sačuvan je u %1"

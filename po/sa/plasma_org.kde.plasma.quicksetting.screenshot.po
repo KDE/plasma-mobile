@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-02-20 00:47+0000\n"
+"POT-Creation-Date: 2026-12-17 02:19+0000\n"
 "PO-Revision-Date: 2024-12-13 19:10+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -17,22 +17,18 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n>2);\n"
 
-#: package/contents/ui/main.qml:11
+#: contents/ui/main.qml:11
 #, kde-format
 msgid "Screenshot"
 msgstr "स्क्रीनशॉट"
 
-#: package/contents/ui/main.qml:12
+#: contents/ui/main.qml:12
 #, kde-format
 msgid "Tap to screenshot"
 msgstr "स्क्रीनशॉट् कृते ट्याप् कुर्वन्तु"
 
-#: screenshotutil.cpp:140
-#, kde-format
-msgid "New Screenshot"
-msgstr "नवीन स्क्रीनशॉट"
+#~ msgid "New Screenshot"
+#~ msgstr "नवीन स्क्रीनशॉट"
 
-#: screenshotutil.cpp:142
-#, kde-format
-msgid "New screenshot saved to %1"
-msgstr "नूतनं स्क्रीनशॉट् %1 इत्यत्र रक्षितम्"
+#~ msgid "New screenshot saved to %1"
+#~ msgstr "नूतनं स्क्रीनशॉट् %1 इत्यत्र रक्षितम्"

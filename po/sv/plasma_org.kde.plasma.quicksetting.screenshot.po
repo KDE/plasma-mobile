@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-02-20 00:47+0000\n"
+"POT-Creation-Date: 2026-12-17 02:19+0000\n"
 "PO-Revision-Date: 2024-06-21 11:30+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -17,22 +17,18 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 23.08.5\n"
 
-#: package/contents/ui/main.qml:11
+#: contents/ui/main.qml:11
 #, kde-format
 msgid "Screenshot"
 msgstr "Skärmbild"
 
-#: package/contents/ui/main.qml:12
+#: contents/ui/main.qml:12
 #, kde-format
 msgid "Tap to screenshot"
 msgstr "Tryck för skärmbild"
 
-#: screenshotutil.cpp:140
-#, kde-format
-msgid "New Screenshot"
-msgstr "Ny skärmbild"
+#~ msgid "New Screenshot"
+#~ msgstr "Ny skärmbild"
 
-#: screenshotutil.cpp:142
-#, kde-format
-msgid "New screenshot saved to %1"
-msgstr "Ny skärmbild sparad i %1"
+#~ msgid "New screenshot saved to %1"
+#~ msgstr "Ny skärmbild sparad i %1"

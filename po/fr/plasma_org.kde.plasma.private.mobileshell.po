@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 05:26+0000\n"
-"PO-Revision-Date: 2026-08-02 09:50+0200\n"
+"PO-Revision-Date: 2026-12-16 21:33+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: notifications/notificationfileinfo.cpp:169
 #, kde-format
@@ -50,7 +50,7 @@ msgstr "Propriétés"
 #, kde-format
 msgctxt "@action:button"
 msgid "Automatic Brightness"
-msgstr ""
+msgstr "Luminosité automatique"
 
 #: qml/actiondrawer/private/ContentContainer.qml:151
 #, kde-format
