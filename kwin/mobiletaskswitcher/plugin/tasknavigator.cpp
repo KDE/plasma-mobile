@@ -211,6 +211,7 @@ void TaskNavigator::start(int index)
 void TaskNavigator::beginGesture()
 {
     setDisplayedTaskIndex(m_currentTaskIndex);
+    setInitialTaskIndex(m_currentTaskIndex);
 }
 
 void TaskNavigator::goToTask(int index)
