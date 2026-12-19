@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 12:53+0000\n"
+"POT-Creation-Date: 2026-12-09 14:56+0000\n"
 "PO-Revision-Date: 2026-12-06 06:36-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -20,39 +20,48 @@ msgstr ""
 "X-Generator: Lokalize 26.08.3\n"
 
 #: contents/applet/AppletError.qml:168
+#, kde-format
 msgid "Copy to Clipboard"
 msgstr "Copiar para a área de transferência"
 
 #: contents/applet/AppletError.qml:191
+#, kde-format
 msgid "View Error Details…"
 msgstr "Exibir detalhes do erro…"
 
 #: contents/applet/CompactApplet.qml:88
+#, kde-format
 msgid "Open %1"
 msgstr "Abrir %1"
 
 #: contents/configuration/AppletConfiguration.qml:96
+#, kde-format
 msgctxt "The title of the applet configuration window"
 msgid "Configure %1"
 msgstr "Configurar %1"
 
 #: contents/configuration/ContainmentConfiguration.qml:30
+#, kde-format
 msgid "Wallpaper"
 msgstr "Papel de parede"
 
 #: contents/configuration/ContainmentConfiguration.qml:35
+#, kde-format
 msgid "Change Homescreen"
 msgstr "Alterar tela de início"
 
 #: contents/configuration/private/ChangeContainmentModule.qml:26
+#, kde-format
 msgid "Select Homescreen"
 msgstr "Selecionar tela de início"
 
 #: contents/configuration/private/ChangeContainmentModule.qml:58
+#, kde-format
 msgid "Change homescreen to %1?"
 msgstr "Alterar a tela de início para %1?"
 
 #: contents/configuration/private/ChangeContainmentModule.qml:59
+#, kde-format
 msgid ""
 "Your current homescreen's settings are saved, and will be restored if you "
 "switch back."
@@ -61,80 +70,99 @@ msgstr ""
 "restauradas quando você voltar."
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:48
+#, kde-format
 msgid "Wallpaper Plugin"
 msgstr "Plugin de papel de parede"
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:49
+#, kde-format
 msgid "The wallpaper plugin to use."
 msgstr "O plugin de papel de parede a ser usado."
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:84
+#, kde-format
 msgid "Wallpaper Plugins"
 msgstr "Plugins de papéis de parede"
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:89
+#, kde-format
 msgid "Get New Plugins…"
 msgstr "Baixar novos plugins…"
 
 #: contents/configuration/private/ConfigListPage.qml:44
+#, kde-format
 msgid "Layout changes have been restricted by the system administrator"
 msgstr ""
 "As alterações de layout foram restringidas pelo administrador do sistema"
 
 #: contents/lockscreen/ChargingIndicator.qml:73
+#, kde-format
 msgctxt "%1 is battery percentage"
 msgid "%1% Charged"
 msgstr "%1% carregada"
 
 #: contents/lockscreen/Keypad.qml:174
+#, kde-format
 msgid "Backspace"
 msgstr "Backspace"
 
 #: contents/lockscreen/Keypad.qml:175
+#, kde-format
 msgid "Enter"
 msgstr "Enter"
 
 #: contents/lockscreen/LockScreenContent.qml:30
+#, kde-format
 msgid "Flashlight"
 msgstr "Lanterna"
 
 #: contents/lockscreen/LockScreenContent.qml:31
+#, kde-format
 msgid "Camera"
 msgstr "Câmera"
 
 #: contents/lockscreen/LockScreenState.qml:37
+#, kde-format
 msgid "Enter PIN"
 msgstr "Digite o PIN"
 
 #: contents/lockscreen/LockScreenState.qml:38
+#, kde-format
 msgid "Wrong PIN"
 msgstr "PIN errado"
 
 #: contents/lockscreen/PasswordBar.qml:196
+#, kde-format
 msgid "Show keypad"
 msgstr "Mostrar teclado numérico"
 
 #: contents/lockscreen/PasswordBar.qml:196
+#, kde-format
 msgid "Show keyboard"
 msgstr "Mostrar teclado"
 
 #: contents/logout/Logout.qml:185
+#, kde-format
 msgid "Restart"
 msgstr "Reiniciar"
 
 #: contents/logout/Logout.qml:194
+#, kde-format
 msgid "Shut Down"
 msgstr "Desligar"
 
 #: contents/logout/Logout.qml:203
+#, kde-format
 msgid "Log Out"
 msgstr "Encerrar sessão"
 
 #: contents/logout/Logout.qml:213
+#, kde-format
 msgid "Cancel"
 msgstr "Cancelar"
 
 #: contents/views/Panel.qml:318
+#, kde-format
 msgid "Panel Focus Indicator"
 msgstr "Painel indicador de foco"
 

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 12:53+0000\n"
+"POT-Creation-Date: 2026-12-09 14:56+0000\n"
 "PO-Revision-Date: 2026-08-04 07:38+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -21,118 +21,146 @@ msgstr ""
 "X-Generator: Lokalize 26.11.70\n"
 
 #: contents/applet/AppletError.qml:168
+#, kde-format
 msgid "Copy to Clipboard"
 msgstr "複製到剪貼簿"
 
 #: contents/applet/AppletError.qml:191
+#, kde-format
 msgid "View Error Details…"
 msgstr "檢視錯誤詳細資訊…"
 
 #: contents/applet/CompactApplet.qml:88
+#, kde-format
 msgid "Open %1"
 msgstr "開啟 %1"
 
 #: contents/configuration/AppletConfiguration.qml:96
+#, kde-format
 msgctxt "The title of the applet configuration window"
 msgid "Configure %1"
 msgstr "設定 %1"
 
 #: contents/configuration/ContainmentConfiguration.qml:30
+#, kde-format
 msgid "Wallpaper"
 msgstr "桌布"
 
 #: contents/configuration/ContainmentConfiguration.qml:35
+#, kde-format
 msgid "Change Homescreen"
 msgstr "變更主畫面"
 
 #: contents/configuration/private/ChangeContainmentModule.qml:26
+#, kde-format
 msgid "Select Homescreen"
 msgstr "選取主畫面"
 
 #: contents/configuration/private/ChangeContainmentModule.qml:58
+#, kde-format
 msgid "Change homescreen to %1?"
 msgstr "要將主畫面變更為 %1 嗎？"
 
 #: contents/configuration/private/ChangeContainmentModule.qml:59
+#, kde-format
 msgid ""
 "Your current homescreen's settings are saved, and will be restored if you "
 "switch back."
 msgstr "您目前主畫面的設定已儲存，切換回來的時候會復原。"
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:48
+#, kde-format
 msgid "Wallpaper Plugin"
 msgstr "桌布外掛程式"
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:49
+#, kde-format
 msgid "The wallpaper plugin to use."
 msgstr "要使用的桌布外掛程式。"
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:84
+#, kde-format
 msgid "Wallpaper Plugins"
 msgstr "桌布外掛程式"
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:89
+#, kde-format
 msgid "Get New Plugins…"
 msgstr "取得新的外掛程式…"
 
 #: contents/configuration/private/ConfigListPage.qml:44
+#, kde-format
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "佈局變更已被系統管理員限制"
 
 #: contents/lockscreen/ChargingIndicator.qml:73
+#, kde-format
 msgctxt "%1 is battery percentage"
 msgid "%1% Charged"
 msgstr ""
 
 #: contents/lockscreen/Keypad.qml:174
+#, kde-format
 msgid "Backspace"
 msgstr "Backspace"
 
 #: contents/lockscreen/Keypad.qml:175
+#, kde-format
 msgid "Enter"
 msgstr "Enter"
 
 #: contents/lockscreen/LockScreenContent.qml:30
+#, kde-format
 msgid "Flashlight"
 msgstr "手電筒"
 
 #: contents/lockscreen/LockScreenContent.qml:31
+#, kde-format
 msgid "Camera"
 msgstr "相機"
 
 #: contents/lockscreen/LockScreenState.qml:37
+#, kde-format
 msgid "Enter PIN"
 msgstr "輸入 PIN 碼"
 
 #: contents/lockscreen/LockScreenState.qml:38
+#, kde-format
 msgid "Wrong PIN"
 msgstr "錯誤 PIN 碼"
 
 #: contents/lockscreen/PasswordBar.qml:196
+#, kde-format
 msgid "Show keypad"
 msgstr "顯示數字鍵盤"
 
 #: contents/lockscreen/PasswordBar.qml:196
+#, kde-format
 msgid "Show keyboard"
 msgstr "顯示鍵盤"
 
 #: contents/logout/Logout.qml:185
+#, kde-format
 msgid "Restart"
 msgstr "重新啟動"
 
 #: contents/logout/Logout.qml:194
+#, kde-format
 msgid "Shut Down"
 msgstr "關機"
 
 #: contents/logout/Logout.qml:203
+#, kde-format
 msgid "Log Out"
 msgstr "登出"
 
 #: contents/logout/Logout.qml:213
+#, kde-format
 msgid "Cancel"
 msgstr "取消"
 
 #: contents/views/Panel.qml:318
+#, kde-format
 msgid "Panel Focus Indicator"
 msgstr "面板焦點指示器"
 

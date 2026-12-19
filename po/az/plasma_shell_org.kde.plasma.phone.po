@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 12:53+0000\n"
+"POT-Creation-Date: 2026-12-09 14:56+0000\n"
 "PO-Revision-Date: 2022-07-03 14:23+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -18,124 +18,150 @@ msgstr ""
 "X-Generator: Lokalize 22.04.2\n"
 
 #: contents/applet/AppletError.qml:168
+#, kde-format
 msgid "Copy to Clipboard"
 msgstr ""
 
 #: contents/applet/AppletError.qml:191
+#, kde-format
 msgid "View Error Details…"
 msgstr ""
 
 #: contents/applet/CompactApplet.qml:88
+#, kde-format
 msgid "Open %1"
 msgstr ""
 
 #: contents/configuration/AppletConfiguration.qml:96
-#, fuzzy
+#, fuzzy, kde-format
 #| msgid "Configure"
 msgctxt "The title of the applet configuration window"
 msgid "Configure %1"
 msgstr "Tənzimləyin"
 
 #: contents/configuration/ContainmentConfiguration.qml:30
+#, kde-format
 msgid "Wallpaper"
 msgstr "Divar kağızı"
 
 #: contents/configuration/ContainmentConfiguration.qml:35
+#, kde-format
 msgid "Change Homescreen"
 msgstr ""
 
 #: contents/configuration/private/ChangeContainmentModule.qml:26
+#, kde-format
 msgid "Select Homescreen"
 msgstr ""
 
 #: contents/configuration/private/ChangeContainmentModule.qml:58
-#, fuzzy
+#, fuzzy, kde-format
 #| msgid "The homescreen layout to use."
 msgid "Change homescreen to %1?"
 msgstr "İstifadə ediləcək ana ekran düzəni."
 
 #: contents/configuration/private/ChangeContainmentModule.qml:59
+#, kde-format
 msgid ""
 "Your current homescreen's settings are saved, and will be restored if you "
 "switch back."
 msgstr ""
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:48
+#, kde-format
 msgid "Wallpaper Plugin"
 msgstr "Dİvar kağızı qoşması"
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:49
+#, kde-format
 msgid "The wallpaper plugin to use."
 msgstr "İstifadə ediləcək divar kağızı qoşması."
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:84
+#, kde-format
 msgid "Wallpaper Plugins"
 msgstr "Divar kağızı qoşmaları"
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:89
+#, kde-format
 msgid "Get New Plugins…"
 msgstr "Yeni qoşmalar alın…"
 
 #: contents/configuration/private/ConfigListPage.qml:44
+#, kde-format
 msgid "Layout changes have been restricted by the system administrator"
 msgstr ""
 "İş otaqlarının növünün dəyişdirilməsi imkanları inzibatçı tərəfindən "
 "məhdudlaşdırılıb"
 
 #: contents/lockscreen/ChargingIndicator.qml:73
+#, kde-format
 msgctxt "%1 is battery percentage"
 msgid "%1% Charged"
 msgstr ""
 
 #: contents/lockscreen/Keypad.qml:174
+#, kde-format
 msgid "Backspace"
 msgstr ""
 
 #: contents/lockscreen/Keypad.qml:175
+#, kde-format
 msgid "Enter"
 msgstr ""
 
 #: contents/lockscreen/LockScreenContent.qml:30
+#, kde-format
 msgid "Flashlight"
 msgstr ""
 
 #: contents/lockscreen/LockScreenContent.qml:31
+#, kde-format
 msgid "Camera"
 msgstr ""
 
 #: contents/lockscreen/LockScreenState.qml:37
+#, kde-format
 msgid "Enter PIN"
 msgstr ""
 
 #: contents/lockscreen/LockScreenState.qml:38
+#, kde-format
 msgid "Wrong PIN"
 msgstr ""
 
 #: contents/lockscreen/PasswordBar.qml:196
+#, kde-format
 msgid "Show keypad"
 msgstr ""
 
 #: contents/lockscreen/PasswordBar.qml:196
+#, kde-format
 msgid "Show keyboard"
 msgstr ""
 
 #: contents/logout/Logout.qml:185
+#, kde-format
 msgid "Restart"
 msgstr ""
 
 #: contents/logout/Logout.qml:194
+#, kde-format
 msgid "Shut Down"
 msgstr ""
 
 #: contents/logout/Logout.qml:203
+#, kde-format
 msgid "Log Out"
 msgstr ""
 
 #: contents/logout/Logout.qml:213
+#, kde-format
 msgid "Cancel"
 msgstr ""
 
 #: contents/views/Panel.qml:318
+#, kde-format
 msgid "Panel Focus Indicator"
 msgstr ""
 
