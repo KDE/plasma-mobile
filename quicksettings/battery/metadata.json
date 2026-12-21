@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Cep pil tez ayarı",
         "Description[ug]": "Plasma كۆچمە توكدان تېز تەڭشىكى",
         "Description[uk]": "Швидке налаштовування акумулятора для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun batareya tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的电池快捷设置",
         "Description[zh_TW]": "Plasma 行動的電池快速設定",
         "Icon": "battery-full",
@@ -137,6 +139,7 @@
         "Name[tr]": "Pil",
         "Name[ug]": "توكدان",
         "Name[uk]": "Акумулятор",
+        "Name[uz]": "Batareya",
         "Name[zh_CN]": "电池",
         "Name[zh_TW]": "電池",
         "Website": "https://kde.org"

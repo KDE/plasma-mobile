@@ -44,6 +44,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -90,6 +91,7 @@
         "Description[tr]": "Sistem kabuğunu yapılandırın",
         "Description[ug]": "سىستىما shell نى سەپلەش",
         "Description[uk]": "Налаштувати командну оболонку системи",
+        "Description[uz]": "Tizim qobiğini sozlaş",
         "Description[zh_CN]": "配置系统外壳程序",
         "Description[zh_TW]": "設定系統殼層介面",
         "EnabledByDefault": true,
@@ -144,6 +146,7 @@
         "Name[tr]": "Kabuk",
         "Name[ug]": "Shell",
         "Name[uk]": "Оболонка",
+        "Name[uz]": "Qobiq (Shell)",
         "Name[zh_CN]": "外壳程序",
         "Name[zh_TW]": "殼層",
         "Website": "https://plasma-mobile.org/"
@@ -190,6 +193,7 @@
     "X-KDE-Keywords[tr]": "sistem,kabuk,panel",
     "X-KDE-Keywords[ug]": "system,shell,panel,سىستېما,كۆزنەكچە,كۆزنەك",
     "X-KDE-Keywords[uk]": "system,shell,panel,система,оболонка,панель",
+    "X-KDE-Keywords[uz]": "tizim,qobiq,panel",
     "X-KDE-Keywords[zh_CN]": "system,shell,panel,xitong,waike,mianban,系统,外壳,系统外壳,外壳程序,系统外壳程序,面板,",
     "X-KDE-Keywords[zh_TW]": "系統,殼,啟動器,面板",
     "X-KDE-System-Settings-Parent-Category": "personalization"

@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -88,6 +89,7 @@
         "Description[tr]": "Plasma Cep için zaman ayarları başlangıç modülü",
         "Description[ug]": "Plasma كۆچمە ۋاقىت دەسلەپلەشتۈرۈش بۆلىكى",
         "Description[uk]": "Модуль часу початкового запуску для мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun vaqt dastlabki sozlaş moduli",
         "Description[zh_CN]": "Plasma Mobile 的时间模块初始化",
         "Description[zh_TW]": "Plasma 行動的時間初始設定模組",
         "Id": "org.kde.plasma.mobileinitialstart.time",
@@ -132,6 +134,7 @@
         "Name[tr]": "Zaman",
         "Name[ug]": "ۋاقىت",
         "Name[uk]": "Час",
+        "Name[uz]": "Vaqt",
         "Name[zh_CN]": "时间",
         "Name[zh_TW]": "時間",
         "Website": "https://kde.org"

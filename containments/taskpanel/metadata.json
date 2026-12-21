@@ -45,6 +45,7 @@
                 "Name[tr]": "Marco Martin",
                 "Name[ug]": "Marco Martin",
                 "Name[uk]": "Marco Martin",
+                "Name[uz]": "Marco Martin",
                 "Name[zh_CN]": "Marco Martin",
                 "Name[zh_TW]": "Marco Martin"
             }
@@ -91,6 +92,7 @@
         "Description[tr]": "Plasma Cep için dolaşım paneli",
         "Description[ug]": "Plasma كۆچمە يولباشچى كۆزنەكچىسى",
         "Description[uk]": "Панель навігації для мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun navigatsiya paneli",
         "Description[zh_CN]": "Plasma 移动版导航面板",
         "Description[zh_TW]": "Plasma 行動的導覽面板",
         "License": "GPLv2+",
@@ -142,6 +144,7 @@
         "Name[tr]": "Telefon Görev Panosu",
         "Name[ug]": "تېلېفون ۋەزىپە كۆزنەكچە",
         "Name[uk]": "Панель завдань телефону",
+        "Name[uz]": "Telefon vazifalar paneli",
         "Name[zh_CN]": "手机任务面板",
         "Name[zh_TW]": "手機工作面板",
         "Website": "https://plasma-mobile.org"

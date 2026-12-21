@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Cep ekran döndürme tez ayarı",
         "Description[ug]": "Plasma كۆچمە ئېكران ئايلاندۇرۇش تېز تەڭشىكى",
         "Description[uk]": "Швидке встановлення обертання екрана для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun ekranni buriş tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的屏幕旋转快捷设置",
         "Description[zh_TW]": "Plasma 行動的螢幕旋轉快速設定",
         "Icon": "rotation-allowed",
@@ -137,6 +139,7 @@
         "Name[tr]": "Ekran Döndürme",
         "Name[ug]": "ئېكران ئايلاندۇرۇش",
         "Name[uk]": "Реалізовано обертання зображення на екрані",
+        "Name[uz]": "Ekranni buriş",
         "Name[zh_CN]": "屏幕旋转",
         "Name[zh_TW]": "螢幕旋轉",
         "Website": "https://kde.org"

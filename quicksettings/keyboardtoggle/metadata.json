@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Cep klavye aç/kapat tez ayarı",
         "Description[ug]": "Plasma كۆچمە ھەرپتاختا ئالماشتۇرۇش تېز تەڭشىكى",
         "Description[uk]": "Швидке налаштовування перемикання розкладки клавіатури для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun klaviaturani yoqiş/öçiriş tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的虚拟键盘快捷设置",
         "Description[zh_TW]": "Plasma 行動的鍵盤切換快速設定",
         "Icon": "input-keyboard-virtual",
@@ -136,6 +138,7 @@
         "Name[tr]": "Sanal Klavye Aç/Kapat",
         "Name[ug]": "مەۋھۇم ھەرپتاختا ئالماشتۇر",
         "Name[uk]": "Перемикання віртуальної клавіатури",
+        "Name[uz]": "Virtual klaviaturani almaştiriş",
         "Name[zh_CN]": "虚拟键盘开关",
         "Name[zh_TW]": "虛擬鍵盤切換",
         "Website": "https://kde.org"

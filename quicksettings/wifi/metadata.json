@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Cep Wi-Fi tez ayarı",
         "Description[ug]": "Plasma كۆچمە Wi-Fi تېز تەڭشىكى",
         "Description[uk]": "Швидке налаштовування Wi-Fi для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun Wi-Fi tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的 Wi-Fi 快捷设置",
         "Description[zh_TW]": "Plasma 行動的 Wi-Fi 快速設定",
         "Icon": "network-wireless-signal",
@@ -138,6 +140,7 @@
         "Name[tr]": "Wi-Fi",
         "Name[ug]": "Wi-Fi",
         "Name[uk]": "Wi-Fi",
+        "Name[uz]": "Wi-Fi",
         "Name[zh_CN]": "Wi-Fi",
         "Name[zh_TW]": "Wi-Fi",
         "Website": "https://kde.org"

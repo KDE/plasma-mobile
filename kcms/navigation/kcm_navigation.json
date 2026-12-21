@@ -37,6 +37,7 @@
                 "Name[tr]": "Luis Büchi",
                 "Name[ug]": "Luis Büchi",
                 "Name[uk]": "Luis Büchi",
+                "Name[uz]": "Luis Büchi",
                 "Name[zh_CN]": "Luis Büchi",
                 "Name[zh_TW]": "Luis Büchi"
             }
@@ -76,6 +77,7 @@
         "Description[tr]": "Sistem dolaşımını yapılandırın",
         "Description[ug]": "سىستېما يولباشچى سەپلەش",
         "Description[uk]": "Налаштовування навігації системою",
+        "Description[uz]": "Tizim navigatsiyasini sozlaş",
         "Description[zh_CN]": "配置系统导航",
         "Description[zh_TW]": "設定系統導覽",
         "EnabledByDefault": true,
@@ -119,6 +121,7 @@
         "Name[tr]": "Dolaşım",
         "Name[ug]": "يولباشچى",
         "Name[uk]": "Навігація",
+        "Name[uz]": "Navigatsiya",
         "Name[zh_CN]": "导航",
         "Name[zh_TW]": "導覽",
         "Website": "https://plasma-mobile.org/"
@@ -157,6 +160,7 @@
     "X-KDE-Keywords[tr]": "sistem,kabuk,panel,dolaşım,gezinme,dolaşma,hareket",
     "X-KDE-Keywords[ug]": "system,shell,panel,navigation,gesture,سىستېما,كۆزنەكچە,يولباشچى,قول ئىشارىتى",
     "X-KDE-Keywords[uk]": "system,shell,panel,navigation,gesture,система,оболонка,панель,навігація,жест",
+    "X-KDE-Keywords[uz]": "tizim,qobiq,panel,navigatsiya,imo-işora",
     "X-KDE-Keywords[zh_CN]": "system,shell,panel,navigation,gesture,xitong,waikechengxu,mianban,daohang,shoushi,系统,外壳程序,面板,导航,手势",
     "X-KDE-Keywords[zh_TW]": "系統,殼,啟動器,面板,瀏覽,手勢",
     "X-KDE-System-Settings-Parent-Category": "personalization"

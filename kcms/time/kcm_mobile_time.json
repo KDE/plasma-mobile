@@ -41,6 +41,7 @@
         "Description[tr]": "Zaman Dilimi; Tarih Gösterimi",
         "Description[ug]": "ۋاقىت رايونى، چېسلا كۆرسىتىش",
         "Description[uk]": "Часовий пояс, показ дати",
+        "Description[uz]": "Vaqt mintaqasi, Sana körsatiş",
         "Description[zh_CN]": "时区、日期显示",
         "Description[zh_TW]": "時區、日期顯示",
         "FormFactors": [
@@ -89,6 +90,7 @@
         "Name[tr]": "Tarih ve Saat",
         "Name[ug]": "ۋاقىت ۋە چېسلا",
         "Name[uk]": "Час і дата",
+        "Name[uz]": "Vaqt va sana",
         "Name[zh_CN]": "时间和日期",
         "Name[zh_TW]": "時間與日期"
     },
@@ -130,6 +132,7 @@
     "X-KDE-Keywords[tr]": "tema,görünüm,görünüş,his,bakış",
     "X-KDE-Keywords[ug]": "theme, look, feel,ئۆرنەك,كۆرۈنۈش,تۇيغۇ",
     "X-KDE-Keywords[uk]": "theme,look,feel,тема,вигляд,поведінка",
+    "X-KDE-Keywords[uz]": "mavzu, köriniş, hissiyot",
     "X-KDE-Keywords[zh_CN]": "theme, look, feel, zhuti, waiguan, shijuexiaoguo, xianshixiaoguo, yangshi, 主题, 外观, 视觉效果, 显示效果, 样式",
     "X-KDE-Keywords[zh_TW]": "主題,外觀,感覺",
     "X-KDE-System-Settings-Parent-Category": "regionalsettings",

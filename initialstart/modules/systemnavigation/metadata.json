@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -84,6 +85,7 @@
         "Description[tr]": "Plasma Cep için sistem dolaşımı başlangıcı modülü",
         "Description[ug]": "Plasma كۆچمە سىستېما يولباشچى دەسلەپلەشتۈرۈش بۆلىكى",
         "Description[uk]": "Модуль навігації початкового запуску для мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun tizim navigatsiyasi dastlabki sozlaş moduli",
         "Description[zh_CN]": "Plasma Mobile 的系统导航初始化模块",
         "Description[zh_TW]": "Plasma 行動的系統導覽初始設定模組",
         "Id": "org.kde.plasma.mobileinitialstart.systemnavigation",
@@ -123,6 +125,7 @@
         "Name[tr]": "Sistem Dolaşımı",
         "Name[ug]": "سىستېما يولباشچى",
         "Name[uk]": "Навігація системою",
+        "Name[uz]": "Tizim navigatsiyasi",
         "Name[zh_CN]": "系统导航",
         "Name[zh_TW]": "系統導覽方式",
         "Website": "https://kde.org"

@@ -43,6 +43,7 @@
                 "Name[tr]": "Plata Hill",
                 "Name[ug]": "Plata Hill",
                 "Name[uk]": "Plata Hill",
+                "Name[uz]": "Plata Hill",
                 "Name[zh_CN]": "Plata Hill",
                 "Name[zh_TW]": "Plata Hill"
             }
@@ -85,6 +86,7 @@
         "Description[tr]": "Pencere dekorasyonlarını kaldırır ve pencereleri yalnızca ilk ekranda kaplatır.",
         "Description[ug]": "تۇنجى ئېكراندا ئېكران بېزەكنى چىقىرىۋېتىپ ۋە كۆزنەكنى چوڭايتىدۇ.",
         "Description[uk]": "Вилучає оздоблення вікон та максимізує вікна лише на першому екрані.",
+        "Description[uz]": "Oyna bezaklarini olib taşlaydi va oynalarni faqat birinçi ekranda kattalaştiradi.",
         "Description[zh_CN]": "删除窗口装饰并最大化第一个屏幕上的窗口。",
         "Description[zh_TW]": "在第一個螢幕上移除視窗裝飾並讓視窗最大化。",
         "Icon": "preferences-system-windows",
@@ -128,6 +130,7 @@
         "Name[tr]": "Yakınsak Pencereler",
         "Name[ug]": "يىغىلىدىغان كۆزنەك",
         "Name[uk]": "Збіжні вікна",
+        "Name[uz]": "Konvergent oynalar",
         "Name[zh_CN]": "聚合窗口",
         "Name[zh_TW]": "響應式視窗",
         "Website": "https://invent.kde.org/plasma/plasma-mobile"

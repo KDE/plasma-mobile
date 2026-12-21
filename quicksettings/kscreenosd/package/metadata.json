@@ -38,6 +38,7 @@
                 "Name[tr]": "Sebastian Kügler",
                 "Name[ug]": "Sebastian Kügler",
                 "Name[uk]": "Sebastian Kügler",
+                "Name[uz]": "Sebastian Kügler",
                 "Name[zh_CN]": "Sebastian Kügler",
                 "Name[zh_TW]": "Sebastian Kügler"
             }
@@ -75,6 +76,7 @@
         "Description[tr]": "Plasma Cep ekran ayarları için tez ayar",
         "Description[ug]": "Plasma كۆچمە ئېكران تەڭشەك OSD تېز تەڭشىكى",
         "Description[uk]": "Параметри швидкого налаштовування екрана за допомогою панелі для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun ekran sozlamasi OSD tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的屏幕设置 OSD 快捷设置",
         "Description[zh_TW]": "Plasma 行動的螢幕設定 OSD 快速設定",
         "Icon": "osd-duplicate",
@@ -113,6 +115,7 @@
         "Name[tr]": "Ekran EÜG’si",
         "Name[ug]": "ئېكران OSD",
         "Name[uk]": "Екранна панель",
+        "Name[uz]": "Ekrandagi OSD",
         "Name[zh_CN]": "屏幕 OSD",
         "Name[zh_TW]": "螢幕 OSD",
         "Website": "https://kde.org"

@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -88,6 +89,7 @@
         "Description[tr]": "Plasma Cep için başlangıç ayarları modülünü hazırla",
         "Description[ug]": "Plasma كۆچمە يانفون دەسلەپلەشتۈرۈش بۆلىكىنى تەييارلاۋاتىدۇ",
         "Description[uk]": "Модуль приготування початкового запуску для мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun dastlabki sozlaşga tayyorlaş moduli",
         "Description[zh_CN]": "准备 Plasma Mobile 的模块初始化",
         "Description[zh_TW]": "Plasma 行動的預先準備初始設定模組",
         "Id": "org.kde.plasma.mobileinitialstart.prepare",
@@ -132,6 +134,7 @@
         "Name[tr]": "Hazırlan",
         "Name[ug]": "تەييارلان",
         "Name[uk]": "Приготування",
+        "Name[uz]": "Tayyorlaş",
         "Name[zh_CN]": "准备",
         "Name[zh_TW]": "準備",
         "Website": "https://kde.org"

@@ -38,6 +38,7 @@
                 "Name[tr]": "Florian RICHER",
                 "Name[ug]": "Florian RICHER",
                 "Name[uk]": "Florian RICHER",
+                "Name[uz]": "Florian RICHER",
                 "Name[zh_CN]": "Florian RICHER",
                 "Name[zh_TW]": "Florian RICHER"
             }
@@ -74,6 +75,7 @@
         "Description[tr]": "Plasma Cep Koyu Kip tez ayarı",
         "Description[ug]": "Plasma كۆچمە قاراڭغۇ ھالەت تېز تەڭشىكى",
         "Description[uk]": "Швидке налаштовування темного режиму для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun qoronği rejim tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的 深色模式快捷设置",
         "Description[zh_TW]": "Plasma 行動的深色模式快速設定",
         "Icon": "lighttable",
@@ -111,6 +113,7 @@
         "Name[tr]": "Koyu Kip",
         "Name[ug]": "قاراڭغۇ ھالەت",
         "Name[uk]": "Темний режим",
+        "Name[uz]": "Qoronği rejim",
         "Name[zh_CN]": "深色模式",
         "Name[zh_TW]": "深色模式",
         "Website": "https://kde.org"

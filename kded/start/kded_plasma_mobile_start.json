@@ -39,6 +39,7 @@
         "Description[tr]": "Oturum başlangıcı sırasında Plasma Cep başlangıç görevlerini çalıştırın",
         "Description[ug]": "جەريانچاق قوزغالغاندا Plasma كۆچمە دەسلەپكى ۋەزىپىسىنى ئىجرا قىلىدۇ",
         "Description[uk]": "Запуск початкових завдань для Plasma Mobile під час запуску сеансу",
+        "Description[uz]": "Seans işga tuşganda Plasma Mobile uçun dastlabki vazifalarni bajariş",
         "Description[zh_CN]": "会话启动时为 Plasma Mobile 运行初始任务",
         "Description[zh_TW]": "在工作階段啟動時為 Plasma 行動執行初始工作",
         "Name": "Plasma Mobile Start",
@@ -80,6 +81,7 @@
         "Name[tr]": "Plasma Cep Başlangıç",
         "Name[ug]": "Plasma كۆچمە باشلاش",
         "Name[uk]": "Запуск Plasma Mobile",
+        "Name[uz]": "Plasma Mobile Start",
         "Name[zh_CN]": "Plasma Mobile 启动程序",
         "Name[zh_TW]": "Plasma 行動起始畫面"
     },

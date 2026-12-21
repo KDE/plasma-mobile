@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Cep güç menüsü tez ayarı",
         "Description[ug]": "Plasma كۆچمە توك مەنبە تىزىملىك تېز تەڭشىكى",
         "Description[uk]": "Швидке налаштовування меню живлення для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun quvvat menyusi tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的电源菜单快捷设置",
         "Description[zh_TW]": "Plasma 行動的電源選單快速設定",
         "Icon": "system-shutdown-symbolic",
@@ -138,6 +140,7 @@
         "Name[tr]": "Güç Menüsü",
         "Name[ug]": "توك مەنبە تىزىملىكى",
         "Name[uk]": "Меню живлення",
+        "Name[uz]": "Quvvat menyusi",
         "Name[zh_CN]": "电源菜单",
         "Name[zh_TW]": "電源選單",
         "Website": "https://kde.org"

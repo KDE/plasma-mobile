@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -88,6 +89,7 @@
         "Description[tr]": "Plasma Cep için rıhtımlanmış kip aç/kapat tez ayarı",
         "Description[ug]": "Plasma كۆچمە لەڭگەرلەنگەن ھالەتنى ئالماشتۇرۇش تېز تەڭشىكى",
         "Description[uk]": "Швидке встановлення швартованого режиму для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun dok rejimini yoqiş/öçiriş tezkor sozlamasi",
         "Description[zh_CN]": "快速设置以切换 Plasma Mobile 的停靠模式",
         "Description[zh_TW]": "Plasma 行動的基座模式切換快速設定",
         "Icon": "preferences-desktop-display-randr",
@@ -132,6 +134,7 @@
         "Name[tr]": "Rıhtımlanmış Kip",
         "Name[ug]": "لەڭگەرلەنگەن ھالەت",
         "Name[uk]": "Швартований режим",
+        "Name[uz]": "Dok rejimi",
         "Name[zh_CN]": "停靠模式",
         "Name[zh_TW]": "基座模式",
         "Website": "https://kde.org"

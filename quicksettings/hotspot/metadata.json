@@ -42,6 +42,7 @@
                 "Name[tr]": "Yari Polla",
                 "Name[ug]": "Yari Polla",
                 "Name[uk]": "Yari Polla",
+                "Name[uz]": "Yari Polla",
                 "Name[zh_CN]": "Yari Polla",
                 "Name[zh_TW]": "Yari Polla"
             }
@@ -85,6 +86,7 @@
         "Description[tr]": "Plasm Mobile erişim noktası tez ayarı",
         "Description[ug]": "Plasma كۆچمە قىزىق نۇقتا تېز تەڭشىكى",
         "Description[uk]": "Швидке налаштовування точки доступу для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun hotspot tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的热点快捷设置",
         "Description[zh_TW]": "Plasma 行動的熱點快速設定",
         "Icon": "network-wireless-hotspot",
@@ -130,6 +132,7 @@
         "Name[tr]": "Erişim Noktası",
         "Name[ug]": "قىزىق نۇقتا",
         "Name[uk]": "Точка доступу",
+        "Name[uz]": "Hotspot (ulaniş nuqtasi)",
         "Name[zh_CN]": "无线热点",
         "Name[zh_TW]": "熱點",
         "Website": "https://kde.org"

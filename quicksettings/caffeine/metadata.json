@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Cep sistem uykusunu askıya alma tez ayarı",
         "Description[ug]": "Plasma كۆچمە سىستېمىنىڭ ئۇخلىشىنى كېچىكتۈرۈش تېز تەڭشىكى",
         "Description[uk]": "Швидке налаштовування призупинення роботи системи для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun tizim uyqu rejimini töxtatib turiş tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的暂停息屏快捷设置",
         "Description[zh_TW]": "Plasma 行動的阻擋系統睡眠快速設定",
         "Icon": "system-suspend-hibernate",
@@ -137,6 +139,7 @@
         "Name[tr]": "Caffeine",
         "Name[ug]": "قەھۋەخانا ھالىتى",
         "Name[uk]": "Кофеїн",
+        "Name[uz]": "Kofein",
         "Name[zh_CN]": "保持亮屏",
         "Name[zh_TW]": "咖啡因",
         "Website": "https://kde.org"

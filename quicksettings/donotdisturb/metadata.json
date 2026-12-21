@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Cep rahatsız etme kipini aç/kapat tez ayarı",
         "Description[ug]": "Plasma كۆچمە دەخلى قىلماڭ ھالىتىنى ئالماشتۇرۇش تېز تەڭشىكى",
         "Description[uk]": "Швидке встановлення режиму «не турбувати» для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun bezovta qilinmasin rejimini yoqiş/öçiriş tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的勿扰模式快捷设置",
         "Description[zh_TW]": "Plasma 行動的勿擾模式切換快速設定",
         "Icon": "notifications",
@@ -135,6 +137,7 @@
         "Name[tr]": "Rahatsız Etme",
         "Name[ug]": "دەخلى قىلماڭ",
         "Name[uk]": "Не турбувати",
+        "Name[uz]": "Bezovta qilinmasin",
         "Name[zh_CN]": "勿扰模式",
         "Name[zh_TW]": "請勿打擾",
         "Website": "https://kde.org"

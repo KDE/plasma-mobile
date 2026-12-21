@@ -45,6 +45,7 @@
                 "Name[tr]": "Devin Lin",
                 "Name[ug]": "Devin Lin",
                 "Name[uk]": "Devin Lin",
+                "Name[uz]": "Devin Lin",
                 "Name[zh_CN]": "Devin Lin",
                 "Name[zh_TW]": "Devin Lin"
             }
@@ -89,6 +90,7 @@
         "Description[tr]": "Plasma Cep ayarlar uygulaması tez ayarı",
         "Description[ug]": "Plasma كۆچمە تەڭشەك پىروگراممىسى تېز تەڭشىكى",
         "Description[uk]": "Швидке налаштовування параметрів програм для Мобільної Плазми",
+        "Description[uz]": "Plasma Mobile uçun sozlamalar ilovasi tezkor sozlamasi",
         "Description[zh_CN]": "Plasma Mobile 的设置页面快捷设置",
         "Description[zh_TW]": "Plasma 行動的設定應用程式快速設定",
         "Icon": "settings-configure",
@@ -138,6 +140,7 @@
         "Name[tr]": "Ayarlar",
         "Name[ug]": "تەڭشەك",
         "Name[uk]": "Параметри",
+        "Name[uz]": "Sozlamalar",
         "Name[zh_CN]": "设置",
         "Name[zh_TW]": "設定",
         "Website": "https://kde.org"
