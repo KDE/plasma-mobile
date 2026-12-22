@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-04 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2026-09-19 21:01+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -88,7 +88,7 @@ msgstr "APK installieren"
 msgid "You must select a local file"
 msgstr "Wählen Sie eine lokale Datei"
 
-#: ui/WaydroidApplicationsPage.qml:106
+#: ui/WaydroidApplicationsPage.qml:108
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete the application"
@@ -99,58 +99,58 @@ msgstr "Die Anwendung löschen"
 msgid "General information"
 msgstr "Allgemeine Informationen"
 
-#: ui/WaydroidConfigurationForm.qml:24
+#: ui/WaydroidConfigurationForm.qml:26
 #, kde-format
 msgid "IP address"
 msgstr "IP-Adresse"
 
-#: ui/WaydroidConfigurationForm.qml:28
+#: ui/WaydroidConfigurationForm.qml:30
 #, kde-format
 msgid "Copy"
 msgstr "Kopieren"
 
-#: ui/WaydroidConfigurationForm.qml:37
+#: ui/WaydroidConfigurationForm.qml:39
 #, kde-format
 msgid "Waydroid status"
 msgstr "Waydroid-Status"
 
-#: ui/WaydroidConfigurationForm.qml:39
+#: ui/WaydroidConfigurationForm.qml:41
 #, kde-format
 msgid "Stopping..."
 msgstr "Wird angehalten …"
 
-#: ui/WaydroidConfigurationForm.qml:40
+#: ui/WaydroidConfigurationForm.qml:42
 #, kde-format
 msgid "Running"
 msgstr "Läuft"
 
-#: ui/WaydroidConfigurationForm.qml:49
+#: ui/WaydroidConfigurationForm.qml:51
 #, kde-format
 msgid "Stop session"
 msgstr "Sitzung beenden"
 
-#: ui/WaydroidConfigurationForm.qml:57
+#: ui/WaydroidConfigurationForm.qml:59
 #, kde-format
 msgid "Certify my device for Google Play Protect"
 msgstr "Mein Gerät für Google Play Protect zertifizieren"
 
-#: ui/WaydroidConfigurationForm.qml:62
+#: ui/WaydroidConfigurationForm.qml:64
 #, kde-format
 msgid "Installed applications"
 msgstr "Installierte Anwendungen"
 
-#: ui/WaydroidConfigurationForm.qml:67
+#: ui/WaydroidConfigurationForm.qml:69
 #, kde-format
 msgid "Reset Waydroid"
 msgstr "Waydroid zurücksetzen"
 
-#: ui/WaydroidConfigurationForm.qml:73
+#: ui/WaydroidConfigurationForm.qml:75
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Waydroid Reset"
 msgstr "Zurücksetzung von Waydroid bestätigen"
 
-#: ui/WaydroidConfigurationForm.qml:74
+#: ui/WaydroidConfigurationForm.qml:76
 #, kde-format
 msgid ""
 "Are you sure you want to reset Waydroid? This is a destructive action, and "
@@ -159,34 +159,34 @@ msgstr ""
 "Möchten Sie Waydroid wirklich zurücksetzen? Dies ist ein destruktiver "
 "Vorgang und wird alle Benutzerdaten löschen."
 
-#: ui/WaydroidConfigurationForm.qml:92
+#: ui/WaydroidConfigurationForm.qml:94
 #, kde-format
 msgid "Waydroid properties"
 msgstr "Waydroid-Eigenschaften"
 
-#: ui/WaydroidConfigurationForm.qml:103
+#: ui/WaydroidConfigurationForm.qml:106
 #, kde-format
 msgid "May require restarting the Waydroid session to apply"
 msgstr ""
 "Ein Neustart der Waydroid-Sitzung könnte erforderlich sein, um dies "
 "anzuwenden."
 
-#: ui/WaydroidConfigurationForm.qml:120
+#: ui/WaydroidConfigurationForm.qml:125
 #, kde-format
 msgid "Multi Windows"
 msgstr "Integrierter Modus"
 
-#: ui/WaydroidConfigurationForm.qml:121
+#: ui/WaydroidConfigurationForm.qml:126
 #, kde-format
 msgid "Enables/Disables window integration with the desktop"
 msgstr "Aktiviert/Deaktiviert die Fensterintegration in die Arbeitsfläche"
 
-#: ui/WaydroidConfigurationForm.qml:133
+#: ui/WaydroidConfigurationForm.qml:136
 #, kde-format
 msgid "Suspend"
 msgstr "Standby"
 
-#: ui/WaydroidConfigurationForm.qml:134
+#: ui/WaydroidConfigurationForm.qml:137
 #, kde-format
 msgid ""
 "Let the Waydroid container sleep (after the display timeout) when no apps "
@@ -195,12 +195,12 @@ msgstr ""
 "Waydroid (nach dem Ausschalten des Bildschirms) erlauben, in den Standby-"
 "Modus zu wechseln, wenn keine Anwendungen aktiv sind"
 
-#: ui/WaydroidConfigurationForm.qml:146
+#: ui/WaydroidConfigurationForm.qml:147
 #, kde-format
 msgid "UEvent"
 msgstr "UEvent"
 
-#: ui/WaydroidConfigurationForm.qml:147
+#: ui/WaydroidConfigurationForm.qml:148
 #, kde-format
 msgid "Allow android direct access to hotplugged devices"
 msgstr "Android den direkten Zugriff auf Hotplug-Geräte erlauben"
@@ -259,12 +259,12 @@ msgstr "Die Android-ID kopieren und die Webseite aufrufen"
 msgid "Initial configuration"
 msgstr "Ersteinrichtung"
 
-#: ui/WaydroidInitialConfigurationForm.qml:21
+#: ui/WaydroidInitialConfigurationForm.qml:23
 #, kde-format
 msgid "System type"
 msgstr "Systemtyp"
 
-#: ui/WaydroidInitialConfigurationForm.qml:34
+#: ui/WaydroidInitialConfigurationForm.qml:36
 #, kde-format
 msgid "Configure Waydroid"
 msgstr "Waydroid einrichten"

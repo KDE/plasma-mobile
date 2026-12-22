@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-10-18 19:06+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -50,7 +50,7 @@ msgid "Edit APN"
 msgstr "Изменение APN"
 
 #: modules/cellular/package/contents/ui/EditProfileDialog.qml:14
-#: modules/cellular/package/contents/ui/main.qml:145
+#: modules/cellular/package/contents/ui/main.qml:147
 #, kde-format
 msgid "Add APN"
 msgstr "Добавить APN"
@@ -145,17 +145,17 @@ msgstr "Подключение к мобильной сети установле
 msgid "Please insert a SIM card into your device."
 msgstr "Вставьте в устройство SIM-карту."
 
-#: modules/cellular/package/contents/ui/main.qml:80
+#: modules/cellular/package/contents/ui/main.qml:81
 #, kde-format
 msgid "Mobile Data"
 msgstr "Мобильные данные"
 
-#: modules/cellular/package/contents/ui/main.qml:128
+#: modules/cellular/package/contents/ui/main.qml:130
 #, kde-format
 msgid "Edit"
 msgstr "Изменить"
 
-#: modules/cellular/package/contents/ui/main.qml:136
+#: modules/cellular/package/contents/ui/main.qml:138
 #: modules/wifi/package/contents/ui/ConnectionItemDelegate.qml:101
 #, kde-format
 msgid "Delete"
@@ -181,17 +181,17 @@ msgstr "Прежде чем начать…"
 msgid "Adjust the screen brightness."
 msgstr "Настройте яркость экрана."
 
-#: modules/prepare/package/contents/ui/main.qml:106
+#: modules/prepare/package/contents/ui/main.qml:107
 #, kde-format
 msgid "Adjust the size of elements on the screen."
 msgstr "Настройте размер элементов на экране."
 
-#: modules/prepare/package/contents/ui/main.qml:117
+#: modules/prepare/package/contents/ui/main.qml:119
 #, kde-format
 msgid "Display Scaling"
 msgstr "Масштабирование экрана"
 
-#: modules/prepare/package/contents/ui/main.qml:137
+#: modules/prepare/package/contents/ui/main.qml:140
 #, kde-format
 msgid "Dark Theme"
 msgstr "Тёмная тема"
@@ -206,12 +206,12 @@ msgstr "Навигация системы"
 msgid "Choose a method to navigate around the system."
 msgstr "Выберите способ навигации в системе."
 
-#: modules/systemnavigation/contents/ui/main.qml:49
+#: modules/systemnavigation/contents/ui/main.qml:50
 #, kde-format
 msgid "Gesture navigation"
 msgstr "Навигация с помощью жестов"
 
-#: modules/systemnavigation/contents/ui/main.qml:50
+#: modules/systemnavigation/contents/ui/main.qml:51
 #, kde-format
 msgid ""
 "Swipe up from the bottom to see running applications. Flick to go to the "
@@ -220,17 +220,17 @@ msgstr ""
 "Проведите пальцем вверх от нижнего края экрана, чтобы увидеть запущенные "
 "приложения. Быстро смахните вверх, чтобы перейти на главный экран."
 
-#: modules/systemnavigation/contents/ui/main.qml:70
+#: modules/systemnavigation/contents/ui/main.qml:72
 #, kde-format
 msgid "Button navigation"
 msgstr "Навигация с помощью кнопок"
 
-#: modules/systemnavigation/contents/ui/main.qml:71
+#: modules/systemnavigation/contents/ui/main.qml:73
 #, kde-format
 msgid "Use buttons on a navigation bar to navigate the system."
 msgstr "Используйте кнопки на панели навигации для навигации в системе."
 
-#: modules/systemnavigation/contents/ui/main.qml:93
+#: modules/systemnavigation/contents/ui/main.qml:95
 #, kde-format
 msgid "This can later be changed in the settings."
 msgstr "Позже это можно изменить в параметрах системы."
@@ -245,7 +245,7 @@ msgstr "Дата и время"
 msgid "Select your time zone and preferred time format."
 msgstr "Выберите часовой пояс и предпочитаемый формат времени."
 
-#: modules/time/package/contents/ui/main.qml:50
+#: modules/time/package/contents/ui/main.qml:51
 #, kde-format
 msgid "24-Hour Format"
 msgstr "24-часовой формат"

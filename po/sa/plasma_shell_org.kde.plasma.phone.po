@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 14:56+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2024-12-13 19:10+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -53,13 +53,13 @@ msgstr ""
 msgid "Select Homescreen"
 msgstr ""
 
-#: contents/configuration/private/ChangeContainmentModule.qml:58
+#: contents/configuration/private/ChangeContainmentModule.qml:60
 #, fuzzy, kde-format
 #| msgid "The homescreen layout to use."
 msgid "Change homescreen to %1?"
 msgstr "उपयोक्तुं होमस्क्रीन् विन्यासः ।"
 
-#: contents/configuration/private/ChangeContainmentModule.qml:59
+#: contents/configuration/private/ChangeContainmentModule.qml:61
 #, kde-format
 msgid ""
 "Your current homescreen's settings are saved, and will be restored if you "
@@ -76,12 +76,12 @@ msgstr "वॉलपेपर प्लगइन"
 msgid "The wallpaper plugin to use."
 msgstr "उपयोक्तुं वॉलपेपरप्लगिन्।"
 
-#: contents/configuration/private/ChangeWallpaperModule.qml:84
+#: contents/configuration/private/ChangeWallpaperModule.qml:82
 #, kde-format
 msgid "Wallpaper Plugins"
 msgstr "वॉलपेपर प्लगइन"
 
-#: contents/configuration/private/ChangeWallpaperModule.qml:89
+#: contents/configuration/private/ChangeWallpaperModule.qml:87
 #, kde-format
 msgid "Get New Plugins…"
 msgstr "नवीन प्लगिन् प्राप्त करें..."

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-12 00:54+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-11-21 17:26+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -51,7 +51,7 @@ msgstr "Όλες οι εφαρμογές"
 msgid "Categories"
 msgstr "Κατηγορίες"
 
-#: qml/config.qml:15 qml/settings/ConfigGeneral.qml:235
+#: qml/config.qml:15 qml/settings/ConfigGeneral.qml:234
 #, kde-format
 msgid "General"
 msgstr "Γενικά"
@@ -134,44 +134,44 @@ msgstr "Λήψη νέων συστατικών…"
 msgid "Icons"
 msgstr "Εικονίδια"
 
-#: qml/settings/ConfigGeneral.qml:47
+#: qml/settings/ConfigGeneral.qml:49
 #, kde-format
 msgid "Application"
 msgstr "Εφαρμογή"
 
-#: qml/settings/ConfigGeneral.qml:63
+#: qml/settings/ConfigGeneral.qml:67
 #, kde-format
 msgid "Number of rows"
 msgstr "Αριθμός γραμμών"
 
-#: qml/settings/ConfigGeneral.qml:64
+#: qml/settings/ConfigGeneral.qml:68
 #, kde-format
 msgid "Number of columns"
 msgstr "Αριθμός στηλών"
 
-#: qml/settings/ConfigGeneral.qml:68
+#: qml/settings/ConfigGeneral.qml:72
 #, kde-format
 msgid "Size of icons on homescreen"
 msgstr "Μέγεθος εικονιδίων στην αρχική οθόνη"
 
-#: qml/settings/ConfigGeneral.qml:107
+#: qml/settings/ConfigGeneral.qml:111
 #, kde-format
 msgid "The rows and columns will swap depending on the screen rotation."
 msgstr ""
 "Οι γραμμές και οι στήλες θα εναλλάσσονται ανάλογα με τον προσανατολισμό της "
 "οθόνης."
 
-#: qml/settings/ConfigGeneral.qml:111
+#: qml/settings/ConfigGeneral.qml:115
 #, kde-format
 msgid "Homescreen"
 msgstr "Αρχική οθόνη"
 
-#: qml/settings/ConfigGeneral.qml:117
+#: qml/settings/ConfigGeneral.qml:122
 #, kde-format
 msgid "Show labels on homescreen"
 msgstr "Εμφάνιση ετικετών στην αρχική οθόνη"
 
-#: qml/settings/ConfigGeneral.qml:130
+#: qml/settings/ConfigGeneral.qml:132
 #, kde-format
 msgid "Show labels in favorites bar"
 msgstr "Εμφάνιση ετικετών στη γραμμή αγαπημένων"
@@ -181,121 +181,121 @@ msgstr "Εμφάνιση ετικετών στη γραμμή αγαπημένω
 msgid "Lock layout"
 msgstr "Κλείδωμα διάταξης"
 
-#: qml/settings/ConfigGeneral.qml:156
+#: qml/settings/ConfigGeneral.qml:154
 #, kde-format
 msgid "Page transition effect"
 msgstr "Εφέ μετάβασης σελίδων"
 
-#: qml/settings/ConfigGeneral.qml:162
+#: qml/settings/ConfigGeneral.qml:160
 #, kde-format
 msgid "Slide"
 msgstr "Ολίσθηση"
 
-#: qml/settings/ConfigGeneral.qml:163
+#: qml/settings/ConfigGeneral.qml:161
 #, kde-format
 msgid "Cube"
 msgstr "Κύβος"
 
-#: qml/settings/ConfigGeneral.qml:164
+#: qml/settings/ConfigGeneral.qml:162
 #, kde-format
 msgid "Fade"
 msgstr "Σταδιακή μετάβαση"
 
-#: qml/settings/ConfigGeneral.qml:165
+#: qml/settings/ConfigGeneral.qml:163
 #, kde-format
 msgid "Stack"
 msgstr "Στοίβα"
 
-#: qml/settings/ConfigGeneral.qml:166
+#: qml/settings/ConfigGeneral.qml:164
 #, kde-format
 msgid "Rotation"
 msgstr "Περιστροφή"
 
-#: qml/settings/ConfigGeneral.qml:183
+#: qml/settings/ConfigGeneral.qml:178
 #, kde-format
 msgid "Double tap to lock device"
 msgstr "Διπλό άγγιγμα για κλείδωμα της συσκευής"
 
-#: qml/settings/ConfigGeneral.qml:194
+#: qml/settings/ConfigGeneral.qml:189
 #, kde-format
 msgid "Favorites Bar"
 msgstr "Γραμμή αγαπημένων"
 
-#: qml/settings/ConfigGeneral.qml:199
+#: qml/settings/ConfigGeneral.qml:196
 #, kde-format
 msgid "Show background"
 msgstr "Εμφάνιση φόντου"
 
-#: qml/settings/ConfigGeneral.qml:210
+#: qml/settings/ConfigGeneral.qml:207
 #, kde-format
 msgctxt "@title:group settings group"
 msgid "Wallpaper"
 msgstr "Ταπετσαρία"
 
-#: qml/settings/ConfigGeneral.qml:216
+#: qml/settings/ConfigGeneral.qml:215
 #, kde-format
 msgid "Wallpaper blur effect"
 msgstr "Εφέ θόλωσης ταπετσαρίας"
 
-#: qml/settings/ConfigGeneral.qml:219
+#: qml/settings/ConfigGeneral.qml:218
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "None"
 msgstr "Κανένα"
 
-#: qml/settings/ConfigGeneral.qml:220
+#: qml/settings/ConfigGeneral.qml:219
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Simple"
 msgstr "Απλό"
 
-#: qml/settings/ConfigGeneral.qml:221
+#: qml/settings/ConfigGeneral.qml:220
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Full"
 msgstr "Πλήρες"
 
-#: qml/settings/ConfigGeneral.qml:243
+#: qml/settings/ConfigGeneral.qml:242
 #, kde-format
 msgid "Export layout"
 msgstr "Εξαγωγή διάταξης"
 
-#: qml/settings/ConfigGeneral.qml:252
+#: qml/settings/ConfigGeneral.qml:248
 #, kde-format
 msgid "Import layout"
 msgstr "Εισαγωγή διάταξης"
 
-#: qml/settings/ConfigGeneral.qml:262
+#: qml/settings/ConfigGeneral.qml:258
 #, kde-format
 msgid "Export layout to"
 msgstr "Εξαγωγή διάταξης σε"
 
-#: qml/settings/ConfigGeneral.qml:281
+#: qml/settings/ConfigGeneral.qml:277
 #, kde-format
 msgid "Import layout from"
 msgstr "Εισαγωγή διάταξης από"
 
-#: qml/settings/ConfigGeneral.qml:292 qml/settings/ConfigGeneral.qml:299
+#: qml/settings/ConfigGeneral.qml:288 qml/settings/ConfigGeneral.qml:295
 #, kde-format
 msgid "Export Status"
 msgstr "Κατάσταση εξαγωγής"
 
-#: qml/settings/ConfigGeneral.qml:293
+#: qml/settings/ConfigGeneral.qml:289
 #, kde-format
 msgid "Failed to export to %1"
 msgstr "Η εξαγωγή στο %1 απέτυχε"
 
-#: qml/settings/ConfigGeneral.qml:300
+#: qml/settings/ConfigGeneral.qml:296
 #, kde-format
 msgid "Homescreen layout exported successfully to %1"
 msgstr "Η διάταξη της αρχικής οθόνης εξήχθη στο %1"
 
-#: qml/settings/ConfigGeneral.qml:306
+#: qml/settings/ConfigGeneral.qml:302
 #, kde-format
 msgid "Confirm Import"
 msgstr "Επιβεβαίωση εισαγωγής"
 
-#: qml/settings/ConfigGeneral.qml:307
+#: qml/settings/ConfigGeneral.qml:303
 #, kde-format
 msgid "This will overwrite your existing homescreen layout!"
 msgstr ""

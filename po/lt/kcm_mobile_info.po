@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-settings\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2024-03-27 23:20+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: none\n"
@@ -30,60 +30,60 @@ msgctxt "@action:button"
 msgid "Copy"
 msgstr "Kopijuoti"
 
-#: ui/main.qml:47
+#: ui/main.qml:48
 #, kde-format
 msgid "Operating System"
 msgstr "Operacinė sistema"
 
-#: ui/main.qml:58
+#: ui/main.qml:54
 #, kde-format
 msgid "Webpage"
 msgstr "Internetinė svetainė"
 
-#: ui/main.qml:92
+#: ui/main.qml:83
 #, kde-format
 msgctxt "@title:group"
 msgid "Software"
 msgstr "Programinė įranga"
 
-#: ui/main.qml:97
+#: ui/main.qml:90
 #, kde-format
 msgid "KDE Plasma Version"
 msgstr "KDE Plasma versija"
 
-#: ui/main.qml:104
+#: ui/main.qml:95
 #, kde-format
 msgid "KDE Frameworks Version"
 msgstr "KDE sistemų versija"
 
-#: ui/main.qml:111
+#: ui/main.qml:100
 #, kde-format
 msgid "Qt Version"
 msgstr "Qt versija"
 
-#: ui/main.qml:118
+#: ui/main.qml:105
 #, kde-format
 msgid "Kernel Version"
 msgstr "Branduolio versija"
 
-#: ui/main.qml:125
+#: ui/main.qml:110
 #, kde-format
 msgid "OS Type"
 msgstr "OS tipas"
 
-#: ui/main.qml:126
+#: ui/main.qml:111
 #, kde-format
 msgctxt "@label %1 is the CPU bit width (e.g. 32 or 64)"
 msgid "%1-bit"
 msgstr "%1 bitų"
 
-#: ui/main.qml:131
+#: ui/main.qml:116
 #, kde-format
 msgctxt "@title:group"
 msgid "Hardware"
 msgstr "Aparatinė įranga"
 
-#: ui/main.qml:136
+#: ui/main.qml:123
 #, kde-format
 msgid "Processor"
 msgid_plural "Processors"
@@ -92,18 +92,18 @@ msgstr[1] "Procesoriai"
 msgstr[2] "Procesorių"
 msgstr[3] "Procesorių"
 
-#: ui/main.qml:143
+#: ui/main.qml:128
 #, kde-format
 msgid "Memory"
 msgstr "Atmintis"
 
-#: ui/main.qml:147
+#: ui/main.qml:132
 #, kde-format
 msgctxt "@label %1 is the formatted amount of system memory (e.g. 7,7 GiB)"
 msgid "%1 of RAM"
 msgstr "%1 OA (RAM)"
 
-#: ui/main.qml:149
+#: ui/main.qml:134
 #, kde-format
 msgctxt "Unknown amount of RAM"
 msgid "Unknown"

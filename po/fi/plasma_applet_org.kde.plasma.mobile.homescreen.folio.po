@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-phone-components\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-12 00:54+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-11-05 10:46+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -49,7 +49,7 @@ msgstr "Kaikki sovellukset"
 msgid "Categories"
 msgstr "Luokat"
 
-#: qml/config.qml:15 qml/settings/ConfigGeneral.qml:235
+#: qml/config.qml:15 qml/settings/ConfigGeneral.qml:234
 #, kde-format
 msgid "General"
 msgstr "Perusasetukset"
@@ -132,42 +132,42 @@ msgstr "Hae uusia sovelmia…"
 msgid "Icons"
 msgstr "Kuvakkeet"
 
-#: qml/settings/ConfigGeneral.qml:47
+#: qml/settings/ConfigGeneral.qml:49
 #, kde-format
 msgid "Application"
 msgstr "Sovellus"
 
-#: qml/settings/ConfigGeneral.qml:63
+#: qml/settings/ConfigGeneral.qml:67
 #, kde-format
 msgid "Number of rows"
 msgstr "Rivien määrä"
 
-#: qml/settings/ConfigGeneral.qml:64
+#: qml/settings/ConfigGeneral.qml:68
 #, kde-format
 msgid "Number of columns"
 msgstr "Sarakkeiden määrä"
 
-#: qml/settings/ConfigGeneral.qml:68
+#: qml/settings/ConfigGeneral.qml:72
 #, kde-format
 msgid "Size of icons on homescreen"
 msgstr "Kotinäytön kuvakekoko"
 
-#: qml/settings/ConfigGeneral.qml:107
+#: qml/settings/ConfigGeneral.qml:111
 #, kde-format
 msgid "The rows and columns will swap depending on the screen rotation."
 msgstr "Rivit ja sarakkeet vaihtuvat keskenään näytön suunnan mukaan."
 
-#: qml/settings/ConfigGeneral.qml:111
+#: qml/settings/ConfigGeneral.qml:115
 #, kde-format
 msgid "Homescreen"
 msgstr "Kotinäyttö"
 
-#: qml/settings/ConfigGeneral.qml:117
+#: qml/settings/ConfigGeneral.qml:122
 #, kde-format
 msgid "Show labels on homescreen"
 msgstr "Näytä kotinäytöllä nimiöt"
 
-#: qml/settings/ConfigGeneral.qml:130
+#: qml/settings/ConfigGeneral.qml:132
 #, kde-format
 msgid "Show labels in favorites bar"
 msgstr "Näytä suosikkirivillä nimiöt"
@@ -177,121 +177,121 @@ msgstr "Näytä suosikkirivillä nimiöt"
 msgid "Lock layout"
 msgstr "Lukitse sijoittelu"
 
-#: qml/settings/ConfigGeneral.qml:156
+#: qml/settings/ConfigGeneral.qml:154
 #, kde-format
 msgid "Page transition effect"
 msgstr "Sivusiirtymätehoste"
 
-#: qml/settings/ConfigGeneral.qml:162
+#: qml/settings/ConfigGeneral.qml:160
 #, kde-format
 msgid "Slide"
 msgstr "Kuva"
 
-#: qml/settings/ConfigGeneral.qml:163
+#: qml/settings/ConfigGeneral.qml:161
 #, kde-format
 msgid "Cube"
 msgstr "Kuutio"
 
-#: qml/settings/ConfigGeneral.qml:164
+#: qml/settings/ConfigGeneral.qml:162
 #, kde-format
 msgid "Fade"
 msgstr "Häivytä"
 
-#: qml/settings/ConfigGeneral.qml:165
+#: qml/settings/ConfigGeneral.qml:163
 #, kde-format
 msgid "Stack"
 msgstr "Pino"
 
-#: qml/settings/ConfigGeneral.qml:166
+#: qml/settings/ConfigGeneral.qml:164
 #, kde-format
 msgid "Rotation"
 msgstr "Kierto"
 
-#: qml/settings/ConfigGeneral.qml:183
+#: qml/settings/ConfigGeneral.qml:178
 #, kde-format
 msgid "Double tap to lock device"
 msgstr "Lukitse laite kaksoisnapautuksella"
 
-#: qml/settings/ConfigGeneral.qml:194
+#: qml/settings/ConfigGeneral.qml:189
 #, kde-format
 msgid "Favorites Bar"
 msgstr "Suosikkirivi"
 
-#: qml/settings/ConfigGeneral.qml:199
+#: qml/settings/ConfigGeneral.qml:196
 #, kde-format
 msgid "Show background"
 msgstr "Näytä tausta"
 
-#: qml/settings/ConfigGeneral.qml:210
+#: qml/settings/ConfigGeneral.qml:207
 #, kde-format
 msgctxt "@title:group settings group"
 msgid "Wallpaper"
 msgstr "Taustakuva"
 
-#: qml/settings/ConfigGeneral.qml:216
+#: qml/settings/ConfigGeneral.qml:215
 #, kde-format
 msgid "Wallpaper blur effect"
 msgstr "Taustakuvan sumennustehoste"
 
-#: qml/settings/ConfigGeneral.qml:219
+#: qml/settings/ConfigGeneral.qml:218
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "None"
 msgstr "Ei mitään"
 
-#: qml/settings/ConfigGeneral.qml:220
+#: qml/settings/ConfigGeneral.qml:219
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Simple"
 msgstr "Yksinkertainen"
 
-#: qml/settings/ConfigGeneral.qml:221
+#: qml/settings/ConfigGeneral.qml:220
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Full"
 msgstr "Täysi"
 
-#: qml/settings/ConfigGeneral.qml:243
+#: qml/settings/ConfigGeneral.qml:242
 #, kde-format
 msgid "Export layout"
 msgstr "Vie asettelu"
 
-#: qml/settings/ConfigGeneral.qml:252
+#: qml/settings/ConfigGeneral.qml:248
 #, kde-format
 msgid "Import layout"
 msgstr "Tuo asettelu"
 
-#: qml/settings/ConfigGeneral.qml:262
+#: qml/settings/ConfigGeneral.qml:258
 #, kde-format
 msgid "Export layout to"
 msgstr "Vie asettelu"
 
-#: qml/settings/ConfigGeneral.qml:281
+#: qml/settings/ConfigGeneral.qml:277
 #, kde-format
 msgid "Import layout from"
 msgstr "Tuo asettelu"
 
-#: qml/settings/ConfigGeneral.qml:292 qml/settings/ConfigGeneral.qml:299
+#: qml/settings/ConfigGeneral.qml:288 qml/settings/ConfigGeneral.qml:295
 #, kde-format
 msgid "Export Status"
 msgstr "Viennin tila"
 
-#: qml/settings/ConfigGeneral.qml:293
+#: qml/settings/ConfigGeneral.qml:289
 #, kde-format
 msgid "Failed to export to %1"
 msgstr "Vienti kohteeseen %1 epäonnistui"
 
-#: qml/settings/ConfigGeneral.qml:300
+#: qml/settings/ConfigGeneral.qml:296
 #, kde-format
 msgid "Homescreen layout exported successfully to %1"
 msgstr "Kotinäyttöasettelun vienti kohteeseen %1 onnistui"
 
-#: qml/settings/ConfigGeneral.qml:306
+#: qml/settings/ConfigGeneral.qml:302
 #, kde-format
 msgid "Confirm Import"
 msgstr "Vahvista tuonti"
 
-#: qml/settings/ConfigGeneral.qml:307
+#: qml/settings/ConfigGeneral.qml:303
 #, kde-format
 msgid "This will overwrite your existing homescreen layout!"
 msgstr "Tämä korvaa kotinäytön nykyisen asettelun!"

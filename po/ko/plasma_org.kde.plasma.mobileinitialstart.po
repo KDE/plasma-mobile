@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-11-21 22:26+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -48,7 +48,7 @@ msgid "Edit APN"
 msgstr "APN 편집"
 
 #: modules/cellular/package/contents/ui/EditProfileDialog.qml:14
-#: modules/cellular/package/contents/ui/main.qml:145
+#: modules/cellular/package/contents/ui/main.qml:147
 #, kde-format
 msgid "Add APN"
 msgstr "APN 추가"
@@ -143,17 +143,17 @@ msgstr "모바일 네트워크에 연결되어 있습니다."
 msgid "Please insert a SIM card into your device."
 msgstr "장치에 SIM 카드를 삽입하십시오."
 
-#: modules/cellular/package/contents/ui/main.qml:80
+#: modules/cellular/package/contents/ui/main.qml:81
 #, kde-format
 msgid "Mobile Data"
 msgstr "모바일 데이터"
 
-#: modules/cellular/package/contents/ui/main.qml:128
+#: modules/cellular/package/contents/ui/main.qml:130
 #, kde-format
 msgid "Edit"
 msgstr "편집"
 
-#: modules/cellular/package/contents/ui/main.qml:136
+#: modules/cellular/package/contents/ui/main.qml:138
 #: modules/wifi/package/contents/ui/ConnectionItemDelegate.qml:101
 #, kde-format
 msgid "Delete"
@@ -179,17 +179,17 @@ msgstr "시작하기 전에…"
 msgid "Adjust the screen brightness."
 msgstr "화면 밝기를 조정합니다."
 
-#: modules/prepare/package/contents/ui/main.qml:106
+#: modules/prepare/package/contents/ui/main.qml:107
 #, kde-format
 msgid "Adjust the size of elements on the screen."
 msgstr "화면 구성 요소의 크기를 조정하십시오."
 
-#: modules/prepare/package/contents/ui/main.qml:117
+#: modules/prepare/package/contents/ui/main.qml:119
 #, kde-format
 msgid "Display Scaling"
 msgstr "디스플레이 크기 조정"
 
-#: modules/prepare/package/contents/ui/main.qml:137
+#: modules/prepare/package/contents/ui/main.qml:140
 #, kde-format
 msgid "Dark Theme"
 msgstr "어두운 테마"
@@ -204,12 +204,12 @@ msgstr "시스템 탐색"
 msgid "Choose a method to navigate around the system."
 msgstr "시스템 탐색 방식을 선택하십시오."
 
-#: modules/systemnavigation/contents/ui/main.qml:49
+#: modules/systemnavigation/contents/ui/main.qml:50
 #, kde-format
 msgid "Gesture navigation"
 msgstr "제스처 탐색"
 
-#: modules/systemnavigation/contents/ui/main.qml:50
+#: modules/systemnavigation/contents/ui/main.qml:51
 #, kde-format
 msgid ""
 "Swipe up from the bottom to see running applications. Flick to go to the "
@@ -218,17 +218,17 @@ msgstr ""
 "아래쪽에서 쓸어 올려서 실행 중인 앱을 표시합니다. 밀어 내면 홈 화면으로 돌아"
 "갑니다."
 
-#: modules/systemnavigation/contents/ui/main.qml:70
+#: modules/systemnavigation/contents/ui/main.qml:72
 #, kde-format
 msgid "Button navigation"
 msgstr "단추 탐색"
 
-#: modules/systemnavigation/contents/ui/main.qml:71
+#: modules/systemnavigation/contents/ui/main.qml:73
 #, kde-format
 msgid "Use buttons on a navigation bar to navigate the system."
 msgstr "탐색 표시줄의 단추를 사용하여 시스템을 탐색합니다."
 
-#: modules/systemnavigation/contents/ui/main.qml:93
+#: modules/systemnavigation/contents/ui/main.qml:95
 #, kde-format
 msgid "This can later be changed in the settings."
 msgstr "나중에 설정에서 변경할 수 있습니다."
@@ -243,7 +243,7 @@ msgstr "날짜와 시간"
 msgid "Select your time zone and preferred time format."
 msgstr "시간대와 선호하는 날짜 형식을 선택하십시오."
 
-#: modules/time/package/contents/ui/main.qml:50
+#: modules/time/package/contents/ui/main.qml:51
 #, kde-format
 msgid "24-Hour Format"
 msgstr "24시간제 형식"

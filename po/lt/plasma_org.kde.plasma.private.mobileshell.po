@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 05:26+0000\n"
+"POT-Creation-Date: 2026-12-21 14:05+0000\n"
 "PO-Revision-Date: 2026-10-10 22:27+0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -79,22 +79,22 @@ msgstr "Išjungta"
 msgid "SIM Locked"
 msgstr "SIM kortelė užrakinta"
 
-#: qml/popups/volumeosd/AudioApplet.qml:89
+#: qml/popups/volumeosd/AudioApplet.qml:88
 #, kde-format
 msgid "Output Devices"
 msgstr "Išvesties įrenginiai"
 
-#: qml/popups/volumeosd/AudioApplet.qml:118
+#: qml/popups/volumeosd/AudioApplet.qml:117
 #, kde-format
 msgid "Input Devices"
 msgstr "Įvesties įrenginiai"
 
-#: qml/popups/volumeosd/AudioApplet.qml:148
+#: qml/popups/volumeosd/AudioApplet.qml:147
 #, kde-format
 msgid "Playback Streams"
 msgstr "Atkūrimo srautai"
 
-#: qml/popups/volumeosd/AudioApplet.qml:199
+#: qml/popups/volumeosd/AudioApplet.qml:198
 #, kde-format
 msgid "Recording Streams"
 msgstr "Įrašymo srautai"

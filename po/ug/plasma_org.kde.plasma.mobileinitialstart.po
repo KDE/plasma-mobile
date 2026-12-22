@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-10-03 18:59-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -49,7 +49,7 @@ msgid "Edit APN"
 msgstr "APN تەھرىر"
 
 #: modules/cellular/package/contents/ui/EditProfileDialog.qml:14
-#: modules/cellular/package/contents/ui/main.qml:145
+#: modules/cellular/package/contents/ui/main.qml:147
 #, kde-format
 msgid "Add APN"
 msgstr "APN قوش"
@@ -144,17 +144,17 @@ msgstr "كۆچمە تورغا باغلاندىڭىز."
 msgid "Please insert a SIM card into your device."
 msgstr "ئۈسكۈنىڭىزگە SIM كارتا قىستۇرۇڭ."
 
-#: modules/cellular/package/contents/ui/main.qml:80
+#: modules/cellular/package/contents/ui/main.qml:81
 #, kde-format
 msgid "Mobile Data"
 msgstr "كۆچمە سانلىق مەلۇمات"
 
-#: modules/cellular/package/contents/ui/main.qml:128
+#: modules/cellular/package/contents/ui/main.qml:130
 #, kde-format
 msgid "Edit"
 msgstr "تەھرىر"
 
-#: modules/cellular/package/contents/ui/main.qml:136
+#: modules/cellular/package/contents/ui/main.qml:138
 #: modules/wifi/package/contents/ui/ConnectionItemDelegate.qml:101
 #, kde-format
 msgid "Delete"
@@ -180,17 +180,17 @@ msgstr "باشلاشتىن ئىلگىرى…"
 msgid "Adjust the screen brightness."
 msgstr ""
 
-#: modules/prepare/package/contents/ui/main.qml:106
+#: modules/prepare/package/contents/ui/main.qml:107
 #, kde-format
 msgid "Adjust the size of elements on the screen."
 msgstr "ئېكراندىكى ئېلېمېنتلارنىڭ چوڭلۇقى تەڭشىلىدۇ."
 
-#: modules/prepare/package/contents/ui/main.qml:117
+#: modules/prepare/package/contents/ui/main.qml:119
 #, kde-format
 msgid "Display Scaling"
 msgstr "كۆرسىتىش نىسبىتى"
 
-#: modules/prepare/package/contents/ui/main.qml:137
+#: modules/prepare/package/contents/ui/main.qml:140
 #, kde-format
 msgid "Dark Theme"
 msgstr "قاراڭغۇ ئۆرنەك"
@@ -205,12 +205,12 @@ msgstr "سىستېما يولباشچى"
 msgid "Choose a method to navigate around the system."
 msgstr "سىستېمىنىڭ يول باشلاش ئۇسۇلى تاللىنىدۇ."
 
-#: modules/systemnavigation/contents/ui/main.qml:49
+#: modules/systemnavigation/contents/ui/main.qml:50
 #, kde-format
 msgid "Gesture navigation"
 msgstr "قول ئىشارىتى يولباشچى"
 
-#: modules/systemnavigation/contents/ui/main.qml:50
+#: modules/systemnavigation/contents/ui/main.qml:51
 #, kde-format
 msgid ""
 "Swipe up from the bottom to see running applications. Flick to go to the "
@@ -219,17 +219,17 @@ msgstr ""
 "ئاستىدىن ئۈستىگە سىيرىلسا ئىجرا قىلىنىۋاتقان پىروگراممىنى كۆرسىتىدۇ. ئۈستىگە "
 "تېز سىيرىلسا باش ئېكرانغا قايتىدۇ."
 
-#: modules/systemnavigation/contents/ui/main.qml:70
+#: modules/systemnavigation/contents/ui/main.qml:72
 #, kde-format
 msgid "Button navigation"
 msgstr "توپچە يولباشچى"
 
-#: modules/systemnavigation/contents/ui/main.qml:71
+#: modules/systemnavigation/contents/ui/main.qml:73
 #, kde-format
 msgid "Use buttons on a navigation bar to navigate the system."
 msgstr "يولباشچى بالداقتىكى توپچە ئارقىلىق سىستېمىدا يول باشلايدۇ."
 
-#: modules/systemnavigation/contents/ui/main.qml:93
+#: modules/systemnavigation/contents/ui/main.qml:95
 #, kde-format
 msgid "This can later be changed in the settings."
 msgstr "بۇنى كېيىن تەڭشەكتە ئۆزگەرتكىلى بولىدۇ."
@@ -244,7 +244,7 @@ msgstr "ۋاقىت ۋە چېسلا"
 msgid "Select your time zone and preferred time format."
 msgstr "ۋاقىت رايونى ۋە ۋاقىت پىچىمى مايىللىقى تاللىنىدۇ."
 
-#: modules/time/package/contents/ui/main.qml:50
+#: modules/time/package/contents/ui/main.qml:51
 #, kde-format
 msgid "24-Hour Format"
 msgstr "24 سائەت پىچىمى"

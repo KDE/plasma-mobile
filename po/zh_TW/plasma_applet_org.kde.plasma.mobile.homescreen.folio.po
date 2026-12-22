@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-12 00:54+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-12-02 18:10+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -52,7 +52,7 @@ msgstr "所有應用程式"
 msgid "Categories"
 msgstr "分類"
 
-#: qml/config.qml:15 qml/settings/ConfigGeneral.qml:235
+#: qml/config.qml:15 qml/settings/ConfigGeneral.qml:234
 #, kde-format
 msgid "General"
 msgstr "一般"
@@ -135,42 +135,42 @@ msgstr "取得新元件…"
 msgid "Icons"
 msgstr "圖示"
 
-#: qml/settings/ConfigGeneral.qml:47
+#: qml/settings/ConfigGeneral.qml:49
 #, kde-format
 msgid "Application"
 msgstr "應用程式"
 
-#: qml/settings/ConfigGeneral.qml:63
+#: qml/settings/ConfigGeneral.qml:67
 #, kde-format
 msgid "Number of rows"
 msgstr "列數："
 
-#: qml/settings/ConfigGeneral.qml:64
+#: qml/settings/ConfigGeneral.qml:68
 #, kde-format
 msgid "Number of columns"
 msgstr "欄數："
 
-#: qml/settings/ConfigGeneral.qml:68
+#: qml/settings/ConfigGeneral.qml:72
 #, kde-format
 msgid "Size of icons on homescreen"
 msgstr "主畫面圖示大小"
 
-#: qml/settings/ConfigGeneral.qml:107
+#: qml/settings/ConfigGeneral.qml:111
 #, kde-format
 msgid "The rows and columns will swap depending on the screen rotation."
 msgstr "欄與列會在螢幕方向旋轉時交換。"
 
-#: qml/settings/ConfigGeneral.qml:111
+#: qml/settings/ConfigGeneral.qml:115
 #, kde-format
 msgid "Homescreen"
 msgstr "主螢幕"
 
-#: qml/settings/ConfigGeneral.qml:117
+#: qml/settings/ConfigGeneral.qml:122
 #, kde-format
 msgid "Show labels on homescreen"
 msgstr "在主螢幕上顯示標題"
 
-#: qml/settings/ConfigGeneral.qml:130
+#: qml/settings/ConfigGeneral.qml:132
 #, kde-format
 msgid "Show labels in favorites bar"
 msgstr "在最愛列中顯示標題"
@@ -180,121 +180,121 @@ msgstr "在最愛列中顯示標題"
 msgid "Lock layout"
 msgstr "鎖定佈局"
 
-#: qml/settings/ConfigGeneral.qml:156
+#: qml/settings/ConfigGeneral.qml:154
 #, kde-format
 msgid "Page transition effect"
 msgstr "頁面轉換效果"
 
-#: qml/settings/ConfigGeneral.qml:162
+#: qml/settings/ConfigGeneral.qml:160
 #, kde-format
 msgid "Slide"
 msgstr "滑動"
 
-#: qml/settings/ConfigGeneral.qml:163
+#: qml/settings/ConfigGeneral.qml:161
 #, kde-format
 msgid "Cube"
 msgstr "立方體"
 
-#: qml/settings/ConfigGeneral.qml:164
+#: qml/settings/ConfigGeneral.qml:162
 #, kde-format
 msgid "Fade"
 msgstr "淡化"
 
-#: qml/settings/ConfigGeneral.qml:165
+#: qml/settings/ConfigGeneral.qml:163
 #, kde-format
 msgid "Stack"
 msgstr "堆疊"
 
-#: qml/settings/ConfigGeneral.qml:166
+#: qml/settings/ConfigGeneral.qml:164
 #, kde-format
 msgid "Rotation"
 msgstr "旋轉"
 
-#: qml/settings/ConfigGeneral.qml:183
+#: qml/settings/ConfigGeneral.qml:178
 #, kde-format
 msgid "Double tap to lock device"
 msgstr "點兩下鎖定裝置"
 
-#: qml/settings/ConfigGeneral.qml:194
+#: qml/settings/ConfigGeneral.qml:189
 #, kde-format
 msgid "Favorites Bar"
 msgstr "最愛列"
 
-#: qml/settings/ConfigGeneral.qml:199
+#: qml/settings/ConfigGeneral.qml:196
 #, kde-format
 msgid "Show background"
 msgstr "顯示背景"
 
-#: qml/settings/ConfigGeneral.qml:210
+#: qml/settings/ConfigGeneral.qml:207
 #, kde-format
 msgctxt "@title:group settings group"
 msgid "Wallpaper"
 msgstr "桌布"
 
-#: qml/settings/ConfigGeneral.qml:216
+#: qml/settings/ConfigGeneral.qml:215
 #, kde-format
 msgid "Wallpaper blur effect"
 msgstr "桌布模糊效果"
 
-#: qml/settings/ConfigGeneral.qml:219
+#: qml/settings/ConfigGeneral.qml:218
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "None"
 msgstr "無"
 
-#: qml/settings/ConfigGeneral.qml:220
+#: qml/settings/ConfigGeneral.qml:219
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Simple"
 msgstr "簡單"
 
-#: qml/settings/ConfigGeneral.qml:221
+#: qml/settings/ConfigGeneral.qml:220
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Full"
 msgstr "完全"
 
-#: qml/settings/ConfigGeneral.qml:243
+#: qml/settings/ConfigGeneral.qml:242
 #, kde-format
 msgid "Export layout"
 msgstr "匯出佈局"
 
-#: qml/settings/ConfigGeneral.qml:252
+#: qml/settings/ConfigGeneral.qml:248
 #, kde-format
 msgid "Import layout"
 msgstr "匯入佈局"
 
-#: qml/settings/ConfigGeneral.qml:262
+#: qml/settings/ConfigGeneral.qml:258
 #, kde-format
 msgid "Export layout to"
 msgstr "匯出佈局到"
 
-#: qml/settings/ConfigGeneral.qml:281
+#: qml/settings/ConfigGeneral.qml:277
 #, kde-format
 msgid "Import layout from"
 msgstr "匯入佈局自"
 
-#: qml/settings/ConfigGeneral.qml:292 qml/settings/ConfigGeneral.qml:299
+#: qml/settings/ConfigGeneral.qml:288 qml/settings/ConfigGeneral.qml:295
 #, kde-format
 msgid "Export Status"
 msgstr "匯出狀態"
 
-#: qml/settings/ConfigGeneral.qml:293
+#: qml/settings/ConfigGeneral.qml:289
 #, kde-format
 msgid "Failed to export to %1"
 msgstr "匯出至 %1 失敗"
 
-#: qml/settings/ConfigGeneral.qml:300
+#: qml/settings/ConfigGeneral.qml:296
 #, kde-format
 msgid "Homescreen layout exported successfully to %1"
 msgstr "主畫面佈局成功匯出至 %1"
 
-#: qml/settings/ConfigGeneral.qml:306
+#: qml/settings/ConfigGeneral.qml:302
 #, kde-format
 msgid "Confirm Import"
 msgstr "確認匯入"
 
-#: qml/settings/ConfigGeneral.qml:307
+#: qml/settings/ConfigGeneral.qml:303
 #, kde-format
 msgid "This will overwrite your existing homescreen layout!"
 msgstr "這會覆寫您目前的主畫面佈局！"

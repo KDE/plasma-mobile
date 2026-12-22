@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-12-02 18:10+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -48,7 +48,7 @@ msgid "Edit APN"
 msgstr "編輯 APN"
 
 #: modules/cellular/package/contents/ui/EditProfileDialog.qml:14
-#: modules/cellular/package/contents/ui/main.qml:145
+#: modules/cellular/package/contents/ui/main.qml:147
 #, kde-format
 msgid "Add APN"
 msgstr "新增 APN"
@@ -141,17 +141,17 @@ msgstr "您目前已連線至行動網路。"
 msgid "Please insert a SIM card into your device."
 msgstr "請插入 SIM 卡到您的裝置中。"
 
-#: modules/cellular/package/contents/ui/main.qml:80
+#: modules/cellular/package/contents/ui/main.qml:81
 #, kde-format
 msgid "Mobile Data"
 msgstr "行動資料"
 
-#: modules/cellular/package/contents/ui/main.qml:128
+#: modules/cellular/package/contents/ui/main.qml:130
 #, kde-format
 msgid "Edit"
 msgstr "編輯"
 
-#: modules/cellular/package/contents/ui/main.qml:136
+#: modules/cellular/package/contents/ui/main.qml:138
 #: modules/wifi/package/contents/ui/ConnectionItemDelegate.qml:101
 #, kde-format
 msgid "Delete"
@@ -177,17 +177,17 @@ msgstr "開始之前…"
 msgid "Adjust the screen brightness."
 msgstr "調整螢幕亮度。"
 
-#: modules/prepare/package/contents/ui/main.qml:106
+#: modules/prepare/package/contents/ui/main.qml:107
 #, kde-format
 msgid "Adjust the size of elements on the screen."
 msgstr "請調整螢幕上元素的大小。"
 
-#: modules/prepare/package/contents/ui/main.qml:117
+#: modules/prepare/package/contents/ui/main.qml:119
 #, kde-format
 msgid "Display Scaling"
 msgstr "顯示縮放"
 
-#: modules/prepare/package/contents/ui/main.qml:137
+#: modules/prepare/package/contents/ui/main.qml:140
 #, kde-format
 msgid "Dark Theme"
 msgstr "暗色主題"
@@ -202,29 +202,29 @@ msgstr "系統導覽方式"
 msgid "Choose a method to navigate around the system."
 msgstr "選擇在系統介面移動的方法。"
 
-#: modules/systemnavigation/contents/ui/main.qml:49
+#: modules/systemnavigation/contents/ui/main.qml:50
 #, kde-format
 msgid "Gesture navigation"
 msgstr "手勢導覽"
 
-#: modules/systemnavigation/contents/ui/main.qml:50
+#: modules/systemnavigation/contents/ui/main.qml:51
 #, kde-format
 msgid ""
 "Swipe up from the bottom to see running applications. Flick to go to the "
 "home screen."
 msgstr "從底部往上滑來查看執行中應用程式。快速上滑來前往主畫面。"
 
-#: modules/systemnavigation/contents/ui/main.qml:70
+#: modules/systemnavigation/contents/ui/main.qml:72
 #, kde-format
 msgid "Button navigation"
 msgstr "按鈕導覽"
 
-#: modules/systemnavigation/contents/ui/main.qml:71
+#: modules/systemnavigation/contents/ui/main.qml:73
 #, kde-format
 msgid "Use buttons on a navigation bar to navigate the system."
 msgstr "顯示導覽列，使用導覽列中的按鈕來瀏覽系統。"
 
-#: modules/systemnavigation/contents/ui/main.qml:93
+#: modules/systemnavigation/contents/ui/main.qml:95
 #, kde-format
 msgid "This can later be changed in the settings."
 msgstr "這之後可以在設定裡變更。"
@@ -239,7 +239,7 @@ msgstr "時間與日期"
 msgid "Select your time zone and preferred time format."
 msgstr "選取您的時區與偏好的時間格式。"
 
-#: modules/time/package/contents/ui/main.qml:50
+#: modules/time/package/contents/ui/main.qml:51
 #, kde-format
 msgid "24-Hour Format"
 msgstr "24 時制"

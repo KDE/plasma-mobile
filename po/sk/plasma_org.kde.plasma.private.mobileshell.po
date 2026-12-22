@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_org.kde.plasma.private.mobileshell\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 05:26+0000\n"
+"POT-Creation-Date: 2026-12-21 14:05+0000\n"
 "PO-Revision-Date: 2023-07-28 16:07+0200\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -76,22 +76,22 @@ msgstr "Vypnuté"
 msgid "SIM Locked"
 msgstr "Uzamknutá SIM"
 
-#: qml/popups/volumeosd/AudioApplet.qml:89
+#: qml/popups/volumeosd/AudioApplet.qml:88
 #, kde-format
 msgid "Output Devices"
 msgstr "Výstupy"
 
-#: qml/popups/volumeosd/AudioApplet.qml:118
+#: qml/popups/volumeosd/AudioApplet.qml:117
 #, kde-format
 msgid "Input Devices"
 msgstr "Vstupné zariadenia"
 
-#: qml/popups/volumeosd/AudioApplet.qml:148
+#: qml/popups/volumeosd/AudioApplet.qml:147
 #, kde-format
 msgid "Playback Streams"
 msgstr "Prúdy prehrávania"
 
-#: qml/popups/volumeosd/AudioApplet.qml:199
+#: qml/popups/volumeosd/AudioApplet.qml:198
 #, kde-format
 msgid "Recording Streams"
 msgstr "Nahrávacie prúdy"

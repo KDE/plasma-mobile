@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 14:56+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2026-12-06 06:36-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -55,12 +55,12 @@ msgstr "Alterar tela de início"
 msgid "Select Homescreen"
 msgstr "Selecionar tela de início"
 
-#: contents/configuration/private/ChangeContainmentModule.qml:58
+#: contents/configuration/private/ChangeContainmentModule.qml:60
 #, kde-format
 msgid "Change homescreen to %1?"
 msgstr "Alterar a tela de início para %1?"
 
-#: contents/configuration/private/ChangeContainmentModule.qml:59
+#: contents/configuration/private/ChangeContainmentModule.qml:61
 #, kde-format
 msgid ""
 "Your current homescreen's settings are saved, and will be restored if you "
@@ -79,12 +79,12 @@ msgstr "Plugin de papel de parede"
 msgid "The wallpaper plugin to use."
 msgstr "O plugin de papel de parede a ser usado."
 
-#: contents/configuration/private/ChangeWallpaperModule.qml:84
+#: contents/configuration/private/ChangeWallpaperModule.qml:82
 #, kde-format
 msgid "Wallpaper Plugins"
 msgstr "Plugins de papéis de parede"
 
-#: contents/configuration/private/ChangeWallpaperModule.qml:89
+#: contents/configuration/private/ChangeWallpaperModule.qml:87
 #, kde-format
 msgid "Get New Plugins…"
 msgstr "Baixar novos plugins…"

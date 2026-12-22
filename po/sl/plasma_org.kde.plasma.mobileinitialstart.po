@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-10-18 06:42+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -49,7 +49,7 @@ msgid "Edit APN"
 msgstr "Uredi APN"
 
 #: modules/cellular/package/contents/ui/EditProfileDialog.qml:14
-#: modules/cellular/package/contents/ui/main.qml:145
+#: modules/cellular/package/contents/ui/main.qml:147
 #, kde-format
 msgid "Add APN"
 msgstr "Dodaj APN"
@@ -144,17 +144,17 @@ msgstr "Ste povezani v mobilno omrežje."
 msgid "Please insert a SIM card into your device."
 msgstr "Vstavite kartico SIM v vašo napravo."
 
-#: modules/cellular/package/contents/ui/main.qml:80
+#: modules/cellular/package/contents/ui/main.qml:81
 #, kde-format
 msgid "Mobile Data"
 msgstr "Mobilni podatki"
 
-#: modules/cellular/package/contents/ui/main.qml:128
+#: modules/cellular/package/contents/ui/main.qml:130
 #, kde-format
 msgid "Edit"
 msgstr "Uredi"
 
-#: modules/cellular/package/contents/ui/main.qml:136
+#: modules/cellular/package/contents/ui/main.qml:138
 #: modules/wifi/package/contents/ui/ConnectionItemDelegate.qml:101
 #, kde-format
 msgid "Delete"
@@ -180,17 +180,17 @@ msgstr "Preden začnemo…"
 msgid "Adjust the screen brightness."
 msgstr "Prilagodi svetlost zaslona."
 
-#: modules/prepare/package/contents/ui/main.qml:106
+#: modules/prepare/package/contents/ui/main.qml:107
 #, kde-format
 msgid "Adjust the size of elements on the screen."
 msgstr "Prilagodite velikost elementov na zaslonu."
 
-#: modules/prepare/package/contents/ui/main.qml:117
+#: modules/prepare/package/contents/ui/main.qml:119
 #, kde-format
 msgid "Display Scaling"
 msgstr "Prikaži mersko lestvico"
 
-#: modules/prepare/package/contents/ui/main.qml:137
+#: modules/prepare/package/contents/ui/main.qml:140
 #, kde-format
 msgid "Dark Theme"
 msgstr "Temna tema"
@@ -205,12 +205,12 @@ msgstr "Krmarjenje sistema"
 msgid "Choose a method to navigate around the system."
 msgstr "Izberite način za krmarjenje po sistemu."
 
-#: modules/systemnavigation/contents/ui/main.qml:49
+#: modules/systemnavigation/contents/ui/main.qml:50
 #, kde-format
 msgid "Gesture navigation"
 msgstr "Krmarjenje s kretnjami"
 
-#: modules/systemnavigation/contents/ui/main.qml:50
+#: modules/systemnavigation/contents/ui/main.qml:51
 #, kde-format
 msgid ""
 "Swipe up from the bottom to see running applications. Flick to go to the "
@@ -219,17 +219,17 @@ msgstr ""
 "Povlecite od spodaj navzgor, da si ogledate delujoče aplikacije. Podrsajte, "
 "da se pomaknete na začetni zaslon."
 
-#: modules/systemnavigation/contents/ui/main.qml:70
+#: modules/systemnavigation/contents/ui/main.qml:72
 #, kde-format
 msgid "Button navigation"
 msgstr "Krmarjenje z gombom"
 
-#: modules/systemnavigation/contents/ui/main.qml:71
+#: modules/systemnavigation/contents/ui/main.qml:73
 #, kde-format
 msgid "Use buttons on a navigation bar to navigate the system."
 msgstr "Za krmarjenje po sistemu uporabite gumbe na navigacijski vrstici."
 
-#: modules/systemnavigation/contents/ui/main.qml:93
+#: modules/systemnavigation/contents/ui/main.qml:95
 #, kde-format
 msgid "This can later be changed in the settings."
 msgstr "To lahko kasneje spremenite v nastavitvah."
@@ -244,7 +244,7 @@ msgstr "Čas in datum"
 msgid "Select your time zone and preferred time format."
 msgstr "Izberite časovni pas in priporočeno obliko časa."
 
-#: modules/time/package/contents/ui/main.qml:50
+#: modules/time/package/contents/ui/main.qml:51
 #, kde-format
 msgid "24-Hour Format"
 msgstr "24 urni format"

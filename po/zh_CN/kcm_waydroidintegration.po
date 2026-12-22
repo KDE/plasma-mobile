@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-04 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2026-12-12 14:01\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -86,7 +86,7 @@ msgstr "安装 APK"
 msgid "You must select a local file"
 msgstr "您必须选择一个本地文件"
 
-#: ui/WaydroidApplicationsPage.qml:106
+#: ui/WaydroidApplicationsPage.qml:108
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete the application"
@@ -97,102 +97,102 @@ msgstr "删除应用程序"
 msgid "General information"
 msgstr "常规信息"
 
-#: ui/WaydroidConfigurationForm.qml:24
+#: ui/WaydroidConfigurationForm.qml:26
 #, kde-format
 msgid "IP address"
 msgstr "IP 地址"
 
-#: ui/WaydroidConfigurationForm.qml:28
+#: ui/WaydroidConfigurationForm.qml:30
 #, kde-format
 msgid "Copy"
 msgstr "复制"
 
-#: ui/WaydroidConfigurationForm.qml:37
+#: ui/WaydroidConfigurationForm.qml:39
 #, kde-format
 msgid "Waydroid status"
 msgstr "Waydroid 状态"
 
-#: ui/WaydroidConfigurationForm.qml:39
+#: ui/WaydroidConfigurationForm.qml:41
 #, kde-format
 msgid "Stopping..."
 msgstr "正在停止..."
 
-#: ui/WaydroidConfigurationForm.qml:40
+#: ui/WaydroidConfigurationForm.qml:42
 #, kde-format
 msgid "Running"
 msgstr "正在运行"
 
-#: ui/WaydroidConfigurationForm.qml:49
+#: ui/WaydroidConfigurationForm.qml:51
 #, kde-format
 msgid "Stop session"
 msgstr "停止会话"
 
-#: ui/WaydroidConfigurationForm.qml:57
+#: ui/WaydroidConfigurationForm.qml:59
 #, kde-format
 msgid "Certify my device for Google Play Protect"
 msgstr "为我的设备认证 Google Play Protect"
 
-#: ui/WaydroidConfigurationForm.qml:62
+#: ui/WaydroidConfigurationForm.qml:64
 #, kde-format
 msgid "Installed applications"
 msgstr "已安装的应用程序"
 
-#: ui/WaydroidConfigurationForm.qml:67
+#: ui/WaydroidConfigurationForm.qml:69
 #, kde-format
 msgid "Reset Waydroid"
 msgstr "重置 Waydroid"
 
-#: ui/WaydroidConfigurationForm.qml:73
+#: ui/WaydroidConfigurationForm.qml:75
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Waydroid Reset"
 msgstr "确认 Waydroid 重置"
 
-#: ui/WaydroidConfigurationForm.qml:74
+#: ui/WaydroidConfigurationForm.qml:76
 #, kde-format
 msgid ""
 "Are you sure you want to reset Waydroid? This is a destructive action, and "
 "will wipe all user data."
 msgstr "您确定要重置 Waydroid 吗？这是一个破坏性操作，将会清除所有用户数据。"
 
-#: ui/WaydroidConfigurationForm.qml:92
+#: ui/WaydroidConfigurationForm.qml:94
 #, kde-format
 msgid "Waydroid properties"
 msgstr "Waydroid 属性"
 
-#: ui/WaydroidConfigurationForm.qml:103
+#: ui/WaydroidConfigurationForm.qml:106
 #, kde-format
 msgid "May require restarting the Waydroid session to apply"
 msgstr "可能需要重启 Waydroid 会话才能应用更改"
 
-#: ui/WaydroidConfigurationForm.qml:120
+#: ui/WaydroidConfigurationForm.qml:125
 #, kde-format
 msgid "Multi Windows"
 msgstr "多窗口"
 
-#: ui/WaydroidConfigurationForm.qml:121
+#: ui/WaydroidConfigurationForm.qml:126
 #, kde-format
 msgid "Enables/Disables window integration with the desktop"
 msgstr "启用/禁用与桌面的窗口集成"
 
-#: ui/WaydroidConfigurationForm.qml:133
+#: ui/WaydroidConfigurationForm.qml:136
 #, kde-format
 msgid "Suspend"
 msgstr "挂起"
 
-#: ui/WaydroidConfigurationForm.qml:134
+#: ui/WaydroidConfigurationForm.qml:137
 #, kde-format
 msgid ""
 "Let the Waydroid container sleep (after the display timeout) when no apps "
 "are active"
 msgstr "当没有应用处于活动状态时，让 Waydroid 容器睡眠 (显示器超时后)"
 
-#: ui/WaydroidConfigurationForm.qml:146
+#: ui/WaydroidConfigurationForm.qml:147
 #, kde-format
 msgid "UEvent"
 msgstr "UEvent"
 
-#: ui/WaydroidConfigurationForm.qml:147
+#: ui/WaydroidConfigurationForm.qml:148
 #, kde-format
 msgid "Allow android direct access to hotplugged devices"
 msgstr "允许安卓直接访问热插拔设备"
@@ -249,12 +249,12 @@ msgstr "复制 Android ID 并打开网站"
 msgid "Initial configuration"
 msgstr "初始配置"
 
-#: ui/WaydroidInitialConfigurationForm.qml:21
+#: ui/WaydroidInitialConfigurationForm.qml:23
 #, kde-format
 msgid "System type"
 msgstr "系统类型"
 
-#: ui/WaydroidInitialConfigurationForm.qml:34
+#: ui/WaydroidInitialConfigurationForm.qml:36
 #, kde-format
 msgid "Configure Waydroid"
 msgstr "配置 Waydroid"

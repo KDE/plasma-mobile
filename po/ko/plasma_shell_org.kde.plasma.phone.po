@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 14:56+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2026-09-28 23:57+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -53,12 +53,12 @@ msgstr "홈 화면 변경"
 msgid "Select Homescreen"
 msgstr "홈 화면 선택"
 
-#: contents/configuration/private/ChangeContainmentModule.qml:58
+#: contents/configuration/private/ChangeContainmentModule.qml:60
 #, kde-format
 msgid "Change homescreen to %1?"
 msgstr "홈 화면을 %1(으)로 변경하시겠습니까?"
 
-#: contents/configuration/private/ChangeContainmentModule.qml:59
+#: contents/configuration/private/ChangeContainmentModule.qml:61
 #, kde-format
 msgid ""
 "Your current homescreen's settings are saved, and will be restored if you "
@@ -75,12 +75,12 @@ msgstr "배경 그림 플러그인"
 msgid "The wallpaper plugin to use."
 msgstr "사용할 배경 그림 플러그인입니다."
 
-#: contents/configuration/private/ChangeWallpaperModule.qml:84
+#: contents/configuration/private/ChangeWallpaperModule.qml:82
 #, kde-format
 msgid "Wallpaper Plugins"
 msgstr "배경 그림 플러그인"
 
-#: contents/configuration/private/ChangeWallpaperModule.qml:89
+#: contents/configuration/private/ChangeWallpaperModule.qml:87
 #, kde-format
 msgid "Get New Plugins…"
 msgstr "새 플러그인 가져오기…"

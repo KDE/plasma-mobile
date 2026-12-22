@@ -28,9 +28,3 @@ msgstr "Skjermbilete"
 #, kde-format
 msgid "Tap to screenshot"
 msgstr "Trykk for å ta skjermbilete"
-
-#~ msgid "New Screenshot"
-#~ msgstr "Nytt skjermbilete"
-
-#~ msgid "New screenshot saved to %1"
-#~ msgstr "Nytt skjermbilete lagra til %1"

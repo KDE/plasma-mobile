@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 05:26+0000\n"
+"POT-Creation-Date: 2026-12-21 14:05+0000\n"
 "PO-Revision-Date: 2026-12-11 08:37-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -78,22 +78,22 @@ msgstr "Desativado"
 msgid "SIM Locked"
 msgstr "SIM bloqueado"
 
-#: qml/popups/volumeosd/AudioApplet.qml:89
+#: qml/popups/volumeosd/AudioApplet.qml:88
 #, kde-format
 msgid "Output Devices"
 msgstr "Dispositivos de saída"
 
-#: qml/popups/volumeosd/AudioApplet.qml:118
+#: qml/popups/volumeosd/AudioApplet.qml:117
 #, kde-format
 msgid "Input Devices"
 msgstr "Dispositivos de entrada"
 
-#: qml/popups/volumeosd/AudioApplet.qml:148
+#: qml/popups/volumeosd/AudioApplet.qml:147
 #, kde-format
 msgid "Playback Streams"
 msgstr "Fluxos de reprodução"
 
-#: qml/popups/volumeosd/AudioApplet.qml:199
+#: qml/popups/volumeosd/AudioApplet.qml:198
 #, kde-format
 msgid "Recording Streams"
 msgstr "Fluxos de gravação"

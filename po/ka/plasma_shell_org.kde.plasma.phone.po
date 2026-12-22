@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 14:56+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2026-12-07 08:46+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -54,12 +54,12 @@ msgstr "საწყისი ეკრანის შეცვლა"
 msgid "Select Homescreen"
 msgstr "აირჩიეთ საწყისი ეკრანი"
 
-#: contents/configuration/private/ChangeContainmentModule.qml:58
+#: contents/configuration/private/ChangeContainmentModule.qml:60
 #, kde-format
 msgid "Change homescreen to %1?"
 msgstr "შევცვალო საწყისი ეკრანი %1-ზე?"
 
-#: contents/configuration/private/ChangeContainmentModule.qml:59
+#: contents/configuration/private/ChangeContainmentModule.qml:61
 #, kde-format
 msgid ""
 "Your current homescreen's settings are saved, and will be restored if you "
@@ -78,12 +78,12 @@ msgstr "ფონის დამატება"
 msgid "The wallpaper plugin to use."
 msgstr "ფონის რომელი დამატება გამოვიყენო."
 
-#: contents/configuration/private/ChangeWallpaperModule.qml:84
+#: contents/configuration/private/ChangeWallpaperModule.qml:82
 #, kde-format
 msgid "Wallpaper Plugins"
 msgstr "ფონის სურათის დამატებები"
 
-#: contents/configuration/private/ChangeWallpaperModule.qml:89
+#: contents/configuration/private/ChangeWallpaperModule.qml:87
 #, kde-format
 msgid "Get New Plugins…"
 msgstr "ახალი დამატებების მიღება…"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-04 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2026-10-31 22:51+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -85,7 +85,7 @@ msgstr "APK telepítése"
 msgid "You must select a local file"
 msgstr "Válasszon ki egy helyi fájlt"
 
-#: ui/WaydroidApplicationsPage.qml:106
+#: ui/WaydroidApplicationsPage.qml:108
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete the application"
@@ -96,58 +96,58 @@ msgstr "Alkalmazás törlése"
 msgid "General information"
 msgstr "Általános információk"
 
-#: ui/WaydroidConfigurationForm.qml:24
+#: ui/WaydroidConfigurationForm.qml:26
 #, kde-format
 msgid "IP address"
 msgstr "IP-cím"
 
-#: ui/WaydroidConfigurationForm.qml:28
+#: ui/WaydroidConfigurationForm.qml:30
 #, kde-format
 msgid "Copy"
 msgstr "Másolás"
 
-#: ui/WaydroidConfigurationForm.qml:37
+#: ui/WaydroidConfigurationForm.qml:39
 #, kde-format
 msgid "Waydroid status"
 msgstr "Waydroid állapota"
 
-#: ui/WaydroidConfigurationForm.qml:39
+#: ui/WaydroidConfigurationForm.qml:41
 #, kde-format
 msgid "Stopping..."
 msgstr "Leállítás…"
 
-#: ui/WaydroidConfigurationForm.qml:40
+#: ui/WaydroidConfigurationForm.qml:42
 #, kde-format
 msgid "Running"
 msgstr "Fut"
 
-#: ui/WaydroidConfigurationForm.qml:49
+#: ui/WaydroidConfigurationForm.qml:51
 #, kde-format
 msgid "Stop session"
 msgstr "Munkamenet leállítása"
 
-#: ui/WaydroidConfigurationForm.qml:57
+#: ui/WaydroidConfigurationForm.qml:59
 #, kde-format
 msgid "Certify my device for Google Play Protect"
 msgstr "Eszköz tanúsítása a Google Play Protect számára"
 
-#: ui/WaydroidConfigurationForm.qml:62
+#: ui/WaydroidConfigurationForm.qml:64
 #, kde-format
 msgid "Installed applications"
 msgstr "Telepített alkalmazások"
 
-#: ui/WaydroidConfigurationForm.qml:67
+#: ui/WaydroidConfigurationForm.qml:69
 #, kde-format
 msgid "Reset Waydroid"
 msgstr "Waydroid visszaállítása"
 
-#: ui/WaydroidConfigurationForm.qml:73
+#: ui/WaydroidConfigurationForm.qml:75
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Waydroid Reset"
 msgstr "Waydroid visszaállítás megerősítése"
 
-#: ui/WaydroidConfigurationForm.qml:74
+#: ui/WaydroidConfigurationForm.qml:76
 #, kde-format
 msgid ""
 "Are you sure you want to reset Waydroid? This is a destructive action, and "
@@ -156,32 +156,32 @@ msgstr ""
 "Biztosan vissza szeretné állítani a Waydroidot? Ez egy visszafordíthatatlan "
 "művelet, és minden felhasználói adat törlődni fog."
 
-#: ui/WaydroidConfigurationForm.qml:92
+#: ui/WaydroidConfigurationForm.qml:94
 #, kde-format
 msgid "Waydroid properties"
 msgstr "Waydroid tulajdonságai"
 
-#: ui/WaydroidConfigurationForm.qml:103
+#: ui/WaydroidConfigurationForm.qml:106
 #, kde-format
 msgid "May require restarting the Waydroid session to apply"
 msgstr "A Waydroid munkamenet újraindítására lehet szükség az alkalmazáshoz"
 
-#: ui/WaydroidConfigurationForm.qml:120
+#: ui/WaydroidConfigurationForm.qml:125
 #, kde-format
 msgid "Multi Windows"
 msgstr "Több ablak"
 
-#: ui/WaydroidConfigurationForm.qml:121
+#: ui/WaydroidConfigurationForm.qml:126
 #, kde-format
 msgid "Enables/Disables window integration with the desktop"
 msgstr "Ablakok és az asztal integrációjának bekapcsolása/kikapcsolása"
 
-#: ui/WaydroidConfigurationForm.qml:133
+#: ui/WaydroidConfigurationForm.qml:136
 #, kde-format
 msgid "Suspend"
 msgstr "Felfüggesztés"
 
-#: ui/WaydroidConfigurationForm.qml:134
+#: ui/WaydroidConfigurationForm.qml:137
 #, kde-format
 msgid ""
 "Let the Waydroid container sleep (after the display timeout) when no apps "
@@ -190,12 +190,12 @@ msgstr ""
 "Engedélyezze, hogy a Waydroid konténer alvó módba lépjen (a képernyő "
 "időkorlátja után), ha nincs aktív alkalmazás"
 
-#: ui/WaydroidConfigurationForm.qml:146
+#: ui/WaydroidConfigurationForm.qml:147
 #, kde-format
 msgid "UEvent"
 msgstr "UEvent"
 
-#: ui/WaydroidConfigurationForm.qml:147
+#: ui/WaydroidConfigurationForm.qml:148
 #, kde-format
 msgid "Allow android direct access to hotplugged devices"
 msgstr ""
@@ -255,12 +255,12 @@ msgstr "Android azonosító másolása és a weboldal megnyitása"
 msgid "Initial configuration"
 msgstr "Kezdeti beállítás"
 
-#: ui/WaydroidInitialConfigurationForm.qml:21
+#: ui/WaydroidInitialConfigurationForm.qml:23
 #, kde-format
 msgid "System type"
 msgstr "Rendszer típusa"
 
-#: ui/WaydroidInitialConfigurationForm.qml:34
+#: ui/WaydroidInitialConfigurationForm.qml:36
 #, kde-format
 msgid "Configure Waydroid"
 msgstr "Waydroid beállítása"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 14:56+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2026-12-16 21:34+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -50,12 +50,12 @@ msgstr "Modifier l'écran d'accueil"
 msgid "Select Homescreen"
 msgstr "Sélectionner l'écran d'accueil"
 
-#: contents/configuration/private/ChangeContainmentModule.qml:58
+#: contents/configuration/private/ChangeContainmentModule.qml:60
 #, kde-format
 msgid "Change homescreen to %1?"
 msgstr "Modifier l'écran d'accueil à %1 ?"
 
-#: contents/configuration/private/ChangeContainmentModule.qml:59
+#: contents/configuration/private/ChangeContainmentModule.qml:61
 #, kde-format
 msgid ""
 "Your current homescreen's settings are saved, and will be restored if you "
@@ -74,12 +74,12 @@ msgstr "Module externe de fonds d'écran"
 msgid "The wallpaper plugin to use."
 msgstr "Le module externe de fonds d'écran à utiliser."
 
-#: contents/configuration/private/ChangeWallpaperModule.qml:84
+#: contents/configuration/private/ChangeWallpaperModule.qml:82
 #, kde-format
 msgid "Wallpaper Plugins"
 msgstr "Modules externes de fonds d'écran"
 
-#: contents/configuration/private/ChangeWallpaperModule.qml:89
+#: contents/configuration/private/ChangeWallpaperModule.qml:87
 #, kde-format
 msgid "Get New Plugins…"
 msgstr "Obtenir de nouveaux modules externes..."

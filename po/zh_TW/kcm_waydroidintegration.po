@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-04 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2026-09-16 23:41+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -85,7 +85,7 @@ msgstr "安裝 APK"
 msgid "You must select a local file"
 msgstr "您必須選取一個本機檔案"
 
-#: ui/WaydroidApplicationsPage.qml:106
+#: ui/WaydroidApplicationsPage.qml:108
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete the application"
@@ -96,102 +96,102 @@ msgstr "刪除應用程式"
 msgid "General information"
 msgstr "一般資訊"
 
-#: ui/WaydroidConfigurationForm.qml:24
+#: ui/WaydroidConfigurationForm.qml:26
 #, kde-format
 msgid "IP address"
 msgstr "IP 位址"
 
-#: ui/WaydroidConfigurationForm.qml:28
+#: ui/WaydroidConfigurationForm.qml:30
 #, kde-format
 msgid "Copy"
 msgstr "複製"
 
-#: ui/WaydroidConfigurationForm.qml:37
+#: ui/WaydroidConfigurationForm.qml:39
 #, kde-format
 msgid "Waydroid status"
 msgstr "Waydroid 狀態"
 
-#: ui/WaydroidConfigurationForm.qml:39
+#: ui/WaydroidConfigurationForm.qml:41
 #, kde-format
 msgid "Stopping..."
 msgstr "停止中..."
 
-#: ui/WaydroidConfigurationForm.qml:40
+#: ui/WaydroidConfigurationForm.qml:42
 #, kde-format
 msgid "Running"
 msgstr "執行中"
 
-#: ui/WaydroidConfigurationForm.qml:49
+#: ui/WaydroidConfigurationForm.qml:51
 #, kde-format
 msgid "Stop session"
 msgstr "停止工作階段"
 
-#: ui/WaydroidConfigurationForm.qml:57
+#: ui/WaydroidConfigurationForm.qml:59
 #, kde-format
 msgid "Certify my device for Google Play Protect"
 msgstr "向 Google Play Protect 認證我的裝置"
 
-#: ui/WaydroidConfigurationForm.qml:62
+#: ui/WaydroidConfigurationForm.qml:64
 #, kde-format
 msgid "Installed applications"
 msgstr "已安裝的應用程式"
 
-#: ui/WaydroidConfigurationForm.qml:67
+#: ui/WaydroidConfigurationForm.qml:69
 #, kde-format
 msgid "Reset Waydroid"
 msgstr "重設 Waydroid"
 
-#: ui/WaydroidConfigurationForm.qml:73
+#: ui/WaydroidConfigurationForm.qml:75
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Waydroid Reset"
 msgstr "確認重設 Waydroid"
 
-#: ui/WaydroidConfigurationForm.qml:74
+#: ui/WaydroidConfigurationForm.qml:76
 #, kde-format
 msgid ""
 "Are you sure you want to reset Waydroid? This is a destructive action, and "
 "will wipe all user data."
 msgstr "您確定要重設 Waydroid 嗎？這會刪除所有使用者資料，並且無法復原。"
 
-#: ui/WaydroidConfigurationForm.qml:92
+#: ui/WaydroidConfigurationForm.qml:94
 #, kde-format
 msgid "Waydroid properties"
 msgstr "Waydroid 屬性"
 
-#: ui/WaydroidConfigurationForm.qml:103
+#: ui/WaydroidConfigurationForm.qml:106
 #, kde-format
 msgid "May require restarting the Waydroid session to apply"
 msgstr "可能需要重新啟動 Waydroid 工作階段才會生效"
 
-#: ui/WaydroidConfigurationForm.qml:120
+#: ui/WaydroidConfigurationForm.qml:125
 #, kde-format
 msgid "Multi Windows"
 msgstr "多視窗"
 
-#: ui/WaydroidConfigurationForm.qml:121
+#: ui/WaydroidConfigurationForm.qml:126
 #, kde-format
 msgid "Enables/Disables window integration with the desktop"
 msgstr "啟用或停用桌面視窗整合"
 
-#: ui/WaydroidConfigurationForm.qml:133
+#: ui/WaydroidConfigurationForm.qml:136
 #, kde-format
 msgid "Suspend"
 msgstr "暫停"
 
-#: ui/WaydroidConfigurationForm.qml:134
+#: ui/WaydroidConfigurationForm.qml:137
 #, kde-format
 msgid ""
 "Let the Waydroid container sleep (after the display timeout) when no apps "
 "are active"
 msgstr "讓 Waydroid 容器在沒有作用中應用程式時一段時間後進入睡眠"
 
-#: ui/WaydroidConfigurationForm.qml:146
+#: ui/WaydroidConfigurationForm.qml:147
 #, kde-format
 msgid "UEvent"
 msgstr "UEvent"
 
-#: ui/WaydroidConfigurationForm.qml:147
+#: ui/WaydroidConfigurationForm.qml:148
 #, kde-format
 msgid "Allow android direct access to hotplugged devices"
 msgstr "允許 Android 直接存取熱插拔裝置"
@@ -248,12 +248,12 @@ msgstr "複製 Android ID 並開啟網站"
 msgid "Initial configuration"
 msgstr "初始設定"
 
-#: ui/WaydroidInitialConfigurationForm.qml:21
+#: ui/WaydroidInitialConfigurationForm.qml:23
 #, kde-format
 msgid "System type"
 msgstr "系統類型"
 
-#: ui/WaydroidInitialConfigurationForm.qml:34
+#: ui/WaydroidInitialConfigurationForm.qml:36
 #, kde-format
 msgid "Configure Waydroid"
 msgstr "設定 Waydroid"

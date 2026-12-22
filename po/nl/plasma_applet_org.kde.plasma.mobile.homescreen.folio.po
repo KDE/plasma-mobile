@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-12 00:54+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-10-12 15:43+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -49,7 +49,7 @@ msgstr "Alle toepassingen"
 msgid "Categories"
 msgstr "Categorieën"
 
-#: qml/config.qml:15 qml/settings/ConfigGeneral.qml:235
+#: qml/config.qml:15 qml/settings/ConfigGeneral.qml:234
 #, kde-format
 msgid "General"
 msgstr "Algemeen"
@@ -132,43 +132,43 @@ msgstr "Nieuwe widgets ophalen…"
 msgid "Icons"
 msgstr "Pictogrammen"
 
-#: qml/settings/ConfigGeneral.qml:47
+#: qml/settings/ConfigGeneral.qml:49
 #, kde-format
 msgid "Application"
 msgstr "Toepassingen"
 
-#: qml/settings/ConfigGeneral.qml:63
+#: qml/settings/ConfigGeneral.qml:67
 #, kde-format
 msgid "Number of rows"
 msgstr "Aantal rijen"
 
-#: qml/settings/ConfigGeneral.qml:64
+#: qml/settings/ConfigGeneral.qml:68
 #, kde-format
 msgid "Number of columns"
 msgstr "Aantal kolommen"
 
-#: qml/settings/ConfigGeneral.qml:68
+#: qml/settings/ConfigGeneral.qml:72
 #, kde-format
 msgid "Size of icons on homescreen"
 msgstr "Grootte van pictogrammen op standaard scherm"
 
-#: qml/settings/ConfigGeneral.qml:107
+#: qml/settings/ConfigGeneral.qml:111
 #, kde-format
 msgid "The rows and columns will swap depending on the screen rotation."
 msgstr ""
 "De rijen en kolommen zullen omwisselen afhankelijk van de schermrotatie."
 
-#: qml/settings/ConfigGeneral.qml:111
+#: qml/settings/ConfigGeneral.qml:115
 #, kde-format
 msgid "Homescreen"
 msgstr "Standaard scherm"
 
-#: qml/settings/ConfigGeneral.qml:117
+#: qml/settings/ConfigGeneral.qml:122
 #, kde-format
 msgid "Show labels on homescreen"
 msgstr "Labels tonen op standaard scherm"
 
-#: qml/settings/ConfigGeneral.qml:130
+#: qml/settings/ConfigGeneral.qml:132
 #, kde-format
 msgid "Show labels in favorites bar"
 msgstr "Labels in balk met favorieten tonen"
@@ -178,121 +178,121 @@ msgstr "Labels in balk met favorieten tonen"
 msgid "Lock layout"
 msgstr "Opmaak vergrendelen"
 
-#: qml/settings/ConfigGeneral.qml:156
+#: qml/settings/ConfigGeneral.qml:154
 #, kde-format
 msgid "Page transition effect"
 msgstr "Pagina-transitie-effect"
 
-#: qml/settings/ConfigGeneral.qml:162
+#: qml/settings/ConfigGeneral.qml:160
 #, kde-format
 msgid "Slide"
 msgstr "Dia"
 
-#: qml/settings/ConfigGeneral.qml:163
+#: qml/settings/ConfigGeneral.qml:161
 #, kde-format
 msgid "Cube"
 msgstr "Kubus"
 
-#: qml/settings/ConfigGeneral.qml:164
+#: qml/settings/ConfigGeneral.qml:162
 #, kde-format
 msgid "Fade"
 msgstr "Vervagen"
 
-#: qml/settings/ConfigGeneral.qml:165
+#: qml/settings/ConfigGeneral.qml:163
 #, kde-format
 msgid "Stack"
 msgstr "Stapel"
 
-#: qml/settings/ConfigGeneral.qml:166
+#: qml/settings/ConfigGeneral.qml:164
 #, kde-format
 msgid "Rotation"
 msgstr "Rotatie"
 
-#: qml/settings/ConfigGeneral.qml:183
+#: qml/settings/ConfigGeneral.qml:178
 #, kde-format
 msgid "Double tap to lock device"
 msgstr "Tik tweemaal om apparaat te vergrendelen"
 
-#: qml/settings/ConfigGeneral.qml:194
+#: qml/settings/ConfigGeneral.qml:189
 #, kde-format
 msgid "Favorites Bar"
 msgstr "Balk met favorieten"
 
-#: qml/settings/ConfigGeneral.qml:199
+#: qml/settings/ConfigGeneral.qml:196
 #, kde-format
 msgid "Show background"
 msgstr "Achtergrond tonen"
 
-#: qml/settings/ConfigGeneral.qml:210
+#: qml/settings/ConfigGeneral.qml:207
 #, kde-format
 msgctxt "@title:group settings group"
 msgid "Wallpaper"
 msgstr "Achtergrondafbeelding"
 
-#: qml/settings/ConfigGeneral.qml:216
+#: qml/settings/ConfigGeneral.qml:215
 #, kde-format
 msgid "Wallpaper blur effect"
 msgstr "Vervagingseffect op achtergrondafbeelding"
 
-#: qml/settings/ConfigGeneral.qml:219
+#: qml/settings/ConfigGeneral.qml:218
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "None"
 msgstr "Geen"
 
-#: qml/settings/ConfigGeneral.qml:220
+#: qml/settings/ConfigGeneral.qml:219
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Simple"
 msgstr "Eenvoudig"
 
-#: qml/settings/ConfigGeneral.qml:221
+#: qml/settings/ConfigGeneral.qml:220
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Full"
 msgstr "Volledig"
 
-#: qml/settings/ConfigGeneral.qml:243
+#: qml/settings/ConfigGeneral.qml:242
 #, kde-format
 msgid "Export layout"
 msgstr "Indeling exporteren"
 
-#: qml/settings/ConfigGeneral.qml:252
+#: qml/settings/ConfigGeneral.qml:248
 #, kde-format
 msgid "Import layout"
 msgstr "Indeling importeren"
 
-#: qml/settings/ConfigGeneral.qml:262
+#: qml/settings/ConfigGeneral.qml:258
 #, kde-format
 msgid "Export layout to"
 msgstr "Indeling exporteren naar"
 
-#: qml/settings/ConfigGeneral.qml:281
+#: qml/settings/ConfigGeneral.qml:277
 #, kde-format
 msgid "Import layout from"
 msgstr "Indeling importeren uit"
 
-#: qml/settings/ConfigGeneral.qml:292 qml/settings/ConfigGeneral.qml:299
+#: qml/settings/ConfigGeneral.qml:288 qml/settings/ConfigGeneral.qml:295
 #, kde-format
 msgid "Export Status"
 msgstr "Status exporteren"
 
-#: qml/settings/ConfigGeneral.qml:293
+#: qml/settings/ConfigGeneral.qml:289
 #, kde-format
 msgid "Failed to export to %1"
 msgstr "Exporteren naar %1 is mislukt"
 
-#: qml/settings/ConfigGeneral.qml:300
+#: qml/settings/ConfigGeneral.qml:296
 #, kde-format
 msgid "Homescreen layout exported successfully to %1"
 msgstr "Indeling van standaard scherm exporteren naar %1 had succes"
 
-#: qml/settings/ConfigGeneral.qml:306
+#: qml/settings/ConfigGeneral.qml:302
 #, kde-format
 msgid "Confirm Import"
 msgstr "Importeren bevestigen"
 
-#: qml/settings/ConfigGeneral.qml:307
+#: qml/settings/ConfigGeneral.qml:303
 #, kde-format
 msgid "This will overwrite your existing homescreen layout!"
 msgstr "Dit zal de indeling van het standaard scherm overschrijven!"

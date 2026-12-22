@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 04:33+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -27,27 +27,27 @@ msgstr "Шкољка"
 msgid "General"
 msgstr "Опште"
 
-#: ui/main.qml:33 ui/VibrationForm.qml:18 ui/VibrationForm.qml:25
+#: ui/main.qml:34 ui/VibrationForm.qml:18 ui/VibrationForm.qml:25
 #, kde-format
 msgid "Shell Vibrations"
 msgstr "Вибрације шкољке"
 
-#: ui/main.qml:41
+#: ui/main.qml:39
 #, kde-format
 msgid "Animations"
 msgstr "Анимације"
 
-#: ui/main.qml:42
+#: ui/main.qml:40
 #, kde-format
 msgid "If this is off, animations will be reduced as much as possible."
 msgstr "Ако је ово искључено, анимације ће бити сведене на најмању мјеру."
 
-#: ui/main.qml:55
+#: ui/main.qml:50
 #, kde-format
 msgid "Auto Hide Panels"
 msgstr "Аутоматско сакривање панела"
 
-#: ui/main.qml:56
+#: ui/main.qml:51
 #, kde-format
 msgid ""
 "Auto-hide the status and navigation panels to allow applications to always "
@@ -56,192 +56,192 @@ msgstr ""
 "Аутоматски сакрива панеле стања и навигације, да би програми увијек могли да "
 "буду преко цијелог екрана."
 
-#: ui/main.qml:69
+#: ui/main.qml:62
 #, kde-format
 msgid "Double Tap to Wakeup"
 msgstr "Буђење двоструким тапом"
 
-#: ui/main.qml:70
+#: ui/main.qml:63
 #, kde-format
 msgid "When the screen is off, double tap to wakeup the device."
 msgstr "Кад је екран искључен, двоструко тапните да пробудите уређај."
 
-#: ui/main.qml:83
+#: ui/main.qml:73
 #, kde-format
 msgid "Confirm Close All"
 msgstr "Потврда затварања свих"
 
-#: ui/main.qml:84
+#: ui/main.qml:74
 #, kde-format
 msgid "Require confirmation before closing all apps in the task switcher."
 msgstr "Тражи потврду прије затварања свих програма у мјењачу задатака."
 
-#: ui/main.qml:97
+#: ui/main.qml:84
 #, kde-format
 msgid "Task Switcher Layout"
 msgstr "Распоред мјењача задатака"
 
-#: ui/main.qml:98
+#: ui/main.qml:85
 #, kde-format
 msgid "How open apps are arranged in the task switcher."
 msgstr "Како су отворени програми распоређени у мјењачу задатака."
 
-#: ui/main.qml:101
+#: ui/main.qml:88
 #, kde-format
 msgctxt "Task switcher layout"
 msgid "Automatic"
 msgstr "аутоматски"
 
-#: ui/main.qml:102
+#: ui/main.qml:89
 #, kde-format
 msgctxt "Task switcher layout, a single row of apps"
 msgid "Carousel"
 msgstr "вртешка"
 
-#: ui/main.qml:103
+#: ui/main.qml:90
 #, kde-format
 msgctxt "Task switcher layout, multiple rows of apps"
 msgid "Grid"
 msgstr "мрежа"
 
-#: ui/main.qml:118
+#: ui/main.qml:105
 #, kde-format
 msgid "Status Bar"
 msgstr "Трака стања"
 
-#: ui/main.qml:124
+#: ui/main.qml:113
 #, kde-format
 msgid "Date in status bar"
 msgstr "Датум на траци стања"
 
-#: ui/main.qml:125
+#: ui/main.qml:114
 #, kde-format
 msgid "If on, date will be shown next to the clock in the status bar."
 msgstr "Ако је укључено, датум се приказује поред сата на траци стања."
 
-#: ui/main.qml:138
+#: ui/main.qml:125
 #, kde-format
 msgid "Battery Percentage"
 msgstr "Проценат батерије"
 
-#: ui/main.qml:139
+#: ui/main.qml:126
 #, kde-format
 msgid "Show battery percentage in the status bar."
 msgstr "Прикажи проценат батерије на траци стања."
 
-#: ui/main.qml:153
+#: ui/main.qml:138
 #, kde-format
 msgid "Status Bar Size"
 msgstr "Величина траке стања"
 
-#: ui/main.qml:154
+#: ui/main.qml:139
 #, kde-format
 msgid "Size of the top panel (needs restart)."
 msgstr "Величина горњег панела (захтијева поновно покретање)."
 
-#: ui/main.qml:157
+#: ui/main.qml:142
 #, kde-format
 msgctxt "Status bar height"
 msgid "Tiny"
 msgstr "сићушна"
 
-#: ui/main.qml:158
+#: ui/main.qml:143
 #, kde-format
 msgctxt "Status bar height"
 msgid "Small"
 msgstr "мала"
 
-#: ui/main.qml:159
+#: ui/main.qml:144
 #, kde-format
 msgctxt "Status bar height"
 msgid "Normal"
 msgstr "нормална"
 
-#: ui/main.qml:160
+#: ui/main.qml:145
 #, kde-format
 msgctxt "Status bar height"
 msgid "Large"
 msgstr "велика"
 
-#: ui/main.qml:161
+#: ui/main.qml:146
 #, kde-format
 msgctxt "Status bar height"
 msgid "Very Large"
 msgstr "врло велика"
 
-#: ui/main.qml:177
+#: ui/main.qml:162
 #, kde-format
 msgid "Action Drawer"
 msgstr "Фиока радњи"
 
-#: ui/main.qml:183
+#: ui/main.qml:169
 #, kde-format
 msgctxt "Pinned action drawer mode"
 msgid "Pinned Mode"
 msgstr "прикачени режим"
 
-#: ui/main.qml:184
+#: ui/main.qml:170
 #, kde-format
 msgctxt "Expanded action drawer mode"
 msgid "Expanded Mode"
 msgstr "раширени режим"
 
-#: ui/main.qml:188 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
+#: ui/main.qml:173 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
 #, kde-format
 msgid "Quick Settings"
 msgstr "Брзе поставке"
 
-#: ui/main.qml:196
+#: ui/main.qml:178
 #, kde-format
 msgid "Top Left Drawer Mode"
 msgstr "Режим фиоке из горњег лијевог угла"
 
-#: ui/main.qml:197
+#: ui/main.qml:179
 #, kde-format
 msgid "Mode when opening from the top left."
 msgstr "Режим при отварању из горњег лијевог угла."
 
-#: ui/main.qml:218
+#: ui/main.qml:197
 #, kde-format
 msgid "Top Right Drawer Mode"
 msgstr "Режим фиоке из горњег десног угла"
 
-#: ui/main.qml:219
+#: ui/main.qml:198
 #, kde-format
 msgid "Mode when opening from the top right."
 msgstr "Режим при отварању из горњег десног угла."
 
-#: ui/main.qml:238
+#: ui/main.qml:217
 #, kde-format
 msgctxt "@title:group, shortcuts available from lock screen"
 msgid "Lock Screen Shortcuts"
 msgstr "Пречице на закључаном екрану"
 
-#: ui/main.qml:243
+#: ui/main.qml:224
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
 msgstr "ништа"
 
-#: ui/main.qml:244
+#: ui/main.qml:225
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Flashlight"
 msgstr "батеријска лампа"
 
-#: ui/main.qml:245
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Camera"
 msgstr "фотоапарат"
 
-#: ui/main.qml:249
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Left button"
 msgstr "Лијево дугме"
 
-#: ui/main.qml:271
+#: ui/main.qml:248
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Right button"
@@ -259,29 +259,29 @@ msgctxt "@action:button"
 msgid "Show"
 msgstr "Прикажи"
 
-#: ui/QuickSettingsForm.qml:114
+#: ui/QuickSettingsForm.qml:116
 #, kde-format
 msgid "Quick Settings Columns"
 msgstr "Колоне брзих поставки"
 
-#: ui/QuickSettingsForm.qml:115
+#: ui/QuickSettingsForm.qml:117
 #, kde-format
 msgid "Maximum number of columns in landscape orientation."
 msgstr "Највећи број колона у пејзажном усмјерењу."
 
-#: ui/QuickSettingsForm.qml:128
+#: ui/QuickSettingsForm.qml:130
 #, kde-format
 msgid ""
 "Customize the order of quick settings in the pull-down panel and hide them."
 msgstr ""
 "Прилагодите редослијед брзих поставки у падајућем панелу или их сакријте."
 
-#: ui/QuickSettingsForm.qml:166
+#: ui/QuickSettingsForm.qml:169
 #, kde-format
 msgid "Disabled Quick Settings"
 msgstr "Искључене брзе поставке"
 
-#: ui/QuickSettingsForm.qml:171
+#: ui/QuickSettingsForm.qml:174
 #, kde-format
 msgid "Re-enable previously disabled quick settings."
 msgstr "Поново укључите претходно искључене брзе поставке."
@@ -291,32 +291,32 @@ msgstr "Поново укључите претходно искључене бр
 msgid "Whether to have vibrations enabled in the shell."
 msgstr "Да ли су вибрације у шкољци укључене."
 
-#: ui/VibrationForm.qml:39
+#: ui/VibrationForm.qml:37
 #, kde-format
 msgid "Vibration duration (ms)"
 msgstr "Трајање вибрације (ms)"
 
-#: ui/VibrationForm.qml:40
+#: ui/VibrationForm.qml:38
 #, kde-format
 msgid "How long shell vibrations should be."
 msgstr "Колико дуго трају вибрације шкољке."
 
-#: ui/VibrationForm.qml:55
+#: ui/VibrationForm.qml:50
 #, kde-format
 msgid "Reset to default duration"
 msgstr "Врати на подразумијевано трајање"
 
-#: ui/VibrationForm.qml:69
+#: ui/VibrationForm.qml:65
 #, kde-format
 msgid "Notification Vibrations"
 msgstr "Вибрације обавјештења"
 
-#: ui/VibrationForm.qml:70
+#: ui/VibrationForm.qml:66
 #, kde-format
 msgid "Whether to vibrate when a notification is shown."
 msgstr "Да ли вибрирати при приказу обавјештења."
 
-#: ui/VibrationForm.qml:81
+#: ui/VibrationForm.qml:77
 #, kde-format
 msgid ""
 "Keyboard vibrations are controlled separately in the keyboard settings "

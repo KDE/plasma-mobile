@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2026-07-11 17:06+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -30,78 +30,78 @@ msgctxt "@action:button"
 msgid "Copy"
 msgstr "Copia"
 
-#: ui/main.qml:47
+#: ui/main.qml:48
 #, kde-format
 msgid "Operating System"
 msgstr "Sistema operatiu"
 
-#: ui/main.qml:58
+#: ui/main.qml:54
 #, kde-format
 msgid "Webpage"
 msgstr "Pàgina web"
 
-#: ui/main.qml:92
+#: ui/main.qml:83
 #, kde-format
 msgctxt "@title:group"
 msgid "Software"
 msgstr "Programari"
 
-#: ui/main.qml:97
+#: ui/main.qml:90
 #, kde-format
 msgid "KDE Plasma Version"
 msgstr "Versió de Plasma de KDE"
 
-#: ui/main.qml:104
+#: ui/main.qml:95
 #, kde-format
 msgid "KDE Frameworks Version"
 msgstr "Versió dels Frameworks de KDE"
 
-#: ui/main.qml:111
+#: ui/main.qml:100
 #, kde-format
 msgid "Qt Version"
 msgstr "Versió de les Qt"
 
-#: ui/main.qml:118
+#: ui/main.qml:105
 #, kde-format
 msgid "Kernel Version"
 msgstr "Versió del nucli"
 
-#: ui/main.qml:125
+#: ui/main.qml:110
 #, kde-format
 msgid "OS Type"
 msgstr "Tipus de SO"
 
-#: ui/main.qml:126
+#: ui/main.qml:111
 #, kde-format
 msgctxt "@label %1 is the CPU bit width (e.g. 32 or 64)"
 msgid "%1-bit"
 msgstr "%1 bits"
 
-#: ui/main.qml:131
+#: ui/main.qml:116
 #, kde-format
 msgctxt "@title:group"
 msgid "Hardware"
 msgstr "Maquinari"
 
-#: ui/main.qml:136
+#: ui/main.qml:123
 #, kde-format
 msgid "Processor"
 msgid_plural "Processors"
 msgstr[0] "Processador"
 msgstr[1] "Processadors"
 
-#: ui/main.qml:143
+#: ui/main.qml:128
 #, kde-format
 msgid "Memory"
 msgstr "Memòria"
 
-#: ui/main.qml:147
+#: ui/main.qml:132
 #, kde-format
 msgctxt "@label %1 is the formatted amount of system memory (e.g. 7,7 GiB)"
 msgid "%1 of RAM"
 msgstr "%1 de RAM"
 
-#: ui/main.qml:149
+#: ui/main.qml:134
 #, kde-format
 msgctxt "Unknown amount of RAM"
 msgid "Unknown"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2023-12-24 09:06-0600\n"
 "Last-Translator: A S Alam <aalam@punlinux.org>\n"
 "Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
@@ -49,7 +49,7 @@ msgid "Edit APN"
 msgstr "APN ਸੋਧੋ"
 
 #: modules/cellular/package/contents/ui/EditProfileDialog.qml:14
-#: modules/cellular/package/contents/ui/main.qml:145
+#: modules/cellular/package/contents/ui/main.qml:147
 #, kde-format
 msgid "Add APN"
 msgstr "APN ਜੋੜੋ"
@@ -142,17 +142,17 @@ msgstr "ਤੁਸੀਂ ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ਨਾਲ ਕ�
 msgid "Please insert a SIM card into your device."
 msgstr "ਆਪਣੇ ਡਿਵਾਈਸ ਵਿੱਚ ਸਿਮ ਕਾਰਡ ਪਾਓ।"
 
-#: modules/cellular/package/contents/ui/main.qml:80
+#: modules/cellular/package/contents/ui/main.qml:81
 #, kde-format
 msgid "Mobile Data"
 msgstr "ਮੋਬਾਈਲ ਡਾਟਾ"
 
-#: modules/cellular/package/contents/ui/main.qml:128
+#: modules/cellular/package/contents/ui/main.qml:130
 #, kde-format
 msgid "Edit"
 msgstr "ਸੋਧੋ"
 
-#: modules/cellular/package/contents/ui/main.qml:136
+#: modules/cellular/package/contents/ui/main.qml:138
 #: modules/wifi/package/contents/ui/ConnectionItemDelegate.qml:101
 #, kde-format
 msgid "Delete"
@@ -178,17 +178,17 @@ msgstr "ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ…"
 msgid "Adjust the screen brightness."
 msgstr ""
 
-#: modules/prepare/package/contents/ui/main.qml:106
+#: modules/prepare/package/contents/ui/main.qml:107
 #, kde-format
 msgid "Adjust the size of elements on the screen."
 msgstr "ਸਕਰੀਨ ਉੱਤੇ ਚੀਜ਼ਾਂ ਦਾ ਆਕਾਰ ਅਡਜੱਸਟ ਕਰੋ।"
 
-#: modules/prepare/package/contents/ui/main.qml:117
+#: modules/prepare/package/contents/ui/main.qml:119
 #, kde-format
 msgid "Display Scaling"
 msgstr "ਡਿਸਪਲੇਅ ਸਕੇਲਿੰਗ"
 
-#: modules/prepare/package/contents/ui/main.qml:137
+#: modules/prepare/package/contents/ui/main.qml:140
 #, kde-format
 msgid "Dark Theme"
 msgstr "ਗੂੜ੍ਹਾ ਥੀਮ"
@@ -203,29 +203,29 @@ msgstr ""
 msgid "Choose a method to navigate around the system."
 msgstr ""
 
-#: modules/systemnavigation/contents/ui/main.qml:49
+#: modules/systemnavigation/contents/ui/main.qml:50
 #, kde-format
 msgid "Gesture navigation"
 msgstr ""
 
-#: modules/systemnavigation/contents/ui/main.qml:50
+#: modules/systemnavigation/contents/ui/main.qml:51
 #, kde-format
 msgid ""
 "Swipe up from the bottom to see running applications. Flick to go to the "
 "home screen."
 msgstr ""
 
-#: modules/systemnavigation/contents/ui/main.qml:70
+#: modules/systemnavigation/contents/ui/main.qml:72
 #, kde-format
 msgid "Button navigation"
 msgstr ""
 
-#: modules/systemnavigation/contents/ui/main.qml:71
+#: modules/systemnavigation/contents/ui/main.qml:73
 #, kde-format
 msgid "Use buttons on a navigation bar to navigate the system."
 msgstr ""
 
-#: modules/systemnavigation/contents/ui/main.qml:93
+#: modules/systemnavigation/contents/ui/main.qml:95
 #, kde-format
 msgid "This can later be changed in the settings."
 msgstr ""
@@ -240,7 +240,7 @@ msgstr "ਸਮਾਂ ਤੇ ਤਾਰੀਖ"
 msgid "Select your time zone and preferred time format."
 msgstr "ਆਪਣਾ ਸਮਾਂ ਖੇਤਰ ਅਤੇ ਪਸੰਦੀਦਾ ਸਮਾਂ ਫਾਰਮੈਟ ਚੁਣੋ।"
 
-#: modules/time/package/contents/ui/main.qml:50
+#: modules/time/package/contents/ui/main.qml:51
 #, kde-format
 msgid "24-Hour Format"
 msgstr "24-ਘੰਟੇ ਰੂਪ ਵਿੱਚ"

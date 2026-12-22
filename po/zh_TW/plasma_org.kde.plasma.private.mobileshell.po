@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 05:26+0000\n"
+"POT-Creation-Date: 2026-12-21 14:05+0000\n"
 "PO-Revision-Date: 2026-08-04 07:38+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -77,22 +77,22 @@ msgstr "關閉"
 msgid "SIM Locked"
 msgstr "SIM 卡已鎖定"
 
-#: qml/popups/volumeosd/AudioApplet.qml:89
+#: qml/popups/volumeosd/AudioApplet.qml:88
 #, kde-format
 msgid "Output Devices"
 msgstr "輸出裝置"
 
-#: qml/popups/volumeosd/AudioApplet.qml:118
+#: qml/popups/volumeosd/AudioApplet.qml:117
 #, kde-format
 msgid "Input Devices"
 msgstr "輸入裝置"
 
-#: qml/popups/volumeosd/AudioApplet.qml:148
+#: qml/popups/volumeosd/AudioApplet.qml:147
 #, kde-format
 msgid "Playback Streams"
 msgstr "播放串流"
 
-#: qml/popups/volumeosd/AudioApplet.qml:199
+#: qml/popups/volumeosd/AudioApplet.qml:198
 #, kde-format
 msgid "Recording Streams"
 msgstr "錄音串流"

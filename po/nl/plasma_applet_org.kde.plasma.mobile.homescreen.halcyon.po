@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-12 00:54+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-10-12 15:43+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -68,30 +68,30 @@ msgstr "Instellingen van standaard scherm"
 msgid "Homescreen"
 msgstr "Standaard scherm"
 
-#: qml/settings/ConfigGeneral.qml:32
+#: qml/settings/ConfigGeneral.qml:33
 #, kde-format
 msgid "Wallpaper blur effect"
 msgstr "Vervagingseffect op achtergrondafbeelding"
 
-#: qml/settings/ConfigGeneral.qml:35
+#: qml/settings/ConfigGeneral.qml:36
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "None"
 msgstr "Geen"
 
-#: qml/settings/ConfigGeneral.qml:36
+#: qml/settings/ConfigGeneral.qml:37
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Simple"
 msgstr "Eenvoudig"
 
-#: qml/settings/ConfigGeneral.qml:37
+#: qml/settings/ConfigGeneral.qml:38
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Full"
 msgstr "Volledig"
 
-#: qml/settings/ConfigGeneral.qml:54
+#: qml/settings/ConfigGeneral.qml:52
 #, kde-format
 msgid "Double tap to lock device"
 msgstr "Tik tweemaal om apparaat te vergrendelen"

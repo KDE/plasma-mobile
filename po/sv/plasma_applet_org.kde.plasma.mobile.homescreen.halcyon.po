@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-12 00:54+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2025-10-06 20:56+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -68,30 +68,30 @@ msgstr "Hemskärmsinställningar"
 msgid "Homescreen"
 msgstr "Hemskärm"
 
-#: qml/settings/ConfigGeneral.qml:32
+#: qml/settings/ConfigGeneral.qml:33
 #, kde-format
 msgid "Wallpaper blur effect"
 msgstr "Suddighetseffekt för skrivbordsunderlägg"
 
-#: qml/settings/ConfigGeneral.qml:35
+#: qml/settings/ConfigGeneral.qml:36
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "None"
 msgstr "Ingen"
 
-#: qml/settings/ConfigGeneral.qml:36
+#: qml/settings/ConfigGeneral.qml:37
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Simple"
 msgstr "Enkel"
 
-#: qml/settings/ConfigGeneral.qml:37
+#: qml/settings/ConfigGeneral.qml:38
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Full"
 msgstr "Fullständig"
 
-#: qml/settings/ConfigGeneral.qml:54
+#: qml/settings/ConfigGeneral.qml:52
 #, kde-format
 msgid "Double tap to lock device"
 msgstr "Dubbeltryck för att låsa apparaten"

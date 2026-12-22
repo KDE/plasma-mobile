@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-settings\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-07 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2022-03-18 07:14+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -2918,23 +2918,23 @@ msgstr "Pasifik"
 msgid "Display"
 msgstr "Tampilan Waktu"
 
-#: ui/main.qml:37
+#: ui/main.qml:38
 #, kde-format
 msgid "24-Hour Format"
 msgstr ""
 
-#: ui/main.qml:38
+#: ui/main.qml:39
 #, kde-format
 msgid "Whether to use a 24-hour format for clocks."
 msgstr ""
 
-#: ui/main.qml:50
+#: ui/main.qml:48
 #, fuzzy, kde-format
 #| msgid "Timezone:"
 msgid "Timezone"
 msgstr "Zona Waktu:"
 
-#: ui/main.qml:57
+#: ui/main.qml:55
 #, fuzzy, kde-format
 #| msgid "Set Time and Date"
 msgid "Time and Date"
@@ -2951,23 +2951,23 @@ msgstr ""
 msgid "Whether to set the time automatically."
 msgstr "Atur waktu secara otomatis:"
 
-#: ui/main.qml:78
+#: ui/main.qml:75
 #, kde-format
 msgid "System Time"
 msgstr ""
 
-#: ui/main.qml:87
+#: ui/main.qml:81
 #, kde-format
 msgid "System Date"
 msgstr ""
 
-#: ui/main.qml:112
+#: ui/main.qml:106
 #, kde-format
 msgctxt "@title:window"
 msgid "Pick Timezone"
 msgstr "Cukit Zona Waktu"
 
-#: ui/main.qml:177
+#: ui/main.qml:171
 #, fuzzy, kde-format
 #| msgid "Pick Time"
 msgid "Pick System Time"

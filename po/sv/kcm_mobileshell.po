@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 04:33+0000\n"
+"POT-Creation-Date: 2026-12-21 14:11+0000\n"
 "PO-Revision-Date: 2025-09-17 21:53+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -27,27 +27,27 @@ msgstr "Skal"
 msgid "General"
 msgstr "Allmänt"
 
-#: ui/main.qml:33 ui/VibrationForm.qml:18 ui/VibrationForm.qml:25
+#: ui/main.qml:34 ui/VibrationForm.qml:18 ui/VibrationForm.qml:25
 #, kde-format
 msgid "Shell Vibrations"
 msgstr "Höljets vibrationer"
 
-#: ui/main.qml:41
+#: ui/main.qml:39
 #, kde-format
 msgid "Animations"
 msgstr "Animeringar"
 
-#: ui/main.qml:42
+#: ui/main.qml:40
 #, kde-format
 msgid "If this is off, animations will be reduced as much as possible."
 msgstr "Om det är av, reduceras animeringar så mycket som möjligt."
 
-#: ui/main.qml:55
+#: ui/main.qml:50
 #, kde-format
 msgid "Auto Hide Panels"
 msgstr "Dölj paneler automatiskt"
 
-#: ui/main.qml:56
+#: ui/main.qml:51
 #, kde-format
 msgid ""
 "Auto-hide the status and navigation panels to allow applications to always "
@@ -56,192 +56,192 @@ msgstr ""
 "Dölj status- och navigeringspanelerna automatiskt för att tillåta program "
 "att alltid använda fullskärmsläge."
 
-#: ui/main.qml:69
+#: ui/main.qml:62
 #, kde-format
 msgid "Double Tap to Wakeup"
 msgstr "Dubbeltryck för att vakna"
 
-#: ui/main.qml:70
+#: ui/main.qml:63
 #, kde-format
 msgid "When the screen is off, double tap to wakeup the device."
 msgstr "När skärmen är av, dubbeltryck för att väcka apparaten."
 
-#: ui/main.qml:83
+#: ui/main.qml:73
 #, kde-format
 msgid "Confirm Close All"
 msgstr ""
 
-#: ui/main.qml:84
+#: ui/main.qml:74
 #, kde-format
 msgid "Require confirmation before closing all apps in the task switcher."
 msgstr ""
 
-#: ui/main.qml:97
+#: ui/main.qml:84
 #, kde-format
 msgid "Task Switcher Layout"
 msgstr ""
 
-#: ui/main.qml:98
+#: ui/main.qml:85
 #, kde-format
 msgid "How open apps are arranged in the task switcher."
 msgstr ""
 
-#: ui/main.qml:101
+#: ui/main.qml:88
 #, kde-format
 msgctxt "Task switcher layout"
 msgid "Automatic"
 msgstr ""
 
-#: ui/main.qml:102
+#: ui/main.qml:89
 #, kde-format
 msgctxt "Task switcher layout, a single row of apps"
 msgid "Carousel"
 msgstr ""
 
-#: ui/main.qml:103
+#: ui/main.qml:90
 #, kde-format
 msgctxt "Task switcher layout, multiple rows of apps"
 msgid "Grid"
 msgstr ""
 
-#: ui/main.qml:118
+#: ui/main.qml:105
 #, kde-format
 msgid "Status Bar"
 msgstr "Statusrad"
 
-#: ui/main.qml:124
+#: ui/main.qml:113
 #, kde-format
 msgid "Date in status bar"
 msgstr "Datum på statusrad"
 
-#: ui/main.qml:125
+#: ui/main.qml:114
 #, kde-format
 msgid "If on, date will be shown next to the clock in the status bar."
 msgstr "Om på, visas datum intill klockan på statusraden."
 
-#: ui/main.qml:138
+#: ui/main.qml:125
 #, kde-format
 msgid "Battery Percentage"
 msgstr "Batteriprocent"
 
-#: ui/main.qml:139
+#: ui/main.qml:126
 #, kde-format
 msgid "Show battery percentage in the status bar."
 msgstr "Visa batteriprocent på statusraden."
 
-#: ui/main.qml:153
+#: ui/main.qml:138
 #, kde-format
 msgid "Status Bar Size"
 msgstr "Statusradens storlek"
 
-#: ui/main.qml:154
+#: ui/main.qml:139
 #, kde-format
 msgid "Size of the top panel (needs restart)."
 msgstr "Den övre panelens storlek (kräver omstart)."
 
-#: ui/main.qml:157
+#: ui/main.qml:142
 #, kde-format
 msgctxt "Status bar height"
 msgid "Tiny"
 msgstr "Mycket liten"
 
-#: ui/main.qml:158
+#: ui/main.qml:143
 #, kde-format
 msgctxt "Status bar height"
 msgid "Small"
 msgstr "Liten"
 
-#: ui/main.qml:159
+#: ui/main.qml:144
 #, kde-format
 msgctxt "Status bar height"
 msgid "Normal"
 msgstr "Normal"
 
-#: ui/main.qml:160
+#: ui/main.qml:145
 #, kde-format
 msgctxt "Status bar height"
 msgid "Large"
 msgstr "Stor"
 
-#: ui/main.qml:161
+#: ui/main.qml:146
 #, kde-format
 msgctxt "Status bar height"
 msgid "Very Large"
 msgstr "Mycket stor"
 
-#: ui/main.qml:177
+#: ui/main.qml:162
 #, kde-format
 msgid "Action Drawer"
 msgstr "Åtgärdslåda"
 
-#: ui/main.qml:183
+#: ui/main.qml:169
 #, kde-format
 msgctxt "Pinned action drawer mode"
 msgid "Pinned Mode"
 msgstr "Uppsatt funktion"
 
-#: ui/main.qml:184
+#: ui/main.qml:170
 #, kde-format
 msgctxt "Expanded action drawer mode"
 msgid "Expanded Mode"
 msgstr "Expanderad funktion"
 
-#: ui/main.qml:188 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
+#: ui/main.qml:173 ui/QuickSettingsForm.qml:20 ui/QuickSettingsForm.qml:106
 #, kde-format
 msgid "Quick Settings"
 msgstr "Snabbinställningar"
 
-#: ui/main.qml:196
+#: ui/main.qml:178
 #, kde-format
 msgid "Top Left Drawer Mode"
 msgstr "Funktion för övre vänstra lådan"
 
-#: ui/main.qml:197
+#: ui/main.qml:179
 #, kde-format
 msgid "Mode when opening from the top left."
 msgstr "Funktion vid öppna från uppe till vänster."
 
-#: ui/main.qml:218
+#: ui/main.qml:197
 #, kde-format
 msgid "Top Right Drawer Mode"
 msgstr "Funktion för övre högra lådan"
 
-#: ui/main.qml:219
+#: ui/main.qml:198
 #, kde-format
 msgid "Mode when opening from the top right."
 msgstr "Funktion vid öppna från uppe till höger."
 
-#: ui/main.qml:238
+#: ui/main.qml:217
 #, kde-format
 msgctxt "@title:group, shortcuts available from lock screen"
 msgid "Lock Screen Shortcuts"
 msgstr "Lås skärmbildsgenvägar"
 
-#: ui/main.qml:243
+#: ui/main.qml:224
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
 msgstr "Inga"
 
-#: ui/main.qml:244
+#: ui/main.qml:225
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Flashlight"
 msgstr "Ficklampa"
 
-#: ui/main.qml:245
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Camera"
 msgstr "Kamera"
 
-#: ui/main.qml:249
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Left button"
 msgstr "Vänster knapp"
 
-#: ui/main.qml:271
+#: ui/main.qml:248
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Right button"
@@ -259,17 +259,17 @@ msgctxt "@action:button"
 msgid "Show"
 msgstr "Visa"
 
-#: ui/QuickSettingsForm.qml:114
+#: ui/QuickSettingsForm.qml:116
 #, kde-format
 msgid "Quick Settings Columns"
 msgstr "Snabbinställningskolumner"
 
-#: ui/QuickSettingsForm.qml:115
+#: ui/QuickSettingsForm.qml:117
 #, kde-format
 msgid "Maximum number of columns in landscape orientation."
 msgstr "Maximalt antal kolumner i liggande orientering."
 
-#: ui/QuickSettingsForm.qml:128
+#: ui/QuickSettingsForm.qml:130
 #, kde-format
 msgid ""
 "Customize the order of quick settings in the pull-down panel and hide them."
@@ -277,12 +277,12 @@ msgstr ""
 "Anpassa ordningen för snabbinställningarna i kombinationspanelen och dölj "
 "dem."
 
-#: ui/QuickSettingsForm.qml:166
+#: ui/QuickSettingsForm.qml:169
 #, kde-format
 msgid "Disabled Quick Settings"
 msgstr "Inaktiverade snabbinställningar"
 
-#: ui/QuickSettingsForm.qml:171
+#: ui/QuickSettingsForm.qml:174
 #, kde-format
 msgid "Re-enable previously disabled quick settings."
 msgstr "Aktiverade tidigare inaktiverade snabbinställningar."
@@ -292,35 +292,35 @@ msgstr "Aktiverade tidigare inaktiverade snabbinställningar."
 msgid "Whether to have vibrations enabled in the shell."
 msgstr "Om höljet ska ha vibrationer aktiverade."
 
-#: ui/VibrationForm.qml:39
+#: ui/VibrationForm.qml:37
 #, fuzzy, kde-format
 #| msgid "Vibration Duration"
 msgid "Vibration duration (ms)"
 msgstr "Vibrationslängd"
 
-#: ui/VibrationForm.qml:40
+#: ui/VibrationForm.qml:38
 #, kde-format
 msgid "How long shell vibrations should be."
 msgstr "Hur långa ska höljets vibrationer vara."
 
-#: ui/VibrationForm.qml:55
+#: ui/VibrationForm.qml:50
 #, kde-format
 msgid "Reset to default duration"
 msgstr ""
 
-#: ui/VibrationForm.qml:69
+#: ui/VibrationForm.qml:65
 #, fuzzy, kde-format
 #| msgid "Vibration Duration"
 msgid "Notification Vibrations"
 msgstr "Vibrationslängd"
 
-#: ui/VibrationForm.qml:70
+#: ui/VibrationForm.qml:66
 #, fuzzy, kde-format
 #| msgid "Whether to hide the navigation panel."
 msgid "Whether to vibrate when a notification is shown."
 msgstr "Om navigeringspanelen ska döljas."
 
-#: ui/VibrationForm.qml:81
+#: ui/VibrationForm.qml:77
 #, kde-format
 msgid ""
 "Keyboard vibrations are controlled separately in the keyboard settings "

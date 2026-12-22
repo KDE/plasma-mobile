@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 05:26+0000\n"
+"POT-Creation-Date: 2026-12-21 14:05+0000\n"
 "PO-Revision-Date: 2023-04-01 19:29-0700\n"
 "Last-Translator: A S Alam <aalam@satluj.org>\n"
 "Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
@@ -79,24 +79,24 @@ msgstr "ਬੰਦ"
 msgid "SIM Locked"
 msgstr "ਸਿਮ ਲਾਕ ਹੈ"
 
-#: qml/popups/volumeosd/AudioApplet.qml:89
+#: qml/popups/volumeosd/AudioApplet.qml:88
 #, fuzzy, kde-format
 #| msgid "Outputs"
 msgid "Output Devices"
 msgstr "ਆਉਟਪੁੱਟ"
 
-#: qml/popups/volumeosd/AudioApplet.qml:118
+#: qml/popups/volumeosd/AudioApplet.qml:117
 #, fuzzy, kde-format
 #| msgid "Inputs"
 msgid "Input Devices"
 msgstr "ਇਨਪੁੱਟ"
 
-#: qml/popups/volumeosd/AudioApplet.qml:148
+#: qml/popups/volumeosd/AudioApplet.qml:147
 #, kde-format
 msgid "Playback Streams"
 msgstr "ਪਲੇਅਬੈਕ ਸਟਰੀਮਾਂ"
 
-#: qml/popups/volumeosd/AudioApplet.qml:199
+#: qml/popups/volumeosd/AudioApplet.qml:198
 #, kde-format
 msgid "Recording Streams"
 msgstr "ਰਿਕਾਰਡਿੰਗ ਸਟਰੀਮਾਂ"

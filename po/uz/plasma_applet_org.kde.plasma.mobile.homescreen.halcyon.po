@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.mobile.homescreen.halcyon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-12 00:54+0000\n"
+"POT-Creation-Date: 2026-12-22 01:04+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -67,30 +67,30 @@ msgstr "Boş ekran sozlamalari"
 msgid "Homescreen"
 msgstr "Boş ekran"
 
-#: qml/settings/ConfigGeneral.qml:32
+#: qml/settings/ConfigGeneral.qml:33
 #, kde-format
 msgid "Wallpaper blur effect"
 msgstr "Fon rasmini xiralaştiriş effekti"
 
-#: qml/settings/ConfigGeneral.qml:35
+#: qml/settings/ConfigGeneral.qml:36
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "None"
 msgstr "Yöq"
 
-#: qml/settings/ConfigGeneral.qml:36
+#: qml/settings/ConfigGeneral.qml:37
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Simple"
 msgstr "Oddiy"
 
-#: qml/settings/ConfigGeneral.qml:37
+#: qml/settings/ConfigGeneral.qml:38
 #, kde-format
 msgctxt "Wallpaper blur effect"
 msgid "Full"
 msgstr "Töliq"
 
-#: qml/settings/ConfigGeneral.qml:54
+#: qml/settings/ConfigGeneral.qml:52
 #, kde-format
 msgid "Double tap to lock device"
 msgstr "Qurilmani qulflaş uçun ikki marta bosing"
