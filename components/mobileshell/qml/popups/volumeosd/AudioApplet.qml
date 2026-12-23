@@ -185,7 +185,7 @@ ColumnLayout {
     }
 
     PopupCard {
-        visible: sourceOutputView.model.count !== 0
+        visible: sourceOutputView.count > 0
         Layout.alignment: Qt.AlignHCenter
         Layout.bottomMargin: Kirigami.Units.gridUnit
         scaleFactor: audioApplet.scale
