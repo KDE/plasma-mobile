@@ -15,7 +15,7 @@ constexpr qreal SEARCH_WIDGET_OPEN_DIST = 300;
 // pixels to move before we determine the swipe type
 constexpr qreal DETERMINE_SWIPE_THRESHOLD = 10;
 
-constexpr qreal VERTICAL_FAVOURITES_BAR_THRESHOLD = 400;
+constexpr qreal VERTICAL_FAVOURITES_BAR_THRESHOLD = 500;
 
 QPropertyAnimation *HomeScreenState::setupAnimation(QByteArray property, int duration, QEasingCurve::Type curve, qreal endValue)
 {
@@ -303,7 +303,12 @@ void HomeScreenState::setPageOrientation(PageOrientation pageOrientation)
 HomeScreenState::FavouritesBarLocation HomeScreenState::favouritesBarLocation() const
 {
     // TODO need to determine screen rotation and bottom of screen to have Left and Right accordingly
-    return m_viewHeight < VERTICAL_FAVOURITES_BAR_THRESHOLD && m_viewWidth > m_viewHeight ? Right : Bottom;
+    if (m_viewWidth <= m_viewHeight) {
+        return Bottom;
+    }
+    const bool compactHeight = m_viewHeight < VERTICAL_FAVOURITES_BAR_THRESHOLD;
+    const bool ultraWideLandscape = m_viewWidth >= m_viewHeight * 2;
+    return (compactHeight || ultraWideLandscape) ? Right : Bottom;
 }
 
 int HomeScreenState::pageRows() const
