@@ -16,7 +16,7 @@ Loader {
     // gets multiplied against the screen size to set the texture size
     readonly property real blurTextureQuality: 0.5
     readonly property var textureSize: Qt.size(Math.round(root.width * root.blurTextureQuality), Math.round(root.height * root.blurTextureQuality))
-    readonly property int fastBlurRadius: 42
+    readonly property int fastBlurRadius: 64
 
     sourceComponent: Item {
         // only take samples from wallpaper when we need the blur for performance
