@@ -25,6 +25,8 @@ Item {
     property int row
     property int column
 
+    property real widgetPaddingTotalX
+    property real widgetPaddingTotalY
     property real widgetWidth
     property real widgetHeight
     property real widgetX
@@ -157,6 +159,8 @@ Item {
                 folio: root.folio
                 anchors.fill: parent
 
+                widgetPaddingTotalX: root.widgetPaddingTotalX
+                widgetPaddingTotalY: root.widgetPaddingTotalY
                 widgetWidth: root.widgetWidth
                 widgetHeight: root.widgetHeight
                 widgetX: root.widgetX + root.leftWidgetBackgroundPadding

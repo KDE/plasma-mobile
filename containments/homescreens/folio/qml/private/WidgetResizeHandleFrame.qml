@@ -17,6 +17,8 @@ Item {
 
     // given by parent:
 
+    property real widgetPaddingTotalX
+    property real widgetPaddingTotalY
     property real widgetWidth
     property real widgetHeight
     property real widgetX
@@ -111,23 +113,42 @@ Item {
 
     function dragHandler(orientation, leftEdgeDelta, rightEdgeDelta, topEdgeDelta, bottomEdgeDelta) {
         if (root.lockDrag === orientation) {
-            // update the handle container dimensions and position
-            handleContainer.x = root.startX - leftEdgeDelta;
-            handleContainer.y = root.startY - topEdgeDelta;
-            handleContainer.width = root.startDragWidth + rightEdgeDelta + leftEdgeDelta;
-            handleContainer.height = root.startDragHeight + bottomEdgeDelta + topEdgeDelta;
+            const minContentWidth = folio.HomeScreenState.pageCellWidth - widgetLeftMargin - widgetRightMargin - widgetPaddingTotalX;
+            const minContentHeight = folio.HomeScreenState.pageCellHeight - widgetTopMargin - widgetBottomMargin - widgetPaddingTotalY;
+
+            const desiredWidth = root.startDragWidth + rightEdgeDelta + leftEdgeDelta;
+            const desiredHeight = root.startDragHeight + bottomEdgeDelta + topEdgeDelta;
+
+            const clampedWidth = Math.max(minContentWidth, desiredWidth);
+            const clampedHeight = Math.max(minContentHeight, desiredHeight);
+
+            // update and clamp the handle container width dimension and x position
+            if (orientation === WidgetHandlePosition.LeftCenter && desiredWidth < minContentWidth) {
+                handleContainer.x = (root.startX + root.startDragWidth) - minContentWidth;
+            } else {
+                handleContainer.x = root.startX - leftEdgeDelta;
+            }
+            handleContainer.width = clampedWidth;
+
+            // update and clamp the handle container height dimension and y position
+            if (orientation === WidgetHandlePosition.TopCenter && desiredHeight < minContentHeight) {
+                handleContainer.y = (root.startY + root.startDragHeight) - minContentHeight;
+            } else {
+                handleContainer.y = root.startY - topEdgeDelta;
+            }
+            handleContainer.height = clampedHeight;
 
             // update the widget dimensions and position
             const columnsMovedRight = Math.round((handleContainer.x - root.startX) / folio.HomeScreenState.pageCellWidth);
             const rowsMovedDown = Math.round((handleContainer.y - root.startY) / folio.HomeScreenState.pageCellHeight);
 
-            const realWidgetWidth = handleContainer.width + widgetLeftMargin + widgetRightMargin;
-            const realWidgetHeight = handleContainer.height + widgetTopMargin + widgetBottomMargin;
+            const realWidgetWidth = handleContainer.width + widgetLeftMargin + widgetRightMargin + widgetPaddingTotalX;
+            const realWidgetHeight = handleContainer.height + widgetTopMargin + widgetBottomMargin + widgetPaddingTotalY;
 
             const widgetRowAfterDrag = startWidgetRow + rowsMovedDown;
             const widgetColumnAfterDrag = startWidgetColumn + columnsMovedRight;
-            const widgetGridWidthAfterDrag = Math.round(realWidgetWidth / folio.HomeScreenState.pageCellWidth);
-            const widgetGridHeightAfterDrag = Math.round(realWidgetHeight / folio.HomeScreenState.pageCellHeight);
+            const widgetGridWidthAfterDrag = Math.max(1, Math.round(realWidgetWidth / folio.HomeScreenState.pageCellWidth));
+            const widgetGridHeightAfterDrag = Math.max(1, Math.round(realWidgetHeight / folio.HomeScreenState.pageCellHeight));
 
             root.widgetChangeAfterDrag(widgetRowAfterDrag, widgetColumnAfterDrag, widgetGridWidthAfterDrag, widgetGridHeightAfterDrag);
         }
@@ -188,7 +209,7 @@ Item {
         x: resizeOutline.x + Math.round(resizeOutline.width / 2) - Math.round(width / 2)
         y: resizeOutline.y - Math.round(height / 2)
 
-        width: Math.round(Math.max(height, resizeOutline.width * 0.3)) + touchPadding * 2
+        width: Math.round(Math.max(Math.min(height, resizeOutline.width * 0.75), resizeOutline.width * 0.3)) + touchPadding * 2
 
         onPressed: pressedHandler(orientation)
         onDragEvent: (leftEdgeDelta, rightEdgeDelta, topEdgeDelta, bottomEdgeDelta) => dragHandler(orientation, leftEdgeDelta, rightEdgeDelta, topEdgeDelta, bottomEdgeDelta)
@@ -202,7 +223,7 @@ Item {
         x: resizeOutline.x - (width / 2)
         y: resizeOutline.y + (resizeOutline.height / 2) - (height / 2)
 
-        height: Math.round(Math.max(width, resizeOutline.height * 0.3)) + touchPadding * 2
+        height: Math.round(Math.max(Math.min(width, resizeOutline.height * 0.75), resizeOutline.height * 0.3)) + touchPadding * 2
 
         onPressed: pressedHandler(orientation)
         onDragEvent: (leftEdgeDelta, rightEdgeDelta, topEdgeDelta, bottomEdgeDelta) => dragHandler(orientation, leftEdgeDelta, rightEdgeDelta, topEdgeDelta, bottomEdgeDelta)
@@ -216,7 +237,7 @@ Item {
         x: resizeOutline.x + resizeOutline.width - (width / 2)
         y: resizeOutline.y + (resizeOutline.height / 2) - (height / 2)
 
-        height: Math.round(Math.max(width, resizeOutline.height * 0.3)) + touchPadding * 2
+        height: Math.round(Math.max(Math.min(width, resizeOutline.height * 0.75), resizeOutline.height * 0.3)) + touchPadding * 2
 
         onPressed: pressedHandler(orientation)
         onDragEvent: (leftEdgeDelta, rightEdgeDelta, topEdgeDelta, bottomEdgeDelta) => dragHandler(orientation, leftEdgeDelta, rightEdgeDelta, topEdgeDelta, bottomEdgeDelta)
@@ -230,7 +251,7 @@ Item {
         x: resizeOutline.x + (resizeOutline.width / 2) - (width / 2)
         y: resizeOutline.y + resizeOutline.height - (height / 2)
 
-        width: Math.round(Math.max(height, resizeOutline.width * 0.3)) + touchPadding * 2
+        width: Math.round(Math.max(Math.min(height, resizeOutline.width * 0.75), resizeOutline.width * 0.3)) + touchPadding * 2
 
         onPressed: pressedHandler(orientation)
         onDragEvent: (leftEdgeDelta, rightEdgeDelta, topEdgeDelta, bottomEdgeDelta) => dragHandler(orientation, leftEdgeDelta, rightEdgeDelta, topEdgeDelta, bottomEdgeDelta)

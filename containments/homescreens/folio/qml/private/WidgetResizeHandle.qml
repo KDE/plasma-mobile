@@ -12,7 +12,7 @@ MouseArea {
     height: 10 + touchPadding * 2
     width: 10 + touchPadding * 2
 
-    readonly property real touchPadding: 20
+    readonly property real touchPadding: 10
 
     property int orientation
 
@@ -20,44 +20,18 @@ MouseArea {
 
     cursorShape: Qt.PointingHandCursor
 
-    drag {
-        target: root
-        axis: {
-            switch (orientation) {
-                case WidgetHandlePosition.TopCenter:
-                    return Drag.YAxis;
-                case WidgetHandlePosition.LeftCenter:
-                    return Drag.XAxis;
-                case WidgetHandlePosition.RightCenter:
-                    return Drag.XAxis;
-                case WidgetHandlePosition.BottomCenter:
-                    return Drag.YAxis;
-            }
-            return Drag.XAndYAxis;
-        }
-    }
-
-    property real pressX
-    property real pressY
+    property point pressGlobal
 
     onPressed: {
-        pressX = mouseX;
-        pressY = mouseY;
+        pressGlobal = mapToGlobal(mouse.x, mouse.y);
     }
 
     onPositionChanged: {
-        // HACK: need to call it twice to work
-        updateDrag();
-        updateDrag();
-    }
+        if (!pressed) return;
 
-    drag { target: root; axis: Drag.XAndYAxis }
-
-    function updateDrag() {
-        if (!drag.active) return;
-
-        const dx = mouseX;
-        const dy = mouseY;
+        var currentGlobal = mapToGlobal(mouse.x, mouse.y);
+        const dx = currentGlobal.x - pressGlobal.x;
+        const dy = currentGlobal.y - pressGlobal.y;
 
         switch (orientation) {
             case WidgetHandlePosition.TopCenter:

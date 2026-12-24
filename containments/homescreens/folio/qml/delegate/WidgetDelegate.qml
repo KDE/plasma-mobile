@@ -21,8 +21,17 @@ Folio.WidgetContainer {
 
     property Folio.FolioWidget widget
 
+    hitItem: widgetComponent
+    hitPadding: Math.max(0, Math.min(Kirigami.Units.smallSpacing, (root.width - widgetComponent.width) * 0.5))
+
     readonly property real widgetWidth: widgetHolder.width
     readonly property real widgetHeight: widgetHolder.height
+
+    readonly property real labelSpace: folio.FolioSettings.showPagesAppLabels ? folio.HomeScreenState.pageDelegateLabelSpacing + folio.HomeScreenState.pageDelegateLabelHeight : 0
+
+    readonly property real widgetPaddingX: (folio.HomeScreenState.pageCellWidth - folio.FolioSettings.delegateIconSize) * 0.5
+    readonly property real widgetPaddingTop: (folio.HomeScreenState.pageCellHeight - folio.FolioSettings.delegateIconSize - labelSpace) * 0.5
+    readonly property real widgetPaddingBottom: (folio.HomeScreenState.pageCellHeight - folio.FolioSettings.delegateIconSize + labelSpace) * 0.5
 
     readonly property real topWidgetBackgroundPadding: widgetBackground.margins.top
     readonly property real bottomWidgetBackgroundPadding: widgetBackground.margins.bottom
@@ -73,6 +82,12 @@ Folio.WidgetContainer {
     Item {
         id: widgetComponent
         anchors.fill: parent
+        anchors.leftMargin: root.widgetPaddingX
+        anchors.rightMargin: root.widgetPaddingX
+        anchors.topMargin: root.widgetPaddingTop
+        anchors.bottomMargin: root.widgetPaddingBottom
+
+        clip: true
 
         KSvg.FrameSvgItem {
             id: widgetBackground

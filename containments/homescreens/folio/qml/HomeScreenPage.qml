@@ -138,14 +138,19 @@ Item {
     // square that shows when a widget hovers over a spot to drop a delegate on
     Rectangle {
         id: widgetDragDropFeedback
-        width: (dropDelegateIsWidget ? dropDelegate.widget.gridWidth : 0) * folio.HomeScreenState.pageCellWidth
-        height: (dropDelegateIsWidget ? dropDelegate.widget.gridHeight : 0) * folio.HomeScreenState.pageCellHeight
+
+        readonly property real paddingX: folio.HomeScreenState.pageCellWidth - folio.FolioSettings.delegateIconSize
+        readonly property real labelSpace: folio.FolioSettings.showPagesAppLabels ? folio.HomeScreenState.pageDelegateLabelSpacing + folio.HomeScreenState.pageDelegateLabelHeight : 0
+        readonly property real paddingTop: (folio.HomeScreenState.pageCellHeight - folio.FolioSettings.delegateIconSize - labelSpace) * 0.5
+        readonly property real paddingBottom: (folio.HomeScreenState.pageCellHeight - folio.FolioSettings.delegateIconSize + labelSpace) * 0.5
+
+        width:  (dropDelegateIsWidget ? dropDelegate.widget.gridWidth : 0) * folio.HomeScreenState.pageCellWidth - paddingX
+        height: (dropDelegateIsWidget ? dropDelegate.widget.gridHeight : 0) * folio.HomeScreenState.pageCellHeight - paddingTop - paddingBottom
 
         property var dropPosition: folio.HomeScreenState.dragState.candidateDropPosition
         property var dropDelegate: folio.HomeScreenState.dragState.dropDelegate
         property bool dropDelegateIsWidget: dropDelegate && dropDelegate.type === Folio.FolioDelegate.Widget
 
-        // only show if the widget can be placed here
         visible: folio.HomeScreenState.isDraggingDelegate &&
             dropPosition.location === Folio.DelegateDragPosition.Pages &&
             dropPosition.page === root.pageNum &&
@@ -155,8 +160,8 @@ Item {
         radius: Kirigami.Units.cornerRadius
         color: Qt.rgba(255, 255, 255, 0.3)
 
-        x: dropPosition.pageColumn * folio.HomeScreenState.pageCellWidth
-        y: dropPosition.pageRow * folio.HomeScreenState.pageCellHeight
+        x: dropPosition.pageColumn * folio.HomeScreenState.pageCellWidth + paddingX * 0.5
+        y: dropPosition.pageRow * folio.HomeScreenState.pageCellHeight + paddingTop
 
         layer.enabled: GraphicsInfo.api !== GraphicsInfo.Software
         layer.effect: DelegateShadow {}
@@ -500,10 +505,12 @@ Item {
                         row: delegate.row
                         column: delegate.column
 
+                        widgetPaddingTotalX: folio.HomeScreenState.pageCellWidth - folio.FolioSettings.delegateIconSize
+                        widgetPaddingTotalY: folio.HomeScreenState.pageCellHeight - folio.FolioSettings.delegateIconSize
                         widgetWidth: widgetDelegate.widgetWidth
                         widgetHeight: widgetDelegate.widgetHeight
-                        widgetX: delegate.x + root.anchors.leftMargin + root.homeScreen.leftMargin
-                        widgetY: delegate.y + root.anchors.topMargin + root.homeScreen.topMargin
+                        widgetX: delegate.x + root.anchors.leftMargin + root.homeScreen.leftMargin + widgetDelegate.widgetPaddingX
+                        widgetY: delegate.y + root.anchors.topMargin + root.homeScreen.topMargin + widgetDelegate.widgetPaddingTop
 
                         topWidgetBackgroundPadding: widgetDelegate.topWidgetBackgroundPadding
                         bottomWidgetBackgroundPadding: widgetDelegate.bottomWidgetBackgroundPadding

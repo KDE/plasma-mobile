@@ -52,6 +52,55 @@ void WidgetContainer::setEditMode(bool editMode)
     }
 }
 
+QQuickItem *WidgetContainer::hitItem() const
+{
+    return m_hitItem;
+}
+
+void WidgetContainer::setHitItem(QQuickItem *hitItem)
+{
+    if (m_hitItem == hitItem) {
+        return;
+    }
+
+    m_hitItem = hitItem;
+    Q_EMIT hitItemChanged();
+}
+
+qreal WidgetContainer::hitPadding() const
+{
+    return m_hitPadding;
+}
+
+void WidgetContainer::setHitPadding(qreal hitPadding)
+{
+    if (qFuzzyCompare(m_hitPadding, hitPadding)) {
+        return;
+    }
+
+    m_hitPadding = hitPadding;
+    Q_EMIT hitPaddingChanged();
+}
+
+bool WidgetContainer::contains(const QPointF &point) const
+{
+    if (!isEnabled()) {
+        return false;
+    }
+
+    // if no target item is set, fallback to normal QQuickItem bounding box behavior
+    if (!m_hitItem) {
+        return QQuickItem::contains(point);
+    }
+
+    // map touch point to the hitItem's coordinate space
+    QPointF mappedPoint = mapToItem(m_hitItem, point);
+    // calculate the hit box plus configured padding on all sides
+    QRectF paddedRect(-m_hitPadding, -m_hitPadding, m_hitItem->width() + (m_hitPadding * 2), m_hitItem->height() + (m_hitPadding * 2));
+
+    return paddedRect.contains(mappedPoint);
+}
+
 bool WidgetContainer::childMouseEventFilter(QQuickItem *item, QEvent *event)
 {
     switch (event->type()) {
@@ -99,6 +148,11 @@ bool WidgetContainer::childMouseEventFilter(QQuickItem *item, QEvent *event)
 
 void WidgetContainer::mousePressEvent(QMouseEvent *event)
 {
+    if (!isEnabled()) {
+        event->ignore();
+        return;
+    }
+
     forceActiveFocus(Qt::MouseFocusReason);
 
     m_pressed = true;

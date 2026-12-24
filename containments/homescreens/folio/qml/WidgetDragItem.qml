@@ -101,6 +101,10 @@ Item {
 
             let pos = folio.HomeScreenState.getPageDelegateScreenPosition(dropPosition.page, dropPosition.pageRow, dropPosition.pageColumn);
 
+            if (folio.FolioSettings.showPagesAppLabels) {
+                pos.y += (folio.HomeScreenState.pageDelegateLabelHeight + folio.HomeScreenState.pageDelegateLabelSpacing) * 0.5;
+            }
+
             dragXAnim.to = pos.x;
             dragYAnim.to = pos.y;
             dragXAnim.restart();
