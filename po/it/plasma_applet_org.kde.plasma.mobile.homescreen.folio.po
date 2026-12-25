@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-phone-components\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:04+0000\n"
+"POT-Creation-Date: 2026-12-25 01:05+0000\n"
 "PO-Revision-Date: 2026-10-13 16:17+0200\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -55,48 +55,48 @@ msgstr "Categorie"
 msgid "General"
 msgstr "Generale"
 
-#: qml/delegate/WidgetDelegate.qml:119
+#: qml/delegate/WidgetDelegate.qml:134
 #, kde-format
 msgid "This widget was not found."
 msgstr "Questo oggetto non è stato trovato."
 
-#: qml/delegate/WidgetDelegate.qml:137
+#: qml/delegate/WidgetDelegate.qml:152
 #, kde-format
 msgid "Configure…"
 msgstr "Configura…"
 
-#: qml/delegate/WidgetDelegateConfig.qml:193
+#: qml/delegate/WidgetDelegateConfig.qml:197
 #, kde-format
 msgid "Options"
 msgstr "Opzioni"
 
-#: qml/delegate/WidgetDelegateConfig.qml:207
+#: qml/delegate/WidgetDelegateConfig.qml:211
 #, kde-format
 msgid "Widget Options"
 msgstr "Opzioni oggetti"
 
-#: qml/delegate/WidgetDelegateConfig.qml:247
+#: qml/delegate/WidgetDelegateConfig.qml:251
 #, kde-format
 msgid "Remove widget"
 msgstr "Rimuovi l'oggetto"
 
-#: qml/delegate/WidgetDelegateConfig.qml:254
+#: qml/delegate/WidgetDelegateConfig.qml:258
 #, kde-format
 msgid "Configure widget"
 msgstr "Configura l'oggetto"
 
 #: qml/FavouritesBar.qml:233 qml/FavouritesBar.qml:313 qml/FolderView.qml:401
-#: qml/HomeScreenPage.qml:335 qml/HomeScreenPage.qml:424
+#: qml/HomeScreenPage.qml:340 qml/HomeScreenPage.qml:429
 #, kde-format
 msgid "Remove"
 msgstr "Rimuovi"
 
-#: qml/FavouritesBar.qml:239 qml/FolderView.qml:407 qml/HomeScreenPage.qml:341
+#: qml/FavouritesBar.qml:239 qml/FolderView.qml:407 qml/HomeScreenPage.qml:346
 #, kde-format
 msgid "App info"
 msgstr "Informazioni sull'applicazione"
 
-#: qml/HomeScreenPage.qml:487
+#: qml/HomeScreenPage.qml:492
 #, kde-format
 msgid "Release to configure, drag to move"
 msgstr "Rilascia per configurare, trascina per spostare"

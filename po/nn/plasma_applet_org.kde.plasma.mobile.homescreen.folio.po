@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:04+0000\n"
+"POT-Creation-Date: 2026-12-25 01:05+0000\n"
 "PO-Revision-Date: 2026-11-15 09:58+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -56,48 +56,48 @@ msgstr "Kategoriar"
 msgid "General"
 msgstr "Generelt"
 
-#: qml/delegate/WidgetDelegate.qml:119
+#: qml/delegate/WidgetDelegate.qml:134
 #, kde-format
 msgid "This widget was not found."
 msgstr "Fann ikkje skjermelementet."
 
-#: qml/delegate/WidgetDelegate.qml:137
+#: qml/delegate/WidgetDelegate.qml:152
 #, kde-format
 msgid "Configure…"
 msgstr "Set opp …"
 
-#: qml/delegate/WidgetDelegateConfig.qml:193
+#: qml/delegate/WidgetDelegateConfig.qml:197
 #, kde-format
 msgid "Options"
 msgstr "Val"
 
-#: qml/delegate/WidgetDelegateConfig.qml:207
+#: qml/delegate/WidgetDelegateConfig.qml:211
 #, kde-format
 msgid "Widget Options"
 msgstr "Element-val"
 
-#: qml/delegate/WidgetDelegateConfig.qml:247
+#: qml/delegate/WidgetDelegateConfig.qml:251
 #, kde-format
 msgid "Remove widget"
 msgstr "Fjern elementet"
 
-#: qml/delegate/WidgetDelegateConfig.qml:254
+#: qml/delegate/WidgetDelegateConfig.qml:258
 #, kde-format
 msgid "Configure widget"
 msgstr "Set opp elementet"
 
 #: qml/FavouritesBar.qml:233 qml/FavouritesBar.qml:313 qml/FolderView.qml:401
-#: qml/HomeScreenPage.qml:335 qml/HomeScreenPage.qml:424
+#: qml/HomeScreenPage.qml:340 qml/HomeScreenPage.qml:429
 #, kde-format
 msgid "Remove"
 msgstr "Fjern"
 
-#: qml/FavouritesBar.qml:239 qml/FolderView.qml:407 qml/HomeScreenPage.qml:341
+#: qml/FavouritesBar.qml:239 qml/FolderView.qml:407 qml/HomeScreenPage.qml:346
 #, kde-format
 msgid "App info"
 msgstr "Appinfo"
 
-#: qml/HomeScreenPage.qml:487
+#: qml/HomeScreenPage.qml:492
 #, kde-format
 msgid "Release to configure, drag to move"
 msgstr "Slepp for å setja opp, og dra for å flytta"
