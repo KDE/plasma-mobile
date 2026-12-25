@@ -329,7 +329,8 @@ Item {
 
                     // don't show in settings mode
                     opacity: 1 - folio.HomeScreenState.settingsOpenProgress
-                    visible: folio.FolioSettings.showFavouritesBarBackground
+                    // Keep the drop target visible when dragging the first favourite.
+                    visible: folio.FolioSettings.showFavouritesBarBackground && (favouritesBar.hasEntries || folio.HomeScreenState.isDraggingDelegate)
 
                     anchors.top: folio.HomeScreenState.favouritesBarLocation === Folio.HomeScreenState.Bottom ? favouritesBar.top : parent.top
                     anchors.bottom: parent.bottom

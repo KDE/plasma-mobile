@@ -20,6 +20,7 @@ MouseArea {
     property MobileShell.MaskManager maskManager
 
     property var homeScreen
+    readonly property bool hasEntries: repeater.count > 0
 
     signal delegateDragRequested(var item)
 
