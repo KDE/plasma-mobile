@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:05+0000\n"
+"POT-Creation-Date: 2026-12-27 01:06+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -85,13 +85,13 @@ msgstr "移除小部件"
 msgid "Configure widget"
 msgstr "配置小部件"
 
-#: qml/FavouritesBar.qml:233 qml/FavouritesBar.qml:313 qml/FolderView.qml:401
+#: qml/FavouritesBar.qml:234 qml/FavouritesBar.qml:314 qml/FolderView.qml:401
 #: qml/HomeScreenPage.qml:340 qml/HomeScreenPage.qml:429
 #, kde-format
 msgid "Remove"
 msgstr "移除"
 
-#: qml/FavouritesBar.qml:239 qml/FolderView.qml:407 qml/HomeScreenPage.qml:346
+#: qml/FavouritesBar.qml:240 qml/FolderView.qml:407 qml/HomeScreenPage.qml:346
 #, kde-format
 msgid "App info"
 msgstr "应用信息"

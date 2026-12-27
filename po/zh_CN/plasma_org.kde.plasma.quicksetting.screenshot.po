@@ -27,9 +27,3 @@ msgstr "屏幕截图"
 #, kde-format
 msgid "Tap to screenshot"
 msgstr "点击进行屏幕截图"
-
-#~ msgid "New Screenshot"
-#~ msgstr "新建屏幕截图"
-
-#~ msgid "New screenshot saved to %1"
-#~ msgstr "新屏幕截图已保存到 %1"
