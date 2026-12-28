@@ -41,7 +41,7 @@ msgstr "Veb-sahifa"
 #, kde-format
 msgctxt "@title:group"
 msgid "Software"
-msgstr "Dasturiy (Software)"
+msgstr "Dasturiy taʼminot"
 
 #: ui/main.qml:90
 #, kde-format

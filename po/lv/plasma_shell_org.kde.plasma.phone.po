@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-mobile package.
 #
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 14:11+0000\n"
-"PO-Revision-Date: 2026-03-03 13:15+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: contents/applet/AppletError.qml:168
 #, kde-format
@@ -42,22 +43,22 @@ msgstr "Konfigurēt „%1“"
 #: contents/configuration/ContainmentConfiguration.qml:30
 #, kde-format
 msgid "Wallpaper"
-msgstr "Ekrāntapete"
+msgstr "Fona attēls"
 
 #: contents/configuration/ContainmentConfiguration.qml:35
 #, kde-format
 msgid "Change Homescreen"
-msgstr "Mainīt māju ekrānu"
+msgstr "Mainīt mājas ekrānu"
 
 #: contents/configuration/private/ChangeContainmentModule.qml:26
 #, kde-format
 msgid "Select Homescreen"
-msgstr "Atlasīt māju ekrānu"
+msgstr "Atlasīt mājas ekrānu"
 
 #: contents/configuration/private/ChangeContainmentModule.qml:60
 #, kde-format
 msgid "Change homescreen to %1?"
-msgstr "Mainīt māju ekrānu uz „%1“?"
+msgstr "Mainīt mājas ekrānu uz „%1“?"
 
 #: contents/configuration/private/ChangeContainmentModule.qml:61
 #, kde-format
@@ -65,23 +66,23 @@ msgid ""
 "Your current homescreen's settings are saved, and will be restored if you "
 "switch back."
 msgstr ""
-"Jūsu pašreizējie māju ekrāna iestatījumi ir saglabāti un tiks atjaunoti, jā "
+"Jūsu pašreizējie mājas ekrāna iestatījumi ir saglabāti un tiks atjaunoti, ja "
 "pārslēgsieties atpakaļ."
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:48
 #, kde-format
 msgid "Wallpaper Plugin"
-msgstr "Ekrāntapetes spraudnis"
+msgstr "Fona attēla spraudnis"
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:49
 #, kde-format
 msgid "The wallpaper plugin to use."
-msgstr "Izmantojamais ekrāntapetes spraudnis."
+msgstr "Izmantojamais fona attēla spraudnis."
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:82
 #, kde-format
 msgid "Wallpaper Plugins"
-msgstr "Ekrāntapetes spraudnis"
+msgstr "Fona attēlu spraudņi"
 
 #: contents/configuration/private/ChangeWallpaperModule.qml:87
 #, kde-format
@@ -97,28 +98,27 @@ msgstr "Izkārtojuma izmaiņas ir ierobežojis sistēmas administrators"
 #, kde-format
 msgctxt "%1 is battery percentage"
 msgid "%1% Charged"
-msgstr ""
+msgstr "%1 % uzlādēts"
 
 #: contents/lockscreen/Keypad.qml:174
 #, kde-format
 msgid "Backspace"
-msgstr ""
+msgstr "Atpakaļatkāpe"
 
 #: contents/lockscreen/Keypad.qml:175
-#, fuzzy, kde-format
-#| msgid "Enter PIN"
+#, kde-format
 msgid "Enter"
-msgstr "Ievadiet PIN"
+msgstr "Ievadīt"
 
 #: contents/lockscreen/LockScreenContent.qml:30
 #, kde-format
 msgid "Flashlight"
-msgstr ""
+msgstr "Kabatas lukturītis"
 
 #: contents/lockscreen/LockScreenContent.qml:31
 #, kde-format
 msgid "Camera"
-msgstr ""
+msgstr "Kamera"
 
 #: contents/lockscreen/LockScreenState.qml:37
 #, kde-format
@@ -133,32 +133,32 @@ msgstr "Nepareizs PIN"
 #: contents/lockscreen/PasswordBar.qml:196
 #, kde-format
 msgid "Show keypad"
-msgstr ""
+msgstr "Rādīt cipartastatūru"
 
 #: contents/lockscreen/PasswordBar.qml:196
 #, kde-format
 msgid "Show keyboard"
-msgstr ""
+msgstr "Rādīt tastatūru"
 
 #: contents/logout/Logout.qml:185
 #, kde-format
 msgid "Restart"
-msgstr ""
+msgstr "Pārstartēt"
 
 #: contents/logout/Logout.qml:194
 #, kde-format
 msgid "Shut Down"
-msgstr ""
+msgstr "Izslēgt"
 
 #: contents/logout/Logout.qml:203
 #, kde-format
 msgid "Log Out"
-msgstr ""
+msgstr "Izrakstīties"
 
 #: contents/logout/Logout.qml:213
 #, kde-format
 msgid "Cancel"
-msgstr ""
+msgstr "Atcelt"
 
 #: contents/views/Panel.qml:318
 #, kde-format

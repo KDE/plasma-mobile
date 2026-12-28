@@ -26,7 +26,7 @@ msgstr "Vazifalar almaştirgiçi"
 #, kde-format
 msgctxt "@action:button"
 msgid "Home"
-msgstr "Home"
+msgstr "Boş ekran"
 
 #: qml/NavigationPanelComponent.qml:104 qml/NavigationPanelComponent.qml:141
 #, kde-format

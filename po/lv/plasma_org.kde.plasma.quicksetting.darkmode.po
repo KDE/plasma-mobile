@@ -1,0 +1,36 @@
+# Latvian translation for plasma-mobile.
+# This file is distributed under the same license as the plasma-mobile package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_org.kde.plasma.quicksetting.darkmode\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-05-28 00:45+0000\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: contents/ui/main.qml:10
+#, kde-format
+msgctxt "@action:button"
+msgid "Dark Mode"
+msgstr "Tumšais režīms"
+
+#: contents/ui/main.qml:11
+#, kde-format
+msgctxt "@info:status"
+msgid "On"
+msgstr "Ieslēgts"
+
+#: contents/ui/main.qml:11
+#, kde-format
+msgctxt "@info:status"
+msgid "Off"
+msgstr "Izslēgts"

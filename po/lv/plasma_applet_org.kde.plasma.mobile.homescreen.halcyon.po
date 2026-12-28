@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-mobile package.
 #
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 01:04+0000\n"
-"PO-Revision-Date: 2026-03-03 13:08+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: pinnedmodel.cpp:146
 #, kde-format
@@ -27,7 +28,7 @@ msgstr "Mape"
 #: qml/config.qml:15
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: qml/FavoritesGrid.qml:224 qml/FolderGrid.qml:189
 #, kde-format
@@ -37,12 +38,12 @@ msgstr "Noņemt no izlases"
 #: qml/FavoritesGrid.qml:229 qml/FolderGrid.qml:199 qml/GridAppDelegate.qml:72
 #, kde-format
 msgid "App info"
-msgstr ""
+msgstr "Informācija par lietotni"
 
 #: qml/FavoritesGrid.qml:299
 #, kde-format
 msgid "Add applications to your favourites so they show up here."
-msgstr "Pievienojiet programmas izlasei, lai tās te redzētu."
+msgstr "Pievienojiet lietotnes izlasei, lai tās te redzētu."
 
 #: qml/FolderGrid.qml:194
 #, kde-format
@@ -57,7 +58,7 @@ msgstr "Pievienot izlasei"
 #: qml/GridAppList.qml:68
 #, kde-format
 msgid "Applications"
-msgstr "Programmas"
+msgstr "Lietotnes"
 
 #: qml/settings/ConfigGeneral.qml:17
 #, kde-format
@@ -72,7 +73,7 @@ msgstr "Mājas ekrānam"
 #: qml/settings/ConfigGeneral.qml:33
 #, kde-format
 msgid "Wallpaper blur effect"
-msgstr "Ekrāntapetes izpludināšanas efekts"
+msgstr "Fona attēla izpludināšanas efekts"
 
 #: qml/settings/ConfigGeneral.qml:36
 #, kde-format
@@ -100,7 +101,7 @@ msgstr "Slēgt ierīci ar diviem pieskārieniem"
 #: qml/settings/SettingsScreen.qml:71
 #, kde-format
 msgid "Wallpapers"
-msgstr "Ekrāntapetes"
+msgstr "Fona attēli"
 
 #: qml/settings/SettingsScreen.qml:99
 #, kde-format

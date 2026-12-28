@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-mobile package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2025-08-30 16:54+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -31,10 +32,10 @@ msgstr "Pieskarieties, lai atjaunotu iesnaudināšanu"
 #: contents/ui/main.qml:10
 #, kde-format
 msgid "Tap to suspend sleep"
-msgstr "Pieskarieties, lai apturēt iesnaudināšanu"
+msgstr "Pieskarieties, lai apturētu iesnaudināšanu"
 
 #: contents/ui/main.qml:22
 #, kde-format
 msgctxt "@info"
 msgid "Plasma Mobile has enabled system-wide inhibition"
-msgstr "„Plasma Mobile“ ir ieslēgta visas sistēmas nomākšana"
+msgstr "„Plasma Mobile“ ir aizliegusi miega režīmu visā sistēmā"

@@ -118,7 +118,7 @@ msgstr "Töxtatilmoqda..."
 #: ui/WaydroidConfigurationForm.qml:42
 #, kde-format
 msgid "Running"
-msgstr "Işlayotganlar"
+msgstr "Işlamoqda"
 
 #: ui/WaydroidConfigurationForm.qml:51
 #, kde-format
@@ -185,7 +185,9 @@ msgstr "Kutiş rejimiga ötkaziş"
 msgid ""
 "Let the Waydroid container sleep (after the display timeout) when no apps "
 "are active"
-msgstr "Ilovalar faol bölmaganda Waydroid konteyneriga uxlaşga ruxsat beriş"
+msgstr ""
+"Ilovalar faol bölmaganda (displey kutiş vaqti tugagandan söng) Waydroid "
+"konteyneriga uxlaşga ruxsat beriş"
 
 #: ui/WaydroidConfigurationForm.qml:147
 #, kde-format

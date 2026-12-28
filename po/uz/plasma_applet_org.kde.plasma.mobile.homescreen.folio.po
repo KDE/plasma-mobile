@@ -194,7 +194,7 @@ msgstr "Kub"
 #: qml/settings/ConfigGeneral.qml:162
 #, kde-format
 msgid "Fade"
-msgstr "Söndiriş"
+msgstr "Söniş"
 
 #: qml/settings/ConfigGeneral.qml:163
 #, kde-format

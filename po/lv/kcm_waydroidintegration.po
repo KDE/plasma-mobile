@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-mobile package.
 #
 # SPDX-FileCopyrightText: 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 14:11+0000\n"
-"PO-Revision-Date: 2026-03-03 13:05+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ui/main.qml:18
 #, kde-format
@@ -39,7 +40,7 @@ msgid ""
 "Downloading Android and vendor images.\n"
 "It can take a few minutes."
 msgstr ""
-"Lejupielādē „Android“ un piegādātāja attēlus.\n"
+"Lejupielādē „Android“ un ražotāja tēlus.\n"
 "Tas var aizņemt dažas minūtes."
 
 #: ui/main.qml:66
@@ -48,13 +49,13 @@ msgid ""
 "Waydroid is resetting.\n"
 "It can take a few seconds."
 msgstr ""
-"Notiek „Waydroid“ iestatījumu atjaunināšana.\n"
+"Notiek „Waydroid“ atiestatīšana.\n"
 "Tas var aizņemt dažas sekundes."
 
 #: ui/main.qml:75
 #, kde-format
 msgid "The Waydroid session is not running."
-msgstr "„Waydroid“ sesija nav palaista"
+msgstr "„Waydroid“ sesija nav palaista."
 
 #: ui/main.qml:81
 #, kde-format
@@ -95,7 +96,7 @@ msgstr "Dzēst lietotni"
 #: ui/WaydroidConfigurationForm.qml:19
 #, kde-format
 msgid "General information"
-msgstr "Pamata informācija"
+msgstr "Vispārīga informācija"
 
 #: ui/WaydroidConfigurationForm.qml:26
 #, kde-format
@@ -115,12 +116,12 @@ msgstr "„Waydroid“ statuss"
 #: ui/WaydroidConfigurationForm.qml:41
 #, kde-format
 msgid "Stopping..."
-msgstr ""
+msgstr "Aptur…"
 
 #: ui/WaydroidConfigurationForm.qml:42
 #, kde-format
 msgid "Running"
-msgstr "Palaist"
+msgstr "Darbojas"
 
 #: ui/WaydroidConfigurationForm.qml:51
 #, kde-format
@@ -130,7 +131,7 @@ msgstr "Apturēt sesiju"
 #: ui/WaydroidConfigurationForm.qml:59
 #, kde-format
 msgid "Certify my device for Google Play Protect"
-msgstr "Sertificēt ierīci priekš „Google Play Protect“"
+msgstr "Sertificēt ierīci izmantošanai ar „Google Play Protect“"
 
 #: ui/WaydroidConfigurationForm.qml:64
 #, kde-format
@@ -165,7 +166,7 @@ msgstr "„Waydroid“ īpašības"
 #: ui/WaydroidConfigurationForm.qml:106
 #, kde-format
 msgid "May require restarting the Waydroid session to apply"
-msgstr "Lai darbību pabeigtu, var būt nepieciešams „Waydroid“ pārstartēt"
+msgstr "Lai lietotu, var būt jāpārstartē „Waydroid“ sesija"
 
 #: ui/WaydroidConfigurationForm.qml:125
 #, kde-format
@@ -227,7 +228,7 @@ msgid ""
 "Fetching your Android ID.\n"
 "It can take a few seconds."
 msgstr ""
-"Iegūstam jūsu „Android ID“.\n"
+"Notiek jūsu „Android ID“ iegūšana.\n"
 "Tas var aizņemt dažas sekundes."
 
 #: ui/WaydroidGooglePlayProtectConfigurationPage.qml:65

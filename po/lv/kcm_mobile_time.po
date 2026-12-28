@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-mobile package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 14:11+0000\n"
-"PO-Revision-Date: 2024-11-06 20:48+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -493,7 +494,7 @@ msgstr "Keisija"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "Catamarca"
-msgstr "Karamarka"
+msgstr "Katamarka"
 
 #: timezonesi18n.cpp:122
 #, kde-format
@@ -535,7 +536,7 @@ msgstr "Četema"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "Chicago"
-msgstr "Cikāga"
+msgstr "Čikāga"
 
 #: timezonesi18n.cpp:129
 #, kde-format
@@ -547,7 +548,7 @@ msgstr "Čivava"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "Chisinau"
-msgstr "Kišiņeva"
+msgstr "Kišinēva"
 
 #: timezonesi18n.cpp:131
 #, kde-format
@@ -571,7 +572,7 @@ msgstr "Čuncjina"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "Christmas"
-msgstr "Ziemassvētku"
+msgstr "Ziemassvētku sala"
 
 #: timezonesi18n.cpp:135
 #, kde-format
@@ -583,7 +584,7 @@ msgstr "Čūka"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "Cocos"
-msgstr "Kokosa"
+msgstr "Kokosu salas"
 
 #: timezonesi18n.cpp:137
 #, kde-format
@@ -907,7 +908,7 @@ msgstr "Gūsbeja"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "Grand Turk"
-msgstr "Grandtkērka"
+msgstr "Grandtērka"
 
 #: timezonesi18n.cpp:191
 #, kde-format
@@ -985,7 +986,7 @@ msgstr "Havana"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "Hebron"
-msgstr "Halīla"
+msgstr "Hebrona"
 
 #: timezonesi18n.cpp:204
 #, kde-format
@@ -1057,7 +1058,7 @@ msgstr "Irkutska"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "Isle of Man"
-msgstr "Menas Sala"
+msgstr "Menas sala"
 
 #: timezonesi18n.cpp:216
 #, kde-format
@@ -1669,7 +1670,7 @@ msgstr "Maskava"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "Muscat"
-msgstr "Omāna"
+msgstr "Maskata"
 
 #: timezonesi18n.cpp:318
 #, kde-format
@@ -1939,7 +1940,7 @@ msgstr "Prāga"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "Puerto Rico"
-msgstr "PuertorikoPuertoriko"
+msgstr "Puertoriko"
 
 #: timezonesi18n.cpp:363
 #, kde-format
@@ -2227,7 +2228,7 @@ msgstr "Senbartelmī"
 #, kde-format
 msgctxt "This is a city associated with particular time zone"
 msgid "St Helena"
-msgstr "Svētās Helēnas Sala"
+msgstr "Svētās Helēnas sala"
 
 #: timezonesi18n.cpp:411
 #, kde-format
@@ -2916,7 +2917,7 @@ msgstr "Klusais okeāns"
 #: ui/main.qml:31
 #, kde-format
 msgid "Display"
-msgstr "Rādīt"
+msgstr "Attēlojums"
 
 #: ui/main.qml:38
 #, kde-format
@@ -2926,7 +2927,7 @@ msgstr "24 stundu formāts"
 #: ui/main.qml:39
 #, kde-format
 msgid "Whether to use a 24-hour format for clocks."
-msgstr "Vai pulksteņos izmantot 24 stundu formātu"
+msgstr "Vai pulksteņos izmantot 24 stundu formātu."
 
 #: ui/main.qml:48
 #, kde-format
@@ -2946,7 +2947,7 @@ msgstr "Automātiska laika sinhronizācija"
 #: ui/main.qml:64
 #, kde-format
 msgid "Whether to set the time automatically."
-msgstr "Nosaka, vai laiku pārvaldīt automātiski."
+msgstr "Vai iestatīt laiku automātiski."
 
 #: ui/main.qml:75
 #, kde-format

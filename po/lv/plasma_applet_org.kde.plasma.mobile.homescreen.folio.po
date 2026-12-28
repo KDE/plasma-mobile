@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-mobile package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:06+0000\n"
-"PO-Revision-Date: 2025-08-30 17:02+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,18 +17,18 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #: applicationlistmodel.cpp:177
 #, kde-format
 msgctxt "Label indicating app category for all applications"
 msgid "All"
-msgstr ""
+msgstr "Visas"
 
 #: applicationlistmodel.cpp:267
 #, kde-format
 msgid "All"
-msgstr ""
+msgstr "Visas"
 
 #: dragstate.cpp:14
 #, kde-format
@@ -38,27 +39,27 @@ msgstr "Mape"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search applications…"
-msgstr "Meklēt programmas…"
+msgstr "Meklēt lietotnes…"
 
 #: qml/AppDrawerHeader.qml:155
 #, kde-format
 msgid "All Apps"
-msgstr ""
+msgstr "Visas lietotnes"
 
 #: qml/AppDrawerHeader.qml:155
 #, kde-format
 msgid "Categories"
-msgstr ""
+msgstr "Kategorijas"
 
 #: qml/config.qml:15 qml/settings/ConfigGeneral.qml:234
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: qml/delegate/WidgetDelegate.qml:134
 #, kde-format
 msgid "This widget was not found."
-msgstr "Šī logdaļa nav atrasta."
+msgstr "Šis logrīks nav atrasts."
 
 #: qml/delegate/WidgetDelegate.qml:152
 #, kde-format
@@ -73,17 +74,17 @@ msgstr "Opcijas"
 #: qml/delegate/WidgetDelegateConfig.qml:211
 #, kde-format
 msgid "Widget Options"
-msgstr "Logdaļas opcijas"
+msgstr "Logrīka opcijas"
 
 #: qml/delegate/WidgetDelegateConfig.qml:251
 #, kde-format
 msgid "Remove widget"
-msgstr "Noņemt logdaļu"
+msgstr "Noņemt logrīku"
 
 #: qml/delegate/WidgetDelegateConfig.qml:258
 #, kde-format
 msgid "Configure widget"
-msgstr "Konfigurēt logdaļu"
+msgstr "Konfigurēt logrīku"
 
 #: qml/FavouritesBar.qml:234 qml/FavouritesBar.qml:314 qml/FolderView.qml:401
 #: qml/HomeScreenPage.qml:340 qml/HomeScreenPage.qml:429
@@ -94,7 +95,7 @@ msgstr "Noņemt"
 #: qml/FavouritesBar.qml:240 qml/FolderView.qml:407 qml/HomeScreenPage.qml:346
 #, kde-format
 msgid "App info"
-msgstr ""
+msgstr "Informācija par lietotni"
 
 #: qml/HomeScreenPage.qml:492
 #, kde-format
@@ -114,19 +115,19 @@ msgstr "Vai tiešām vēlaties dzēst šo mapi?"
 #: qml/settings/AppletListViewer.qml:73 qml/settings/SettingsComponent.qml:74
 #, kde-format
 msgid "Widgets"
-msgstr "Logdaļas"
+msgstr "Logrīki"
 
 #: qml/settings/AppletListViewer.qml:83
 #, kde-format
 msgctxt "@action:button The word 'new' refers to widgets"
 msgid "Get New Widgets…"
-msgstr "Iegūt jaunas logdaļas…"
+msgstr "Iegūt jaunus logrīkus…"
 
 #: qml/settings/AppletListViewer.qml:84
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New Widgets…"
-msgstr "Iegūt jaunas logdaļas…"
+msgstr "Iegūt jaunus logrīkus…"
 
 #: qml/settings/ConfigGeneral.qml:31
 #, kde-format
@@ -186,7 +187,7 @@ msgstr "Lapu pārejas efekts"
 #: qml/settings/ConfigGeneral.qml:160
 #, kde-format
 msgid "Slide"
-msgstr "Slīdēt"
+msgstr "Slīdēšana"
 
 #: qml/settings/ConfigGeneral.qml:161
 #, kde-format
@@ -196,12 +197,12 @@ msgstr "Kubs"
 #: qml/settings/ConfigGeneral.qml:162
 #, kde-format
 msgid "Fade"
-msgstr "Izgaist"
+msgstr "Izgaišana"
 
 #: qml/settings/ConfigGeneral.qml:163
 #, kde-format
 msgid "Stack"
-msgstr "Kraut"
+msgstr "Kaudze"
 
 #: qml/settings/ConfigGeneral.qml:164
 #, kde-format
@@ -227,12 +228,12 @@ msgstr "Rādīt fonu"
 #, kde-format
 msgctxt "@title:group settings group"
 msgid "Wallpaper"
-msgstr "Ekrāntapete"
+msgstr "Fona attēls"
 
 #: qml/settings/ConfigGeneral.qml:215
 #, kde-format
 msgid "Wallpaper blur effect"
-msgstr "Ekrāntapetes izpludināšanas efekts"
+msgstr "Fona attēla izpludināšanas efekts"
 
 #: qml/settings/ConfigGeneral.qml:218
 #, kde-format
@@ -275,7 +276,7 @@ msgstr "Importēt izkārtojumu no"
 #: qml/settings/ConfigGeneral.qml:288 qml/settings/ConfigGeneral.qml:295
 #, kde-format
 msgid "Export Status"
-msgstr "Eksporta status"
+msgstr "Eksporta statuss"
 
 #: qml/settings/ConfigGeneral.qml:289
 #, kde-format
@@ -300,7 +301,7 @@ msgstr "Šī darbība pārrakstīs pastāvošo mājas ekrāna izkārtojumu!"
 #: qml/settings/SettingsComponent.qml:57
 #, kde-format
 msgid "Wallpapers"
-msgstr "Ekrāntapetes"
+msgstr "Fona attēli"
 
 #: qml/settings/SettingsComponent.qml:66
 #, kde-format

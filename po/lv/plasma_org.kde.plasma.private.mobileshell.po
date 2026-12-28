@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-mobile package.
 #
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-mobile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 14:05+0000\n"
-"PO-Revision-Date: 2026-03-03 13:13+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: notifications/notificationfileinfo.cpp:169
 #, kde-format
@@ -54,7 +55,7 @@ msgstr "Īpašības"
 #, kde-format
 msgctxt "@action:button"
 msgid "Automatic Brightness"
-msgstr ""
+msgstr "Automātisks spilgtums"
 
 #: qml/actiondrawer/private/ContentContainer.qml:151
 #, kde-format
@@ -62,15 +63,13 @@ msgid "Clear All Notifications"
 msgstr "Notīrīt visus paziņojumus"
 
 #: qml/actiondrawer/private/QuickSettingsDelegate.qml:62
-#, fuzzy, kde-format
-#| msgid "On"
+#, kde-format
 msgctxt "@info:status quick setting is on"
 msgid "On"
 msgstr "Ieslēgts"
 
 #: qml/actiondrawer/private/QuickSettingsDelegate.qml:62
-#, fuzzy, kde-format
-#| msgid "Off"
+#, kde-format
 msgctxt "@info:status quick setting is off"
 msgid "Off"
 msgstr "Izslēgts"
@@ -78,7 +77,7 @@ msgstr "Izslēgts"
 #: qml/dataproviders/SignalStrengthInfo.qml:21
 #, kde-format
 msgid "SIM Locked"
-msgstr "SIM slēgts"
+msgstr "SIM bloķēta"
 
 #: qml/popups/volumeosd/AudioApplet.qml:88
 #, kde-format
@@ -298,13 +297,13 @@ msgstr "%1 %"
 #, kde-format
 msgctxt "Hides/expands item details"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: qml/widgets/notifications/NotificationJobItem.qml:141
 #, kde-format
 msgctxt "Pause running job"
 msgid "Pause"
-msgstr "Pauze"
+msgstr "Pauzēt"
 
 #: qml/widgets/notifications/NotificationJobItem.qml:150
 #, kde-format
@@ -395,7 +394,7 @@ msgstr "Atlicis: %1 st."
 #: qml/widgets/notifications/NotificationsWidget.qml:245
 #, kde-format
 msgid "Notification service not available"
-msgstr "Paziņojumu serviss nav pieejams"
+msgstr "Paziņojumu pakalpojums nav pieejams"
 
 #: qml/widgets/notifications/NotificationsWidget.qml:254
 #, kde-format
