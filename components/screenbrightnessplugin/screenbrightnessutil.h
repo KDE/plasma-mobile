@@ -43,6 +43,8 @@ private Q_SLOTS:
     void fetchMaxBrightness();
 
 private:
+    void setMaxBrightness(int maxBrightness);
+
     int m_brightness{0};
     int m_maxBrightness{0};
 

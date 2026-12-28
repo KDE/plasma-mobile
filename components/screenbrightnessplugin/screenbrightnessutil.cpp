@@ -24,11 +24,8 @@ ScreenBrightnessUtil::ScreenBrightnessUtil(QObject *parent)
             this,
             &ScreenBrightnessUtil::fetchMaxBrightness);
 
-    fetchBrightness();
-    fetchMaxBrightness();
-
-    // watch for brightness interface
-    m_brightnessInterfaceWatcher = new QDBusServiceWatcher(QStringLiteral("org.kde.Solid.PowerManagement.Actions.BrightnessControl"),
+    // watch for brightness service
+    m_brightnessInterfaceWatcher = new QDBusServiceWatcher(QStringLiteral("org.kde.Solid.PowerManagement"),
                                                            QDBusConnection::sessionBus(),
                                                            QDBusServiceWatcher::WatchForOwnerChange,
                                                            this);
@@ -36,12 +33,16 @@ ScreenBrightnessUtil::ScreenBrightnessUtil(QObject *parent)
     connect(m_brightnessInterfaceWatcher, &QDBusServiceWatcher::serviceRegistered, this, [this]() -> void {
         fetchBrightness();
         fetchMaxBrightness();
-        Q_EMIT brightnessAvailableChanged();
     });
 
     connect(m_brightnessInterfaceWatcher, &QDBusServiceWatcher::serviceUnregistered, this, [this]() -> void {
-        Q_EMIT brightnessAvailableChanged();
+        setMaxBrightness(0);
     });
+
+    // Powerdevil can expose the service before the brightness action is ready.
+    // Its brightnessChanged/brightnessMaxChanged signals trigger another fetch.
+    fetchBrightness();
+    fetchMaxBrightness();
 }
 
 int ScreenBrightnessUtil::brightness() const
@@ -66,7 +67,21 @@ int ScreenBrightnessUtil::maxBrightness() const
 
 bool ScreenBrightnessUtil::brightnessAvailable() const
 {
-    return m_brightnessInterface->isValid();
+    return m_maxBrightness > 0;
+}
+
+void ScreenBrightnessUtil::setMaxBrightness(int maxBrightness)
+{
+    if (m_maxBrightness == maxBrightness) {
+        return;
+    }
+
+    const bool wasAvailable = brightnessAvailable();
+    m_maxBrightness = maxBrightness;
+    Q_EMIT maxBrightnessChanged();
+    if (wasAvailable != brightnessAvailable()) {
+        Q_EMIT brightnessAvailableChanged();
+    }
 }
 
 void ScreenBrightnessUtil::fetchBrightness()
@@ -95,9 +110,8 @@ void ScreenBrightnessUtil::fetchMaxBrightness()
         QDBusPendingReply<int> reply = *watcher;
         if (reply.isError()) {
             qWarning() << "Getting max brightness failed:" << reply.error().name() << reply.error().message();
-        } else if (m_maxBrightness != reply.value()) {
-            m_maxBrightness = reply.value();
-            Q_EMIT maxBrightnessChanged();
+        } else {
+            setMaxBrightness(reply.value());
         }
         watcher->deleteLater();
     });

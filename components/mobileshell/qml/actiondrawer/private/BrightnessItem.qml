@@ -67,7 +67,7 @@ Item {
             Layout.fillWidth: true
             from: 1
             to: screenBrightness.maxBrightness
-            value: screenBrightness.brightness
+            value: screenBrightness.maxBrightness > 0 ? screenBrightness.brightness : 0
             onMoved: screenBrightness.setBrightnessSilent(Math.round(value));
 
             onPressedChanged: {
@@ -95,7 +95,7 @@ Item {
                 interval: 0
                 running: true
                 repeat: false
-                onTriggered: brightnessSlider.value = Qt.binding(() => screenBrightness.brightness)
+                onTriggered: brightnessSlider.value = Qt.binding(() => screenBrightness.maxBrightness > 0 ? screenBrightness.brightness : 0)
             }
         }
 

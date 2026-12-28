@@ -75,7 +75,7 @@ InitialStartModule {
                                 Layout.fillWidth: true
                                 from: 1
                                 to: screenBrightness.maxBrightness
-                                value: screenBrightness.brightness
+                                value: screenBrightness.maxBrightness > 0 ? screenBrightness.brightness : 0
                                 onMoved: screenBrightness.setBrightnessSilent(Math.round(value));
 
                                 // HACK: for some reason, the slider initial value doesn't set without being done after the component completes loading
@@ -83,7 +83,7 @@ InitialStartModule {
                                     interval: 0
                                     running: true
                                     repeat: false
-                                    onTriggered: brightnessSlider.value = Qt.binding(() => screenBrightness.brightness)
+                                    onTriggered: brightnessSlider.value = Qt.binding(() => screenBrightness.maxBrightness > 0 ? screenBrightness.brightness : 0)
                                 }
                             }
 
