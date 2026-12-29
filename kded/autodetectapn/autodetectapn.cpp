@@ -149,19 +149,10 @@ std::optional<AutoDetectAPN::APNEntry> AutoDetectAPN::findAPN(const QString &ope
         return std::nullopt;
     }
 
-    QDomNode apns = root.firstChild(); // <apns ...
-    if (apns.isNull()) {
-        return std::nullopt;
-    }
-
     QList<APNEntry> candidates;
-
-    QDomNode node = apns.firstChild(); // <apn ...
-    while (!node.isNull()) {
-        QDomElement element = node.toElement();
-
-        // only entries for internet
-        if (!element.attribute("type").contains("default")) {
+    const auto tag = QStringLiteral("apn");
+    for (auto element = root.firstChildElement(tag); !element.isNull(); element = element.nextSiblingElement(tag)) {
+        if (!element.attribute(QStringLiteral("type")).split(u',').contains(QStringLiteral("default"))) {
             continue;
         }
 
@@ -178,8 +169,6 @@ std::optional<AutoDetectAPN::APNEntry> AutoDetectAPN::findAPN(const QString &ope
                 return {entry};
             }
         }
-
-        node = node.nextSibling();
     }
 
     if (candidates.size() > 0) {
