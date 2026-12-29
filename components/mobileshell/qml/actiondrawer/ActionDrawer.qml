@@ -182,6 +182,7 @@ Item {
 
     function open() {
         cancelAnimations();
+        root.intendedToBeVisible = true;
         if (openToPinnedMode) {
             root.state = "open"; // go to pinned height
         } else {
@@ -202,6 +203,7 @@ Item {
 
     function expand() {
         cancelAnimations();
+        root.intendedToBeVisible = true;
         root.state = "expand";
     }
 

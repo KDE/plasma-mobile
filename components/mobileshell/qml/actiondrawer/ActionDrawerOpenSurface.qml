@@ -18,13 +18,22 @@ MobileShell.SwipeArea {
 
     required property ActionDrawer actionDrawer
 
-    function startSwipe() {
+    function updateOpenToPinnedMode(point) {
+        // if the user interacted with the top left, otherwise it's from the top right
+        if (point.x < root.width / 2) {
+            actionDrawer.openToPinnedMode = ShellSettings.Settings.actionDrawerTopLeftMode == ShellSettings.Settings.Pinned;
+        } else {
+            actionDrawer.openToPinnedMode = ShellSettings.Settings.actionDrawerTopRightMode == ShellSettings.Settings.Pinned;
+        }
+    }
+
+    function prepareOpen(dragging) {
         if (actionDrawer.intendedToBeVisible) {
             // ensure the action drawer state is consistent
             actionDrawer.closeImmediately();
         }
         actionDrawer.cancelAnimations();
-        actionDrawer.dragging = true;
+        actionDrawer.dragging = dragging;
         actionDrawer.opened = false;
 
         // must be after properties other are set, we cannot have actionDrawer.updateState() be called
@@ -34,14 +43,14 @@ MobileShell.SwipeArea {
     }
 
     function startSwipeWithPoint(point) {
-        // if the user swiped from the top left, otherwise it's from the top right
-        if (point.x < root.width / 2) {
-            actionDrawer.openToPinnedMode = ShellSettings.Settings.actionDrawerTopLeftMode == ShellSettings.Settings.Pinned;
-        } else {
-            actionDrawer.openToPinnedMode = ShellSettings.Settings.actionDrawerTopRightMode == ShellSettings.Settings.Pinned;
-        }
+        updateOpenToPinnedMode(point);
+        prepareOpen(true);
+    }
 
-        startSwipe();
+    function openFromClick(point) {
+        updateOpenToPinnedMode(point);
+        prepareOpen(false);
+        actionDrawer.open();
     }
 
     function endSwipe() {
@@ -54,6 +63,12 @@ MobileShell.SwipeArea {
     }
 
     anchors.fill: parent
+
+    TapHandler {
+        acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
+        acceptedButtons: Qt.LeftButton
+        onTapped: (eventPoint) => root.openFromClick(eventPoint.position)
+    }
 
     onSwipeStarted: (point) => startSwipeWithPoint(point)
     onSwipeEnded: endSwipe()
