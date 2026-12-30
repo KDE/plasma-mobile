@@ -19,7 +19,7 @@ msgstr ""
 #: ui/main.qml:18
 #, kde-format
 msgid "Shell"
-msgstr "Qobiq (Shell)"
+msgstr "Qobiq"
 
 #: ui/main.qml:27
 #, kde-format
