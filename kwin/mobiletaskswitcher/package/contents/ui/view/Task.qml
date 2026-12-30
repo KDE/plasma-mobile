@@ -57,6 +57,11 @@ Item {
     function minimizeApp(): void {
         delegate.window.minimized = true;
     }
+
+    function openMenu(): void {
+        appMenuLoader.active = true;
+        appMenuLoader.item.open();
+    }
 //END functions
 
     MouseArea {
@@ -195,7 +200,7 @@ Item {
                     icon.name: "overflow-menu-symbolic"
                     icon.width: Kirigami.Units.iconSizes.smallMedium
                     icon.height: Kirigami.Units.iconSizes.smallMedium
-                    onClicked: appMenu.open()
+                    onClicked: delegate.openMenu()
                 }
             }
 
@@ -246,29 +251,31 @@ Item {
         }
     }
 
-    PlasmaComponents.Menu {
-        id: appMenu
-        modal: true // prevent presses outside the menu from doing anything beside closing this menu
+    Loader {
+        id: appMenuLoader
+        active: false
+        sourceComponent: PlasmaComponents.Menu {
+            parent: delegate
+            modal: true // prevent presses outside the menu from doing anything beside closing this menu
 
-        // Place menu in the inside of the top right corner of the appView
-        y: appView.y + Kirigami.Units.smallSpacing
-        x: appView.x + appView.width - width - Kirigami.Units.smallSpacing
+            // Place menu in the inside of the top right corner of the appView
+            y: appView.y + Kirigami.Units.smallSpacing
+            x: appView.x + appView.width - width - Kirigami.Units.smallSpacing
 
-        PlasmaComponents.MenuItem {
-            icon.name: "window-close-symbolic"
-            text: i18n("Close")
-            onClicked: delegate.closeApp()
-        }
+            PlasmaComponents.MenuItem {
+                icon.name: "window-close-symbolic"
+                text: i18n("Close")
+                onClicked: delegate.closeApp()
+            }
 
-        PlasmaComponents.MenuItem {
-            icon.name: "info-symbolic"
-            text: i18n("App Info")
-            onClicked: {
-                MobileShell.ShellUtil.showAppInfo(delegate.appStreamId);
-                taskSwitcher.controller.hide();
+            PlasmaComponents.MenuItem {
+                icon.name: "info-symbolic"
+                text: i18n("App Info")
+                onClicked: {
+                    MobileShell.ShellUtil.showAppInfo(delegate.appStreamId);
+                    delegate.controller.hide();
+                }
             }
         }
     }
 }
-
-
