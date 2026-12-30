@@ -417,6 +417,14 @@ private:
     // check if we passed the swipe threshold, and determine the swipe type after
     void determineSwipeTypeAfterThreshold(qreal totalDeltaX, qreal totalDeltaY);
 
+    qreal computeSwipeVelocityPxPerMs() const;
+    void recordSwipeSample(qreal position);
+
+    qreal rubberBandOffset(qreal overscroll) const;
+    qreal rubberBandFromUnclamped(qreal unclampedPosition, qreal minBound, qreal maxBound) const;
+
+    int computeTargetPage(int currentPage, int numberOfPages, qreal currentViewX, qreal pageWidth, qreal velocityPxPerMs) const;
+
     QPropertyAnimation *setupAnimation(QByteArray property, int duration, QEasingCurve::Type curve, qreal endValue);
 
     HomeScreen *m_homeScreen{nullptr};
@@ -434,6 +442,13 @@ private:
     qreal m_viewRightPadding{0};
 
     PageOrientation m_pageOrientation{PageOrientation::RegularPosition};
+
+    struct SwipeSample {
+        qreal position;
+        qint64 timeMs;
+    };
+    QList<SwipeSample> m_swipeSamples;
+    qreal m_unclampedSwipePosition{0};
 
     qreal m_pageViewX{0};
     qreal m_pageWidth{0};

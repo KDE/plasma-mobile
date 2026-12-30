@@ -17,6 +17,12 @@ constexpr qreal DETERMINE_SWIPE_THRESHOLD = 10;
 
 constexpr qreal VERTICAL_FAVOURITES_BAR_THRESHOLD = 500;
 
+constexpr qreal FLICK_THRESHOLD = 0.3; // px/ms
+constexpr qint64 FLICK_WINDOW_MS = 60;
+constexpr int MAX_SWIPE_SAMPLES = 10;
+
+constexpr qreal RUBBER_BAND_RESISTANCE = 256.0;
+
 QPropertyAnimation *HomeScreenState::setupAnimation(QByteArray property, int duration, QEasingCurve::Type curve, qreal endValue)
 {
     auto anim = new QPropertyAnimation{this, property, this};
@@ -1075,6 +1081,8 @@ void HomeScreenState::swipeStarted(qreal deltaX, qreal deltaY)
         return;
     }
 
+    m_swipeSamples.clear();
+    m_unclampedSwipePosition = 0.0;
     setSwipeState(SwipeState::DeterminingSwipeType);
 
     // the user interaction has already moved a bit (for swipe detection),
@@ -1084,57 +1092,61 @@ void HomeScreenState::swipeStarted(qreal deltaX, qreal deltaY)
 
 void HomeScreenState::swipeEnded()
 {
+    const qreal velocity = computeSwipeVelocityPxPerMs();
+
     switch (m_swipeState) {
     case SwipeState::SwipingOpenAppDrawer:
-    case SwipeState::SwipingCloseAppDrawer:
-        if (m_movingUp) {
-            closeAppDrawer();
+    case SwipeState::SwipingCloseAppDrawer: {
+        if (qAbs(velocity) > FLICK_THRESHOLD) {
+            if (velocity > 0.0) {
+                closeAppDrawer();
+            } else {
+                openAppDrawer();
+            }
         } else {
-            openAppDrawer();
+            if (m_appDrawerY < APP_DRAWER_OPEN_DIST * 0.5) {
+                openAppDrawer();
+            } else {
+                closeAppDrawer();
+            }
         }
         break;
+    }
     case SwipeState::SwipingAppDrawerGrid:
         Q_EMIT appDrawerGridFlickRequested();
         break;
     case SwipeState::SwipingOpenSearchWidget:
-    case SwipeState::SwipingCloseSearchWidget:
-        if (m_movingUp) {
-            openSearchWidget();
+    case SwipeState::SwipingCloseSearchWidget: {
+        if (qAbs(velocity) > FLICK_THRESHOLD) {
+            if (velocity < 0.0) {
+                openSearchWidget();
+            } else {
+                closeSearchWidget();
+            }
         } else {
-            closeSearchWidget();
+            if (m_searchWidgetY < SEARCH_WIDGET_OPEN_DIST * 0.5) {
+                openSearchWidget();
+            } else {
+                closeSearchWidget();
+            }
         }
         break;
+    }
     case SwipeState::SwipingPages: {
-        int page = std::max(0.0, -m_pageViewX) / m_pageWidth;
-
-        // m_movingRight refers to finger movement
-        if (m_movingRight || m_pageViewX > 0) {
-            goToPage(page, false);
-        } else {
-            goToPage(page + 1, false);
-        }
+        const int numberOfPages = m_homeScreen->pageListModel()->rowCount();
+        const int targetPage = computeTargetPage(m_pageNum, numberOfPages, m_pageViewX, m_pageWidth, velocity);
+        goToPage(targetPage, false);
         break;
     }
     case SwipeState::SwipingFolderPages: {
-        int page = std::max(0.0, -m_folderViewX) / m_folderPageWidth;
-
-        // m_movingRight refers to finger movement
-        if (m_movingRight || m_folderViewX > 0) {
-            goToFolderPage(page, false);
-        } else {
-            goToFolderPage(page + 1, false);
-        }
+        const int numberOfPages = m_currentFolder ? m_currentFolder->applications()->numTotalPages() : 1;
+        const int targetPage = computeTargetPage(m_folderPageNum, numberOfPages, m_folderViewX, m_folderPageWidth, velocity);
+        goToFolderPage(targetPage, false);
         break;
     }
     case SwipeState::SwipingAppDrawerPage: {
-        int page = std::max(0.0, -m_appDrawerPageX) / m_appDrawerPageWidth;
-
-        // m_movingRight refers to finger movement
-        if (m_movingRight || m_appDrawerPageX > 0) {
-            goToAppDrawerPage(page, false);
-        } else {
-            goToAppDrawerPage(page + 1, false);
-        }
+        const int targetPage = computeTargetPage(m_appDrawerPageNum, m_appDrawerPageCount, m_appDrawerPageX, m_appDrawerPageWidth, velocity);
+        goToAppDrawerPage(targetPage, false);
         break;
     }
     case SwipeState::DraggingDelegate:
@@ -1204,28 +1216,64 @@ void HomeScreenState::swipeMoved(qreal totalDeltaX, qreal totalDeltaY, qreal del
         determineSwipeTypeAfterThreshold(totalDeltaX, totalDeltaY);
         break;
     case SwipeState::SwipingOpenSearchWidget:
-    case SwipeState::SwipingCloseSearchWidget:
-        setSearchWidgetY(m_searchWidgetY - deltaY);
+    case SwipeState::SwipingCloseSearchWidget: {
+        m_unclampedSwipePosition += -deltaY;
+
+        const qreal nextY = rubberBandFromUnclamped(m_unclampedSwipePosition, 0.0, SEARCH_WIDGET_OPEN_DIST);
+
+        setSearchWidgetY(nextY);
+        recordSwipeSample(m_searchWidgetY);
         break;
+    }
     case SwipeState::SwipingOpenAppDrawer:
-    case SwipeState::SwipingCloseAppDrawer:
-        setAppDrawerY(m_appDrawerY + deltaY);
+    case SwipeState::SwipingCloseAppDrawer: {
+        m_unclampedSwipePosition += deltaY;
+
+        const qreal nextY = rubberBandFromUnclamped(m_unclampedSwipePosition, 0.0, APP_DRAWER_OPEN_DIST);
+
+        setAppDrawerY(nextY);
+        recordSwipeSample(m_appDrawerY);
         break;
+    }
     case SwipeState::SwipingAppDrawerGrid:
         Q_EMIT appDrawerGridYChanged(deltaY);
         break;
-    case SwipeState::SwipingAppDrawerPage:
+    case SwipeState::SwipingAppDrawerPage: {
         m_movingRight = deltaX > 0;
-        setAppDrawerPageX(m_appDrawerPageX + deltaX);
+        m_unclampedSwipePosition += deltaX;
+
+        const int numberOfPages = std::max(1, m_appDrawerPageCount);
+        const qreal minX = -(numberOfPages - 1) * m_appDrawerPageWidth;
+        const qreal nextX = rubberBandFromUnclamped(m_unclampedSwipePosition, minX, 0.0);
+
+        setAppDrawerPageX(nextX);
+        recordSwipeSample(m_appDrawerPageX);
         break;
-    case SwipeState::SwipingPages:
+    }
+    case SwipeState::SwipingPages: {
         m_movingRight = deltaX > 0;
-        setPageViewX(m_pageViewX + deltaX);
+        m_unclampedSwipePosition += deltaX;
+
+        const int numberOfPages = std::max(1, m_homeScreen->pageListModel()->rowCount());
+        const qreal minX = -(numberOfPages - 1) * m_pageWidth;
+        const qreal nextX = rubberBandFromUnclamped(m_unclampedSwipePosition, minX, 0.0);
+
+        setPageViewX(nextX);
+        recordSwipeSample(m_pageViewX);
         break;
-    case SwipeState::SwipingFolderPages:
+    }
+    case SwipeState::SwipingFolderPages: {
         m_movingRight = deltaX > 0;
-        setFolderViewX(m_folderViewX + deltaX);
+        m_unclampedSwipePosition += deltaX;
+
+        const int numberOfPages = std::max(1, m_currentFolder ? m_currentFolder->applications()->numTotalPages() : 1);
+        const qreal minX = -(numberOfPages - 1) * m_folderPageWidth;
+        const qreal nextX = rubberBandFromUnclamped(m_unclampedSwipePosition, minX, 0.0);
+
+        setFolderViewX(nextX);
+        recordSwipeSample(m_folderViewX);
         break;
+    }
     case SwipeState::AwaitingDraggingDelegate:
         setDelegateDragX(m_delegateDragX + totalDeltaX);
         setDelegateDragY(m_delegateDragY + totalDeltaY);
@@ -1248,6 +1296,7 @@ void HomeScreenState::determineSwipeTypeAfterThreshold(qreal totalDeltaX, qreal 
     if (qAbs(totalDeltaX) >= DETERMINE_SWIPE_THRESHOLD && (m_viewState == ViewState::PageView || m_viewState == ViewState::SettingsView)) {
         // select horizontal swipe mode (only if in page view)
         setSwipeState(SwipeState::SwipingPages);
+        m_unclampedSwipePosition = m_pageViewX;
 
         // ensure no animations are running when starting a swipe
         m_pageAnim->stop();
@@ -1255,6 +1304,7 @@ void HomeScreenState::determineSwipeTypeAfterThreshold(qreal totalDeltaX, qreal 
     } else if (qAbs(totalDeltaX) >= DETERMINE_SWIPE_THRESHOLD && m_viewState == ViewState::FolderView) {
         // select horizontal swipe mode (only if in page view)
         setSwipeState(SwipeState::SwipingFolderPages);
+        m_unclampedSwipePosition = m_folderViewX;
 
         // ensure no animations are running when starting a swipe
         m_folderPageAnim->stop();
@@ -1262,6 +1312,7 @@ void HomeScreenState::determineSwipeTypeAfterThreshold(qreal totalDeltaX, qreal 
     } else if (qAbs(totalDeltaX) >= DETERMINE_SWIPE_THRESHOLD && m_viewState == ViewState::AppDrawerView) {
         // select horizontal swipe mode (only if in page view)
         setSwipeState(SwipeState::SwipingAppDrawerPage);
+        m_unclampedSwipePosition = m_appDrawerPageX;
 
         // ensure no animations are running when starting a swipe
         m_appDrawerPageAnim->stop();
@@ -1276,18 +1327,22 @@ void HomeScreenState::determineSwipeTypeAfterThreshold(qreal totalDeltaX, qreal 
                 // if the app drawer is still being opened
                 if (m_openAppDrawerAnim->state() == QPropertyAnimation::Running) {
                     setSwipeState(SwipeState::SwipingOpenAppDrawer);
+                    m_unclampedSwipePosition = m_appDrawerY;
                     cancelAppDrawerAnimations();
                 } else {
                     setSwipeState(SwipeState::SwipingOpenSearchWidget);
+                    m_unclampedSwipePosition = m_searchWidgetY;
                     cancelSearchWidgetAnimations();
                 }
                 break;
             case ViewState::AppDrawerView:
                 setSwipeState(SwipeState::SwipingCloseAppDrawer);
+                m_unclampedSwipePosition = m_appDrawerY;
                 cancelAppDrawerAnimations();
                 break;
             case ViewState::SearchWidgetView:
                 setSwipeState(SwipeState::SwipingCloseSearchWidget);
+                m_unclampedSwipePosition = m_searchWidgetY;
                 cancelSearchWidgetAnimations();
             case ViewState::FolderView:
             case ViewState::SettingsView:
@@ -1301,14 +1356,17 @@ void HomeScreenState::determineSwipeTypeAfterThreshold(qreal totalDeltaX, qreal 
             case ViewState::PageView:
                 if (m_openSearchWidgetAnim->state() == QPropertyAnimation::Running) {
                     setSwipeState(SwipeState::SwipingOpenSearchWidget);
+                    m_unclampedSwipePosition = m_searchWidgetY;
                     cancelSearchWidgetAnimations();
                 } else {
                     setSwipeState(SwipeState::SwipingOpenAppDrawer);
+                    m_unclampedSwipePosition = m_appDrawerY;
                     cancelAppDrawerAnimations();
                 }
                 break;
             case ViewState::SearchWidgetView:
                 setSwipeState(SwipeState::SwipingCloseSearchWidget);
+                m_unclampedSwipePosition = m_searchWidgetY;
                 cancelSearchWidgetAnimations();
                 break;
             case ViewState::AppDrawerView:
@@ -1322,6 +1380,89 @@ void HomeScreenState::determineSwipeTypeAfterThreshold(qreal totalDeltaX, qreal 
             }
         }
     }
+}
+
+qreal HomeScreenState::computeSwipeVelocityPxPerMs() const
+{
+    if (m_swipeSamples.size() < 2) {
+        return 0.0;
+    }
+
+    const auto &latest = m_swipeSamples.constLast();
+    int anchorIdx = m_swipeSamples.size() - 2;
+
+    while (anchorIdx > 0 && (latest.timeMs - m_swipeSamples.at(anchorIdx).timeMs) < FLICK_WINDOW_MS) {
+        --anchorIdx;
+    }
+
+    const auto &anchor = m_swipeSamples.at(anchorIdx);
+    const qint64 deltaTime = latest.timeMs - anchor.timeMs;
+    if (deltaTime <= 0) {
+        return 0.0;
+    }
+
+    return static_cast<qreal>(latest.position - anchor.position) / deltaTime;
+}
+
+void HomeScreenState::recordSwipeSample(qreal position)
+{
+    m_swipeSamples.append({position, QDateTime::currentMSecsSinceEpoch()});
+    if (m_swipeSamples.size() > MAX_SWIPE_SAMPLES) {
+        m_swipeSamples.removeFirst();
+    }
+}
+
+qreal HomeScreenState::rubberBandOffset(qreal overscroll) const
+{
+    if (overscroll <= 0.0) {
+        return 0.0;
+    }
+    return (overscroll * RUBBER_BAND_RESISTANCE) / (overscroll + RUBBER_BAND_RESISTANCE);
+}
+
+qreal HomeScreenState::rubberBandFromUnclamped(qreal unclampedPosition, qreal minBound, qreal maxBound) const
+{
+    if (minBound > maxBound) {
+        std::swap(minBound, maxBound);
+    }
+
+    if (unclampedPosition < minBound) {
+        const qreal overscroll = minBound - unclampedPosition;
+        return minBound - rubberBandOffset(overscroll);
+    }
+
+    if (unclampedPosition > maxBound) {
+        const qreal overscroll = unclampedPosition - maxBound;
+        return maxBound + rubberBandOffset(overscroll);
+    }
+
+    return unclampedPosition;
+}
+
+int HomeScreenState::computeTargetPage(int currentPage, int numberOfPages, qreal currentViewX, qreal pageWidth, qreal velocityPxPerMs) const
+{
+    if (numberOfPages <= 0) {
+        return 0;
+    }
+
+    const qreal pagePosition = -currentPage * pageWidth;
+    int targetPage = currentPage;
+
+    if (qAbs(velocityPxPerMs) > FLICK_THRESHOLD) {
+        if (velocityPxPerMs < 0.0) {
+            targetPage = qMin(currentPage + 1, numberOfPages - 1);
+        } else {
+            targetPage = qMax(currentPage - 1, 0);
+        }
+    } else {
+        if (currentViewX < pagePosition - pageWidth * 0.5) {
+            targetPage = qMin(currentPage + 1, numberOfPages - 1);
+        } else if (currentViewX > pagePosition + pageWidth * 0.5) {
+            targetPage = qMax(currentPage - 1, 0);
+        }
+    }
+
+    return qBound(0, targetPage, numberOfPages - 1);
 }
 
 void HomeScreenState::cancelAppDrawerAnimations()
