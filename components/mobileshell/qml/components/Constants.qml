@@ -27,6 +27,13 @@ QtObject {
         return root.panelSettings.statusBarHeight;
     }
 
+    readonly property real topPopupOffset: {
+        if (Screen.height > Screen.width || Screen.width < Kirigami.Units.gridUnit * 30) {
+            return root.topPanelHeight + Kirigami.Units.smallSpacing;
+        }
+        return Kirigami.Units.largeSpacing;
+    }
+
     readonly property real defaultNavigationPanelThickness: Kirigami.Units.gridUnit * 2
     readonly property real defaultGesturePanelThickness: Kirigami.Units.gridUnit
 

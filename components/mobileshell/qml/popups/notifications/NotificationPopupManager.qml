@@ -11,6 +11,7 @@ import QtQuick.Window
 import org.kde.kirigami as Kirigami
 
 import org.kde.plasma.private.mobileshell.state as MobileShellState
+import org.kde.plasma.private.mobileshell as MobileShell
 import org.kde.notificationmanager as NotificationManager
 import org.kde.plasma.clock
 
@@ -95,7 +96,7 @@ Window {
     property var currentNotification: notifications.count > 0 ? notifications.itemAtIndex(0) : null
 
     readonly property int popupWidth: Math.min(Kirigami.Units.gridUnit * 20, Screen.width - Kirigami.Units.gridUnit * 2)
-    readonly property real openOffset: (Kirigami.Units.smallSpacing * 3) + Kirigami.Units.gridUnit
+    readonly property real openOffset: MobileShell.Constants.topPopupOffset
     readonly property color backgroundColor: Qt.darker(Qt.rgba(Kirigami.Theme.backgroundColor.r, Kirigami.Theme.backgroundColor.g, Kirigami.Theme.backgroundColor.b, 0.95), 1.05)
 
     signal timeChanged

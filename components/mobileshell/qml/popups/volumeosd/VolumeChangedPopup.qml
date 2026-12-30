@@ -93,7 +93,7 @@ Window {
         spacing: 0
 
         readonly property real closedOffset: -(cards.implicitHeight + Kirigami.Units.smallSpacing)
-        readonly property real openOffset: Kirigami.Units.gridUnit + Kirigami.Units.smallSpacing * 3
+        readonly property real openOffset: MobileShell.Constants.topPopupOffset
         property real offset: closedOffset
 
         state: "closed"

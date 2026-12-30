@@ -194,7 +194,7 @@ Window {
 
                 AudioApplet {
                     id: applet
-                    Layout.topMargin: Kirigami.Units.gridUnit + Kirigami.Units.smallSpacing * 3
+                    Layout.topMargin: MobileShell.Constants.topPopupOffset
                     Layout.alignment: Qt.AlignHCenter
                     Layout.preferredWidth: cards.width
                     scale: flickable.scale
