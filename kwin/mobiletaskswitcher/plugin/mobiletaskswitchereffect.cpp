@@ -81,8 +81,17 @@ bool MobileTaskSwitcherState::gestureInProgress() const
 
 bool MobileTaskSwitcherState::isAppWindow(KWin::Window *window) const
 {
+    if (!window) {
+        return false;
+    }
+
     // A minimized app can remain active until the shell receives focus
-    return window && !window->isDesktop() && window->isShown();
+    return window->isShown()
+        && !window->isDesktop()
+        && !window->isDock()
+        && !window->isNotification()
+        && !window->isCriticalNotification()
+        && !window->skipSwitcher();
 }
 
 MobileTaskSwitcherState::Phase MobileTaskSwitcherState::phase() const
