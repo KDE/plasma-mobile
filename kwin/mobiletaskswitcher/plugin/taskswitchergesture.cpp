@@ -136,7 +136,7 @@ void TaskSwitcherGesture::updateVelocity(qreal x, qreal y)
 
     // Implements an exponentially weighted moving average (EWMA) filter (= exponential smoothing)
     // Smoothing factor is approximated each event to achieve a chosen filter time constant
-    const qreal smoothingFactor = std::min(frameTime / (1000 * VELOCITY_FILTER_TIME_CONSTANT), 0.8);
+    const qreal smoothingFactor = m_velocityKnown ? std::min(frameTime / (1000 * VELOCITY_FILTER_TIME_CONSTANT), 0.8) : 1.0;
     m_xVelocity += smoothingFactor * (dx / frameTime - m_xVelocity);
     m_yVelocity += smoothingFactor * (dy / frameTime - m_yVelocity);
     m_velocityKnown = true;
