@@ -14,14 +14,15 @@ AbstractButton {
     id: root
 
     property int buttonAction
+    property MobileShell.MaskManager maskManager
 
     required property string accessibleName
 
     property bool buttonHeld: false
-    property double scale: pressed ? (buttonHeld ? 1.7 : 1.5) : 1
+    property double scaleAmount: pressed ? (buttonHeld ? 1.7 : 1.5) : 1
     property real fillAmount: 0.0
 
-    Behavior on scale {
+    Behavior on scaleAmount {
         NumberAnimation {
             duration: Kirigami.Units.longDuration
             easing.type: Easing.OutBack
@@ -33,15 +34,15 @@ AbstractButton {
     }
 
     visible: buttonAction !== ShellSettings.Settings.None
-    padding: Math.round(Kirigami.Units.gridUnit * 1.25)
+    padding: Math.round(Kirigami.Units.gridUnit * 1.35)
 
     Accessible.name: root.accessibleName
 
     transform: Scale {
         origin.x: width / 2
         origin.y: height / 2
-        xScale: scale
-        yScale: scale
+        xScale: scaleAmount
+        yScale: scaleAmount
     }
 
     background: Rectangle {
@@ -54,6 +55,12 @@ AbstractButton {
             height: parent.height * root.fillAmount
             radius: Math.min(width, height)
             color: Qt.rgba(255, 255, 255, 0.2) // Use the same background rectangle color
+        }
+
+        Component.onCompleted: {
+            if (maskManager) {
+                maskManager.assignToMask(this)
+            }
         }
     }
 

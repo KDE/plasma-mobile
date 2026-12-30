@@ -23,6 +23,8 @@ Item {
     property var notificationsModel: []
     property bool notificationsShown: false
 
+    property MobileShell.MaskManager maskManager
+
     property bool scrollLock: false
 
     property real chargingIndicatorAnimationValue: 0
@@ -210,6 +212,7 @@ Item {
         // Left quick action button.
         QuickActionButton {
             id: leftButton
+            maskManager: root.maskManager
             buttonAction: ShellSettings.Settings.lockscreenLeftButtonAction
             accessibleName: buttonAction === ShellSettings.Settings.Flashlight ? root.flashlightText
                           : buttonAction === ShellSettings.Settings.Camera ? root.cameraText : ""
@@ -224,6 +227,7 @@ Item {
         // Right quick action button.
         QuickActionButton {
             id: rightButton
+            maskManager: root.maskManager
             buttonAction: ShellSettings.Settings.lockscreenRightButtonAction
             accessibleName: buttonAction === ShellSettings.Settings.Flashlight ? root.flashlightText
                           : buttonAction === ShellSettings.Settings.Camera ? root.cameraText : ""

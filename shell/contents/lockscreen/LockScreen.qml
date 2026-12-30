@@ -55,6 +55,11 @@ Item {
         }
     }
 
+    property MobileShell.MaskManager maskManager: MobileShell.MaskManager {
+        height: root.height
+        width: root.width
+    }
+
     // Wallpaper blur
     Loader {
         id: wallpaperLoader
@@ -69,9 +74,15 @@ Item {
             onTriggered: wallpaperLoader.active = true
         }
 
-        sourceComponent: WallpaperBlur {
-            source: wallpaper
-            opacity: flickable.openFactor
+        // wallpaper blur layer
+        sourceComponent: MobileShell.BlurEffect {
+            id: wallpaperBlur
+            active: true
+            anchors.fill: parent
+            sourceLayer: wallpaper
+            maskSourceLayer: maskManager.maskLayer
+
+            fullBlur: flickable.openFactor
         }
     }
 
@@ -224,6 +235,7 @@ Item {
                 }
             ]
 
+            maskManager: root.maskManager
             lockScreenState: root.lockScreenState
             notificationsModel: root.notifModel
             onNotificationsShownChanged: root.notificationsShown = notificationsShown
