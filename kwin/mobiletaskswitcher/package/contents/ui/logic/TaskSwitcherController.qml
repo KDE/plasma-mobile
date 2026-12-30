@@ -323,8 +323,8 @@ QtObject {
         }
 
         const newIndex = navigator.quickSwitchTarget(direction);
-        if (newIndex < 0) {
-            // no app in that direction, just open the task switcher
+        if (newIndex < 0 || (navigator.onHomeScreen && geometry.isGridLayout)) {
+            // no app in that direction, or swiping diagonally into the grid from the home screen: just open the task switcher
             openAt(navigator.currentTaskIndex);
         } else if (!taskDrawerOpened && Math.abs(gesture.touchY) < geometry.openedYPosition) {
             // still in an app, switch to the new one
