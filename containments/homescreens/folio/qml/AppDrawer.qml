@@ -30,6 +30,7 @@ Item {
 
     // Height from top of screen that the drawer starts
     readonly property real drawerTopMargin: height - topPadding - bottomPadding
+    readonly property real pageWidth: folio.HomeScreenState.appDrawerPageWidth > 0 ? folio.HomeScreenState.appDrawerPageWidth : swipeContainer.width
 
     property var flickable: {
         if (categoryAppGridItem.opened) {
@@ -135,55 +136,73 @@ Item {
 
             Item {
                 id: contentContainer
-                height: parent.height
-                x: folio.HomeScreenState.appDrawerPageX
+                anchors.fill: parent
 
-                // All apps grid
-                AppDrawerAppGrid {
-                    id: allAppsGrid
+                PageTransitionContainer {
+                    id: allAppsTransition
+                    anchors.fill: parent
                     folio: root.folio
-                    homeScreen: root.homeScreen
-                    isCurrentlyActivePage: folio.HomeScreenState.currentAppDrawerPage === 0
+                    pageIndex: 0
+                    currentPage: folio.HomeScreenState.currentAppDrawerPage
+                    pageX: folio.HomeScreenState.appDrawerPageX
+                    pageWidth: root.pageWidth
+                    viewportWidth: swipeContainer.width
 
-                    width: swipeContainer.width
-                    height: swipeContainer.height
-                    containerTopMargin: Math.round(Kirigami.Units.gridUnit * 2.5)
-                    containerBottomMargin: swipeContainer.anchors.bottomMargin + Kirigami.Units.gridUnit
+                    // All apps grid
+                    AppDrawerAppGrid {
+                        id: allAppsGrid
+                        anchors.fill: parent
+                        folio: root.folio
+                        homeScreen: root.homeScreen
+                        isCurrentlyActivePage: folio.HomeScreenState.currentAppDrawerPage === 0
 
-                    model: Folio.ApplicationListSearchModel {
-                        sourceModel: root.folio.ApplicationListModel
-                        searchString: root.headerItem.searchText
-                    }
+                        containerTopMargin: Math.round(Kirigami.Units.gridUnit * 2.5)
+                        containerBottomMargin: swipeContainer.anchors.bottomMargin + Kirigami.Units.gridUnit
 
-                    onPageRightRequested: {
-                        folio.HomeScreenState.goToAppDrawerPage(1, false);
-                        categoryGridView.forceActiveFocus();
+                        model: Folio.ApplicationListSearchModel {
+                            sourceModel: root.folio.ApplicationListModel
+                            searchString: root.headerItem.searchText
+                        }
+
+                        onPageRightRequested: {
+                            folio.HomeScreenState.goToAppDrawerPage(1, false);
+                            categoryGridView.forceActiveFocus();
+                        }
                     }
                 }
 
-                // Categories grid
-                AppDrawerCategoryGrid {
-                    id: categoryGridView
+                PageTransitionContainer {
+                    id: categoryGridTransition
+                    anchors.fill: parent
                     folio: root.folio
-                    homeScreen: root.homeScreen
-                    categoryAppGrid: categoryAppGridItem
-                    isCurrentlyActivePage: folio.HomeScreenState.currentAppDrawerPage === 1
+                    pageIndex: 1
+                    currentPage: folio.HomeScreenState.currentAppDrawerPage
+                    pageX: folio.HomeScreenState.appDrawerPageX
+                    pageWidth: root.pageWidth
+                    viewportWidth: swipeContainer.width
 
-                    width: swipeContainer.width
-                    height: swipeContainer.height
-                    x: swipeContainer.width
-                    containerTopMargin: Math.round(Kirigami.Units.gridUnit * 2.5)
-                    containerBottomMargin: swipeContainer.anchors.bottomMargin + Kirigami.Units.gridUnit
+                    // Categories grid
+                    AppDrawerCategoryGrid {
+                        id: categoryGridView
+                        anchors.fill: parent
+                        folio: root.folio
+                        homeScreen: root.homeScreen
+                        categoryAppGrid: categoryAppGridItem
+                        isCurrentlyActivePage: folio.HomeScreenState.currentAppDrawerPage === 1
 
-                    model: root.folio.ApplicationListModel.categories.slice(1)
+                        containerTopMargin: Math.round(Kirigami.Units.gridUnit * 2.5)
+                        containerBottomMargin: swipeContainer.anchors.bottomMargin + Kirigami.Units.gridUnit
 
-                    onExpandCategory: (categoryGrid, expandCategoryLayout, categoryTitle) => {
-                        categoryAppGridItem.expandCategory(categoryGrid, expandCategoryLayout, categoryTitle);
-                    }
+                        model: root.folio.ApplicationListModel.categories.slice(1)
 
-                    onPageLeftRequested: {
-                        folio.HomeScreenState.goToAppDrawerPage(0, false);
-                        allAppsGrid.forceActiveFocus();
+                        onExpandCategory: (categoryGrid, expandCategoryLayout, categoryTitle) => {
+                            categoryAppGridItem.expandCategory(categoryGrid, expandCategoryLayout, categoryTitle);
+                        }
+
+                        onPageLeftRequested: {
+                            folio.HomeScreenState.goToAppDrawerPage(0, false);
+                            allAppsGrid.forceActiveFocus();
+                        }
                     }
                 }
             }
@@ -237,39 +256,45 @@ Item {
         anchors.fill: appDrawerContainer
         visible: categoryAppGridItem.opened || categoryAppGridItem.animationProgress > 0 || categoryAppGridItem.keepVisibleForDrag
 
-        ExpandedCategoryAppGrid {
-            id: categoryAppGridItem
+        PageTransitionContainer {
+            id: expandedCategoryTransition
             anchors.fill: parent
-            anchors.topMargin: root.topPadding + Kirigami.Units.gridUnit * 3
-            anchors.bottomMargin: Math.max(root.bottomPadding - Kirigami.Units.gridUnit, 0)
-
-            transform: [
-                Translate {
-                    x: (categoryGridView.x + contentContainer.x)
-                }
-            ]
+            anchors.topMargin: swipeContainer.anchors.topMargin
+            anchors.bottomMargin: swipeContainer.anchors.bottomMargin
 
             folio: root.folio
-            homeScreen: root.homeScreen
-            clip: true
+            pageIndex: 1
+            currentPage: folio.HomeScreenState.currentAppDrawerPage
+            pageX: -(folio.HomeScreenState.currentAppDrawerPage * root.pageWidth) + (folio.HomeScreenState.appDrawerPageX + folio.HomeScreenState.currentAppDrawerPage * root.pageWidth)
+            pageWidth: root.pageWidth
+            viewportWidth: swipeContainer.width
 
-            layer.enabled: GraphicsInfo.api !== GraphicsInfo.Software
-            layer.effect: OpacityMask {
-                maskSource: Rectangle {
-                    id: categoryAppGridMask
-                    width: swipeContainer.width
-                    height: swipeContainer.height
+            ExpandedCategoryAppGrid {
+                id: categoryAppGridItem
+                anchors.fill: parent
+                folio: root.folio
+                homeScreen: root.homeScreen
+                clip: true
 
-                    property real gradientPct: (Kirigami.Units.gridUnit * 3) / height
-                    property real bottomGradientPct: (swipeContainer.anchors.bottomMargin + Kirigami.Units.gridUnit) / height
+                layer.enabled: GraphicsInfo.api !== GraphicsInfo.Software
+                layer.effect: OpacityMask {
+                    maskSource: Rectangle {
+                        id: categoryAppGridMask
+                        width: expandedCategoryTransition.width
+                        height: expandedCategoryTransition.height
 
-                    gradient: Gradient {
-                        orientation: Gradient.Vertical
+                        property real topOffset: (Kirigami.Units.gridUnit * 2) / height
+                        property real gradientPct: (Kirigami.Units.gridUnit * 5) / height
+                        property real bottomGradientPct: (swipeContainer.anchors.bottomMargin + Kirigami.Units.gridUnit) / height
 
-                        GradientStop { position: 0; color: 'transparent' }
-                        GradientStop { position: 0 + categoryAppGridMask.gradientPct; color: 'white' }
-                        GradientStop { position: 1.0 - categoryAppGridMask.bottomGradientPct; color: 'white' }
-                        GradientStop { position: 1.0; color: 'transparent' }
+                        gradient: Gradient {
+                            orientation: Gradient.Vertical
+
+                            GradientStop { position: 0 + categoryAppGridMask.topOffset; color: 'transparent' }
+                            GradientStop { position: 0 + categoryAppGridMask.gradientPct; color: 'white' }
+                            GradientStop { position: 1.0 - categoryAppGridMask.bottomGradientPct; color: 'white' }
+                            GradientStop { position: 1.0; color: 'transparent' }
+                        }
                     }
                 }
             }

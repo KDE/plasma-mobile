@@ -35,7 +35,7 @@ QVariant PageListModel::data(const QModelIndex &index, int role) const
 
 QHash<int, QByteArray> PageListModel::roleNames() const
 {
-    return {{PageRole, "delegate"}};
+    return {{PageRole, "pageModel"}};
 }
 
 int PageListModel::length()
@@ -43,13 +43,13 @@ int PageListModel::length()
     return m_pages.size();
 }
 
-PageModel *PageListModel::getPage(int index)
+PageModel *PageListModel::getPage(int index) const
 {
     if (index < 0 || index >= m_pages.size()) {
         return nullptr;
     }
 
-    return m_pages[index];
+    return m_pages.at(index);
 }
 
 void PageListModel::removePage(int index)

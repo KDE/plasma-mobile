@@ -68,6 +68,7 @@ ecm_target_qml_sources(org.kde.plasma.mobile.homescreen.folio SOURCES
     qml/private/WidgetResizeHandleFrame.qml
     qml/private/AbstractAppDrawerGrid.qml
     qml/private/PillTabBar.qml
+    qml/private/PageTransitionContainer.qml
     PATH private
 )
 

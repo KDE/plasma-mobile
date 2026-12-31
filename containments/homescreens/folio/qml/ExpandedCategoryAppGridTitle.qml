@@ -20,7 +20,7 @@ Item {
     readonly property real startY: categoryAppGrid.__originY + categoryAppGrid.contentY + Kirigami.Units.gridUnit * 3
 
     readonly property real endX: (categoryAppGrid.width * 0.5) + categoryAppGrid.contentX
-    readonly property real endY: Kirigami.Units.gridUnit * 3
+    readonly property real endY: Kirigami.Units.gridUnit
 
     // linear interpolation based on animation progress
     readonly property real lerpX: startX + (endX - startX) * categoryAppGrid.animationProgress

@@ -25,6 +25,10 @@ Item {
     property var pageModel
     property var homeScreen
 
+    property real verticalMargin
+    property real horizontalMargin
+
+
     onActiveFocusChanged: {
         if (activeFocus) {
             // Focus on first delegate when this page is focused
@@ -509,8 +513,8 @@ Item {
                         widgetPaddingTotalY: folio.HomeScreenState.pageCellHeight - folio.FolioSettings.delegateIconSize
                         widgetWidth: widgetDelegate.widgetWidth
                         widgetHeight: widgetDelegate.widgetHeight
-                        widgetX: delegate.x + root.anchors.leftMargin + root.homeScreen.leftMargin + widgetDelegate.widgetPaddingX
-                        widgetY: delegate.y + root.anchors.topMargin + root.homeScreen.topMargin + widgetDelegate.widgetPaddingTop
+                        widgetX: delegate.x + root.horizontalMargin + root.homeScreen.leftMargin + widgetDelegate.widgetPaddingX
+                        widgetY: delegate.y + root.verticalMargin + root.homeScreen.topMargin + widgetDelegate.widgetPaddingTop
 
                         topWidgetBackgroundPadding: widgetDelegate.topWidgetBackgroundPadding
                         bottomWidgetBackgroundPadding: widgetDelegate.bottomWidgetBackgroundPadding

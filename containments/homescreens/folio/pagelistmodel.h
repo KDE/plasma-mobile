@@ -33,7 +33,7 @@ public:
 
     int length();
 
-    PageModel *getPage(int index);
+    Q_INVOKABLE PageModel *getPage(int index) const;
     void removePage(int index);
 
     Q_INVOKABLE void addPageAtEnd();
