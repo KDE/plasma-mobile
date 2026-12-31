@@ -108,6 +108,7 @@ Item {
 
                 MobileShell.SignalStrengthIndicator {
                     Layout.fillHeight: true
+                    Layout.maximumHeight: mainRow.rowHeight
                     showLabel: true
                     visible: !root.showTime
                     textPixelSize: root.textPixelSize
