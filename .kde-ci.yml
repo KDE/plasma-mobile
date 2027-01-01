@@ -30,6 +30,7 @@ Options:
  require-passing-tests-on: ['@all']
  run-qmllint: true
  enable-lsan: True
+ enable-ubsan: true
  cppcheck-arguments: '--enable=warning,style,performance'
 
 RuntimeDependencies:
