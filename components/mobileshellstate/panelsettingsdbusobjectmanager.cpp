@@ -132,13 +132,14 @@ void PanelSettingsDBusObject::registerObject(KScreen::OutputPtr output)
     // Listen to when the rotation or scale changes to refresh the fields
     connect(m_output.data(), &KScreen::Output::rotationChanged, this, &PanelSettingsDBusObject::updateFields);
     connect(m_output.data(), &KScreen::Output::scaleChanged, this, &PanelSettingsDBusObject::updateFields);
-    updateFields();
 
     new PlasmashellMobilePanelsAdaptor{this};
 
     // Register the screen DBus object
     QString objectName = m_output->name().replace("-", ""); // DBus doesn't allow dashes
     QDBusConnection::sessionBus().registerObject(QStringLiteral("/Mobile/Panels/") + objectName, this);
+
+    updateFields();
 }
 
 void PanelSettingsDBusObject::updateFields()

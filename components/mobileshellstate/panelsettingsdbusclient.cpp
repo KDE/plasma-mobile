@@ -125,126 +125,154 @@ qreal PanelSettingsDBusClient::navigationPanelRightPadding() const
 
 void PanelSettingsDBusClient::updateStatusBarHeight()
 {
-    auto reply = m_interface->statusBarHeight();
-    auto watcher = new QDBusPendingCallWatcher(reply, this);
+    QDBusPendingReply<qreal> reply = m_interface->statusBarHeight();
+    auto *watcher = new QDBusPendingCallWatcher(reply, this);
 
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](auto watcher) {
-        QDBusPendingReply<qreal> reply = *watcher;
-        qreal statusBarHeight = reply.argumentAt<0>();
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
+        QDBusPendingReply<qreal> pendingReply = *w;
+        if (pendingReply.isError()) {
+            qWarning() << "statusBarHeight D-Bus call failed: " << pendingReply.error().message();
+            w->deleteLater();
+            return;
+        }
 
+        const qreal statusBarHeight = pendingReply.value();
         if (statusBarHeight != m_statusBarHeight) {
             m_statusBarHeight = statusBarHeight;
             Q_EMIT statusBarHeightChanged();
         }
-
-        watcher->deleteLater();
+        w->deleteLater();
     });
 }
 
 void PanelSettingsDBusClient::updateStatusBarLeftPadding()
 {
-    auto reply = m_interface->statusBarLeftPadding();
-    auto watcher = new QDBusPendingCallWatcher(reply, this);
+    QDBusPendingReply<qreal> reply = m_interface->statusBarLeftPadding();
+    auto *watcher = new QDBusPendingCallWatcher(reply, this);
 
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](auto watcher) {
-        QDBusPendingReply<qreal> reply = *watcher;
-        qreal statusBarLeftPadding = reply.argumentAt<0>();
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
+        QDBusPendingReply<qreal> pendingReply = *w;
+        if (pendingReply.isError()) {
+            qWarning() << "statusBarLeftPadding D-Bus call failed: " << pendingReply.error().message();
+            w->deleteLater();
+            return;
+        }
 
+        const qreal statusBarLeftPadding = pendingReply.value();
         if (statusBarLeftPadding != m_statusBarLeftPadding) {
             m_statusBarLeftPadding = statusBarLeftPadding;
             Q_EMIT statusBarLeftPaddingChanged();
         }
-
-        watcher->deleteLater();
+        w->deleteLater();
     });
 }
 
 void PanelSettingsDBusClient::updateStatusBarRightPadding()
 {
-    auto reply = m_interface->statusBarRightPadding();
-    auto watcher = new QDBusPendingCallWatcher(reply, this);
+    QDBusPendingReply<qreal> reply = m_interface->statusBarRightPadding();
+    auto *watcher = new QDBusPendingCallWatcher(reply, this);
 
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](auto watcher) {
-        QDBusPendingReply<qreal> reply = *watcher;
-        qreal statusBarRightPadding = reply.argumentAt<0>();
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
+        QDBusPendingReply<qreal> pendingReply = *w;
+        if (pendingReply.isError()) {
+            qWarning() << "statusBarRightPadding D-Bus call failed: " << pendingReply.error().message();
+            w->deleteLater();
+            return;
+        }
 
+        const qreal statusBarRightPadding = pendingReply.value();
         if (statusBarRightPadding != m_statusBarRightPadding) {
             m_statusBarRightPadding = statusBarRightPadding;
             Q_EMIT statusBarRightPaddingChanged();
         }
-
-        watcher->deleteLater();
+        w->deleteLater();
     });
 }
 
 void PanelSettingsDBusClient::updateStatusBarCenterSpacing()
 {
-    auto reply = m_interface->statusBarCenterSpacing();
-    auto watcher = new QDBusPendingCallWatcher(reply, this);
+    QDBusPendingReply<qreal> reply = m_interface->statusBarCenterSpacing();
+    auto *watcher = new QDBusPendingCallWatcher(reply, this);
 
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](auto watcher) {
-        QDBusPendingReply<qreal> reply = *watcher;
-        qreal statusBarCenterSpacing = reply.argumentAt<0>();
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
+        QDBusPendingReply<qreal> pendingReply = *w;
+        if (pendingReply.isError()) {
+            qWarning() << "statusBarCenterSpacing D-Bus call failed: " << pendingReply.error().message();
+            w->deleteLater();
+            return;
+        }
 
+        const qreal statusBarCenterSpacing = pendingReply.value();
         if (statusBarCenterSpacing != m_statusBarCenterSpacing) {
             m_statusBarCenterSpacing = statusBarCenterSpacing;
             Q_EMIT statusBarCenterSpacingChanged();
         }
-
-        watcher->deleteLater();
+        w->deleteLater();
     });
 }
 
 void PanelSettingsDBusClient::updateNavigationPanelHeight()
 {
-    auto reply = m_interface->navigationPanelHeight();
-    auto watcher = new QDBusPendingCallWatcher(reply, this);
+    QDBusPendingReply<qreal> reply = m_interface->navigationPanelHeight();
+    auto *watcher = new QDBusPendingCallWatcher(reply, this);
 
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](auto watcher) {
-        QDBusPendingReply<qreal> reply = *watcher;
-        qreal navigationPanelHeight = reply.argumentAt<0>();
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
+        QDBusPendingReply<qreal> pendingReply = *w;
+        if (pendingReply.isError()) {
+            qWarning() << "navigationPanelHeight D-Bus call failed: " << pendingReply.error().message();
+            w->deleteLater();
+            return;
+        }
 
+        const qreal navigationPanelHeight = pendingReply.value();
         if (navigationPanelHeight != m_navigationPanelHeight) {
             m_navigationPanelHeight = navigationPanelHeight;
             Q_EMIT navigationPanelHeightChanged();
         }
-
-        watcher->deleteLater();
+        w->deleteLater();
     });
 }
 
 void PanelSettingsDBusClient::updateNavigationPanelLeftPadding()
 {
-    auto reply = m_interface->navigationPanelLeftPadding();
-    auto watcher = new QDBusPendingCallWatcher(reply, this);
+    QDBusPendingReply<qreal> reply = m_interface->navigationPanelLeftPadding();
+    auto *watcher = new QDBusPendingCallWatcher(reply, this);
 
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](auto watcher) {
-        QDBusPendingReply<qreal> reply = *watcher;
-        qreal navigationPanelLeftPadding = reply.argumentAt<0>();
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
+        QDBusPendingReply<qreal> pendingReply = *w;
+        if (pendingReply.isError()) {
+            qWarning() << "navigationPanelLeftPadding D-Bus call failed: " << pendingReply.error().message();
+            w->deleteLater();
+            return;
+        }
 
+        const qreal navigationPanelLeftPadding = pendingReply.value();
         if (navigationPanelLeftPadding != m_navigationPanelLeftPadding) {
             m_navigationPanelLeftPadding = navigationPanelLeftPadding;
             Q_EMIT navigationPanelLeftPaddingChanged();
         }
-
-        watcher->deleteLater();
+        w->deleteLater();
     });
 }
 
 void PanelSettingsDBusClient::updateNavigationPanelRightPadding()
 {
-    auto reply = m_interface->navigationPanelRightPadding();
-    auto watcher = new QDBusPendingCallWatcher(reply, this);
+    QDBusPendingReply<qreal> reply = m_interface->navigationPanelRightPadding();
+    auto *watcher = new QDBusPendingCallWatcher(reply, this);
 
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](auto watcher) {
-        QDBusPendingReply<qreal> reply = *watcher;
-        qreal navigationPanelRightPadding = reply.argumentAt<0>();
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
+        QDBusPendingReply<qreal> pendingReply = *w;
+        if (pendingReply.isError()) {
+            qWarning() << "navigationPanelRightPadding D-Bus call failed: " << pendingReply.error().message();
+            w->deleteLater();
+            return;
+        }
 
+        const qreal navigationPanelRightPadding = pendingReply.value();
         if (navigationPanelRightPadding != m_navigationPanelRightPadding) {
             m_navigationPanelRightPadding = navigationPanelRightPadding;
             Q_EMIT navigationPanelRightPaddingChanged();
         }
-
-        watcher->deleteLater();
+        w->deleteLater();
     });
 }
