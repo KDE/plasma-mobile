@@ -4,15 +4,17 @@
     SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 */
 
-import QtQuick.Layouts 1.2
-import QtQuick 2.7
-import QtQuick.Controls 2.2 as Controls
+import QtQuick.Layouts
+import QtQuick
+import QtQuick.Controls as Controls
 
 import org.kde.kcmutils as KCM
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.formcard 1 as FormCard
+import org.kde.plasma.private.mobileshell.shellsettingsplugin as ShellSettings
 
 KCM.SimpleKCM {
+    id: root
     title: i18n("System Information")
 
     leftPadding: 0
@@ -87,8 +89,44 @@ KCM.SimpleKCM {
             autoSeparators: true
 
             FormCard.FormTextDelegate {
+                id: plasmaVersionDelegate
+                property int requiredTaps: 7
+                property int unlockTaps: 0
+
                 text: i18n("KDE Plasma Version")
                 description: kcm.softwareInfo.plasmaVersion
+
+                function showSinglePassiveNotification(text, timeout) {
+                    const window = root.Window.window;
+
+                    if (!window || !window.showPassiveNotification) {
+                        return;
+                    }
+                    if (window.hidePassiveNotification) {
+                        window.hidePassiveNotification();
+                    }
+                    window.showPassiveNotification(text, timeout || "short");
+                }
+
+                TapHandler {
+                    onTapped: {
+                        if (ShellSettings.Settings.developerToolsEnabled) {
+                            return;
+                        }
+
+                        plasmaVersionDelegate.unlockTaps += 1;
+                        const remaining = plasmaVersionDelegate.requiredTaps - plasmaVersionDelegate.unlockTaps;
+
+                        if (remaining <= 0) {
+                            ShellSettings.Settings.developerToolsEnabled = true;
+                            plasmaVersionDelegate.unlockTaps = 0;
+                            plasmaVersionDelegate.showSinglePassiveNotification(i18n("Developer tools enabled!"), "short");
+
+                        } else if (plasmaVersionDelegate.unlockTaps >= 3) {
+                            plasmaVersionDelegate.showSinglePassiveNotification(i18np("%1 more tap to enable developer tools", "%1 more taps to enable developer tools", remaining), "short");
+                        }
+                    }
+                }
             }
 
             FormCard.FormTextDelegate {

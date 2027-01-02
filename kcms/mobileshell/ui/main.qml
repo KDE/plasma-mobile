@@ -99,6 +99,12 @@ KCM.SimpleKCM {
                 }
                 onCurrentValueChanged: ShellSettings.Settings.taskSwitcherLayout = currentValue
             }
+
+            FormCard.FormButtonDelegate {
+                visible: ShellSettings.Settings.developerToolsEnabled
+                text: i18n("Developer Tools")
+                onClicked: kcm.push("developertools/DeveloperTools.qml")
+            }
         }
 
         FormCard.FormHeader {

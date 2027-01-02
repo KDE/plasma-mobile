@@ -30,6 +30,7 @@ class MobileShellSettings : public QObject
     Q_PROPERTY(bool notificationVibrationsEnabled READ notificationVibrationsEnabled WRITE setNotificationVibrationsEnabled NOTIFY
                    notificationVibrationsEnabledChanged)
     Q_PROPERTY(bool animationsEnabled READ animationsEnabled WRITE setAnimationsEnabled NOTIFY animationsEnabledChanged)
+    Q_PROPERTY(bool developerToolsEnabled READ developerToolsEnabled WRITE setDeveloperToolsEnabled NOTIFY developerToolsEnabledChanged)
 
     // status bar
     Q_PROPERTY(bool dateInStatusBar READ dateInStatusBar WRITE setDateInStatusBar NOTIFY dateInStatusBarChanged)
@@ -150,6 +151,18 @@ public:
      * @param animationsEnabled Whether animations should be enabled in the shell.
      */
     void setAnimationsEnabled(bool animationsEnabled);
+
+    /**
+     * Get whether the developer tools is shown in the Shell kcm in the settings app.
+    */
+    bool developerToolsEnabled() const;
+
+    /**
+     * Set whether the developer tools are enabled and shown in the Shell kcm.
+     *
+     * @param developerToolsEnabled Whether developer tools should be shown in the settings app.
+     */
+    void setDeveloperToolsEnabled(bool developerToolsEnabled);
 
     /**
      * Whether date is shown in the status bar.
@@ -360,6 +373,7 @@ Q_SIGNALS:
     void alwaysShowKeyboardToggleOnNavigationPanelChanged();
     void keyboardButtonEnabledChanged();
     void animationsEnabledChanged();
+    void developerToolsEnabledChanged();
     void dateInStatusBarChanged();
     void statusBarScaleFactorChanged();
     void showBatteryPercentageChanged();

@@ -33,6 +33,7 @@ MobileShellSettings::MobileShellSettings(QObject *parent)
             Q_EMIT vibrationsEnabledChanged();
             Q_EMIT notificationVibrationsEnabledChanged();
             Q_EMIT animationsEnabledChanged();
+            Q_EMIT developerToolsEnabledChanged();
             Q_EMIT dateInStatusBarChanged();
             Q_EMIT statusBarScaleFactorChanged();
             Q_EMIT showBatteryPercentageChanged();
@@ -118,6 +119,19 @@ void MobileShellSettings::setAnimationsEnabled(bool animationsEnabled)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("animationsEnabled", animationsEnabled, KConfigGroup::Notify);
+    m_config->sync();
+}
+
+bool MobileShellSettings::developerToolsEnabled() const
+{
+    auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
+    return group.readEntry("developerToolsEnabled", false);
+}
+
+void MobileShellSettings::setDeveloperToolsEnabled(bool developerToolsEnabled)
+{
+    auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
+    group.writeEntry("developerToolsEnabled", developerToolsEnabled, KConfigGroup::Notify);
     m_config->sync();
 }
 
