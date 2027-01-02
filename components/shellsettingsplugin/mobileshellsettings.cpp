@@ -73,7 +73,7 @@ void MobileShellSettings::setVibrationsEnabled(bool vibrationsEnabled)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("vibrationsEnabled", vibrationsEnabled, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 int MobileShellSettings::vibrationDuration() const
@@ -86,14 +86,14 @@ void MobileShellSettings::setVibrationDuration(int vibrationDuration)
 {
     auto group = KConfigGroup{m_config, HAPTICS_CONFIG_GROUP};
     group.writeEntry("duration", vibrationDuration, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 void MobileShellSettings::resetVibrationDuration()
 {
     auto group = KConfigGroup{m_config, HAPTICS_CONFIG_GROUP};
     group.revertToDefault("duration", KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 bool MobileShellSettings::notificationVibrationsEnabled() const
@@ -106,7 +106,7 @@ void MobileShellSettings::setNotificationVibrationsEnabled(bool notificationVibr
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("notificationVibrationsEnabled", notificationVibrationsEnabled, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 bool MobileShellSettings::animationsEnabled() const
@@ -119,7 +119,7 @@ void MobileShellSettings::setAnimationsEnabled(bool animationsEnabled)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("animationsEnabled", animationsEnabled, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 bool MobileShellSettings::developerToolsEnabled() const
@@ -132,7 +132,7 @@ void MobileShellSettings::setDeveloperToolsEnabled(bool developerToolsEnabled)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("developerToolsEnabled", developerToolsEnabled, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 bool MobileShellSettings::dateInStatusBar() const
@@ -145,7 +145,7 @@ void MobileShellSettings::setDateInStatusBar(bool dateInStatusBar)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("dateInStatusBar", dateInStatusBar, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 float MobileShellSettings::statusBarScaleFactor() const
@@ -158,7 +158,7 @@ void MobileShellSettings::setStatusBarScaleFactor(float statusBarScaleFactor)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("statusBarScaleFactor", statusBarScaleFactor, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 bool MobileShellSettings::showBatteryPercentage() const
@@ -171,7 +171,7 @@ void MobileShellSettings::setShowBatteryPercentage(bool showBatteryPercentage)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("showBatteryPercentage", showBatteryPercentage, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 bool MobileShellSettings::navigationPanelEnabled() const
@@ -184,7 +184,7 @@ void MobileShellSettings::setNavigationPanelEnabled(bool navigationPanelEnabled)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("navigationPanelEnabled", navigationPanelEnabled, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 
     updateNavigationBarsInPlasma();
 }
@@ -199,7 +199,7 @@ void MobileShellSettings::setGesturePanelEnabled(bool gesturePanelEnabled)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("gesturePanelEnabled", gesturePanelEnabled, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 
     updateNavigationBarsInPlasma();
 }
@@ -214,7 +214,7 @@ void MobileShellSettings::setAlwaysShowKeyboardToggleOnNavigationPanel(bool alwa
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("alwaysShowKeyboardToggleOnNavigationPanel", alwaysShowKeyboardToggleOnNavigationPanel, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 MobileShellSettings::ActionDrawerMode MobileShellSettings::actionDrawerTopLeftMode() const
@@ -227,7 +227,7 @@ void MobileShellSettings::setActionDrawerTopLeftMode(ActionDrawerMode actionDraw
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("actionDrawerTopLeftMode", (int)actionDrawerMode, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 int MobileShellSettings::quickSettingsColumns() const
@@ -240,7 +240,7 @@ void MobileShellSettings::setQuickSettingsColumns(int columns)
 {
     auto group = KConfigGroup{m_config, QUICKSETTINGS_CONFIG_GROUP};
     group.writeEntry("quickSettingsColumns", columns, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 MobileShellSettings::ActionDrawerMode MobileShellSettings::actionDrawerTopRightMode() const
@@ -253,7 +253,7 @@ void MobileShellSettings::setActionDrawerTopRightMode(ActionDrawerMode actionDra
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("actionDrawerTopRightMode", (int)actionDrawerMode, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 bool MobileShellSettings::convergenceModeEnabled() const
@@ -266,7 +266,7 @@ void MobileShellSettings::setConvergenceModeEnabled(bool enabled)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("convergenceModeEnabled", enabled, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncNow();
 
     // update environment settings
     auto *job = new KIO::CommandLauncherJob(QStringLiteral("plasma-mobile-envmanager --apply-settings"), {});
@@ -285,7 +285,7 @@ void MobileShellSettings::setAutoHidePanelsEnabled(bool enabled)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("autoHidePanelsEnabled", enabled, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 bool MobileShellSettings::confirmCloseAllEnabled() const
@@ -298,7 +298,7 @@ void MobileShellSettings::setConfirmCloseAllEnabled(bool enabled)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("confirmCloseAllEnabled", enabled, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 MobileShellSettings::TaskSwitcherLayout MobileShellSettings::taskSwitcherLayout() const
@@ -311,7 +311,7 @@ void MobileShellSettings::setTaskSwitcherLayout(TaskSwitcherLayout layout)
 {
     auto group = KConfigGroup{m_config, GENERAL_CONFIG_GROUP};
     group.writeEntry("taskSwitcherLayout", (int)layout, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 void MobileShellSettings::updateNavigationBarsInPlasma()
@@ -376,7 +376,7 @@ void MobileShellSettings::setLockscreenLeftButtonAction(const LockscreenButtonAc
 {
     auto group = KConfigGroup{m_config, LOCKSCREEN_CONFIG_GROUP};
     group.writeEntry("lockscreenLeftButtonAction", (int)action, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
 
 MobileShellSettings::LockscreenButtonAction MobileShellSettings::lockscreenRightButtonAction() const
@@ -389,5 +389,5 @@ void MobileShellSettings::setLockscreenRightButtonAction(const LockscreenButtonA
 {
     auto group = KConfigGroup{m_config, LOCKSCREEN_CONFIG_GROUP};
     group.writeEntry("lockscreenRightButtonAction", (int)action, KConfigGroup::Notify);
-    m_config->sync();
+    m_config->syncLater();
 }
