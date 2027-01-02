@@ -79,11 +79,15 @@ void DevicePresets::initialize()
         // If it doesn't exist, then fallback to parent group (ex. [Panels] statusBarHeight=...)
         setKey(presetPanelsGroup, presetGroup, writeGroup, u"statusBarHeight"_s, u"statusBarHeight"_s);
         setKey(presetPanelsGroup, presetGroup, writeGroup, u"navigationPanelHeight"_s, u"navigationPanelHeight"_s);
-        setKey(presetPanelsGroup, presetGroup, writeGroup, u"leftPadding"_s, u"statusBarLeftPadding"_s);
-        setKey(presetPanelsGroup, presetGroup, writeGroup, u"leftPadding"_s, u"navigationPanelLeftPadding"_s);
-        setKey(presetPanelsGroup, presetGroup, writeGroup, u"rightPadding"_s, u"statusBarRightPadding"_s);
-        setKey(presetPanelsGroup, presetGroup, writeGroup, u"rightPadding"_s, u"navigationPanelRightPadding"_s);
         setKey(presetPanelsGroup, presetGroup, writeGroup, u"centerSpacing"_s, u"statusBarCenterSpacing"_s);
+
+        const bool isBottom = p.first == u"Bottom"_s;
+        const QString statusBarLeft = isBottom ? u"rightPadding"_s : u"leftPadding"_s;
+        const QString statusBarRight = isBottom ? u"leftPadding"_s : u"rightPadding"_s;
+        setKey(presetPanelsGroup, presetGroup, writeGroup, statusBarLeft, u"statusBarLeftPadding"_s);
+        setKey(presetPanelsGroup, presetGroup, writeGroup, statusBarRight, u"statusBarRightPadding"_s);
+        setKey(presetPanelsGroup, presetGroup, writeGroup, statusBarRight, u"navigationPanelLeftPadding"_s);
+        setKey(presetPanelsGroup, presetGroup, writeGroup, statusBarLeft, u"navigationPanelRightPadding"_s);
 
         writeGroup.sync();
     }
