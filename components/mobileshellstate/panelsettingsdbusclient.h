@@ -5,7 +5,9 @@
 
 #include "plasmashellmobilepanelsinterface.h"
 
+#include <QDBusPendingReply>
 #include <QObject>
+#include <QPointer>
 #include <QString>
 #include <qqmlregistration.h>
 
@@ -54,6 +56,7 @@ Q_SIGNALS:
     void navigationPanelRightPaddingChanged();
 
 private Q_SLOTS:
+    void updateAll();
     void updateStatusBarHeight();
     void updateStatusBarLeftPadding();
     void updateStatusBarRightPadding();
@@ -64,8 +67,15 @@ private Q_SLOTS:
 
 private:
     void connectSignals();
+    void resetValues();
 
-    OrgKdePlasmashellMobilePanelsInterface *m_interface;
+    void setValue(qreal PanelSettingsDBusClient::*member, qreal value, void (PanelSettingsDBusClient::*changedSignal)());
+    void fetchValue(QDBusPendingReply<qreal> (OrgKdePlasmashellMobilePanelsInterface::*method)(),
+                    qreal PanelSettingsDBusClient::*member,
+                    void (PanelSettingsDBusClient::*changedSignal)(),
+                    const char *name);
+
+    OrgKdePlasmashellMobilePanelsInterface *m_interface = nullptr;
 
     QString m_screenName;
 
@@ -76,6 +86,4 @@ private:
     qreal m_navigationPanelHeight = -1;
     qreal m_navigationPanelLeftPadding = 0;
     qreal m_navigationPanelRightPadding = 0;
-
-    bool m_connected = false;
 };

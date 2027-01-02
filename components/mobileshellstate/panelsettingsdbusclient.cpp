@@ -3,47 +3,48 @@
 
 #include "panelsettingsdbusclient.h"
 
+#include <QDBusConnectionInterface>
+#include <QDBusError>
+#include <QDBusPendingCallWatcher>
+#include <QDBusPendingReply>
+#include <QDBusServiceWatcher>
+#include <QDebug>
+
+using namespace Qt::Literals::StringLiterals;
+
+static const QString PLASMASHELL_SERVICE = u"org.kde.plasmashell"_s;
+
 PanelSettingsDBusClient::PanelSettingsDBusClient(QObject *parent)
     : QObject{parent}
-    , m_interface{nullptr}
-    , m_connected{false}
 {
+    auto *watcher = new QDBusServiceWatcher{PLASMASHELL_SERVICE, QDBusConnection::sessionBus(), QDBusServiceWatcher::WatchForRegistration, this};
+    connect(watcher, &QDBusServiceWatcher::serviceRegistered, this, &PanelSettingsDBusClient::updateAll);
 }
 
 void PanelSettingsDBusClient::connectToDBus()
 {
     if (m_interface) {
+        // The screen changed, stop listening to the old one
+        m_interface->disconnect(this);
+        m_interface->deleteLater();
+        m_interface = nullptr;
+        resetValues();
+    }
+
+    if (m_screenName.isEmpty()) {
         return;
     }
-    m_interface = new OrgKdePlasmashellMobilePanelsInterface{QStringLiteral("org.kde.plasmashell"),
-                                                             QStringLiteral("/Mobile/Panels/") + m_screenName.replace("-", ""),
+
+    m_interface = new OrgKdePlasmashellMobilePanelsInterface{PLASMASHELL_SERVICE,
+                                                             QStringLiteral("/Mobile/Panels/") + QString{m_screenName}.remove(u'-'),
                                                              QDBusConnection::sessionBus(),
                                                              this};
 
-    // Check if the service is already running
-    if (QDBusConnection::sessionBus().interface()->isServiceRegistered(QStringLiteral("org.kde.plasmashell"))) {
-        m_connected = true;
-        if (m_interface->isValid()) {
-            connectSignals();
-        }
-    }
+    connectSignals();
 
-    connect(QDBusConnection::sessionBus().interface(),
-            &QDBusConnectionInterface::serviceOwnerChanged,
-            this,
-            [this](const QString &service, const QString &oldOwner, const QString &newOwner) {
-                Q_UNUSED(oldOwner);
-                if (service == QStringLiteral("org.kde.plasmashell")) {
-                    if (!newOwner.isEmpty() && !m_connected) {
-                        m_connected = true;
-                        if (m_interface->isValid()) {
-                            connectSignals();
-                        }
-                    } else if (newOwner.isEmpty() && m_connected) {
-                        m_connected = false;
-                    }
-                }
-            });
+    if (QDBusConnection::sessionBus().interface()->isServiceRegistered(PLASMASHELL_SERVICE)) {
+        updateAll();
+    }
 }
 
 QString PanelSettingsDBusClient::screenName() const
@@ -77,8 +78,10 @@ void PanelSettingsDBusClient::connectSignals()
             &OrgKdePlasmashellMobilePanelsInterface::navigationPanelRightPaddingChanged,
             this,
             &PanelSettingsDBusClient::updateNavigationPanelRightPadding);
+}
 
-    // Initial state fetch
+void PanelSettingsDBusClient::updateAll()
+{
     updateStatusBarHeight();
     updateStatusBarLeftPadding();
     updateStatusBarRightPadding();
@@ -86,6 +89,59 @@ void PanelSettingsDBusClient::connectSignals()
     updateNavigationPanelHeight();
     updateNavigationPanelLeftPadding();
     updateNavigationPanelRightPadding();
+}
+
+void PanelSettingsDBusClient::resetValues()
+{
+    setValue(&PanelSettingsDBusClient::m_statusBarHeight, -1, &PanelSettingsDBusClient::statusBarHeightChanged);
+    setValue(&PanelSettingsDBusClient::m_statusBarLeftPadding, 0, &PanelSettingsDBusClient::statusBarLeftPaddingChanged);
+    setValue(&PanelSettingsDBusClient::m_statusBarRightPadding, 0, &PanelSettingsDBusClient::statusBarRightPaddingChanged);
+    setValue(&PanelSettingsDBusClient::m_statusBarCenterSpacing, 0, &PanelSettingsDBusClient::statusBarCenterSpacingChanged);
+    setValue(&PanelSettingsDBusClient::m_navigationPanelHeight, -1, &PanelSettingsDBusClient::navigationPanelHeightChanged);
+    setValue(&PanelSettingsDBusClient::m_navigationPanelLeftPadding, 0, &PanelSettingsDBusClient::navigationPanelLeftPaddingChanged);
+    setValue(&PanelSettingsDBusClient::m_navigationPanelRightPadding, 0, &PanelSettingsDBusClient::navigationPanelRightPaddingChanged);
+}
+
+void PanelSettingsDBusClient::setValue(qreal PanelSettingsDBusClient::*member, qreal value, void (PanelSettingsDBusClient::*changedSignal)())
+{
+    if (this->*member == value) {
+        return;
+    }
+    this->*member = value;
+    Q_EMIT(this->*changedSignal)();
+}
+
+void PanelSettingsDBusClient::fetchValue(QDBusPendingReply<qreal> (OrgKdePlasmashellMobilePanelsInterface::*method)(),
+                                         qreal PanelSettingsDBusClient::*member,
+                                         void (PanelSettingsDBusClient::*changedSignal)(),
+                                         const char *name)
+{
+    if (!m_interface) {
+        return;
+    }
+
+    auto *watcher = new QDBusPendingCallWatcher{(m_interface->*method)(), this};
+    connect(watcher,
+            &QDBusPendingCallWatcher::finished,
+            this,
+            [this, interface = QPointer{m_interface}, member, changedSignal, name](QDBusPendingCallWatcher *watcher) {
+                watcher->deleteLater();
+
+                if (!interface || interface != m_interface) {
+                    return;
+                }
+
+                const QDBusPendingReply<qreal> reply = *watcher;
+                if (reply.isError()) {
+                    // Expected if plasmashell hasn't registered the screen's object yet, we get change signals once it does
+                    if (reply.error().type() != QDBusError::UnknownObject) {
+                        qWarning() << "PanelSettingsDBusClient:" << name << "D-Bus call failed:" << reply.error().message();
+                    }
+                    return;
+                }
+
+                setValue(member, reply.value(), changedSignal);
+            });
 }
 
 qreal PanelSettingsDBusClient::statusBarHeight() const
@@ -125,154 +181,56 @@ qreal PanelSettingsDBusClient::navigationPanelRightPadding() const
 
 void PanelSettingsDBusClient::updateStatusBarHeight()
 {
-    QDBusPendingReply<qreal> reply = m_interface->statusBarHeight();
-    auto *watcher = new QDBusPendingCallWatcher(reply, this);
-
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
-        QDBusPendingReply<qreal> pendingReply = *w;
-        if (pendingReply.isError()) {
-            qWarning() << "statusBarHeight D-Bus call failed: " << pendingReply.error().message();
-            w->deleteLater();
-            return;
-        }
-
-        const qreal statusBarHeight = pendingReply.value();
-        if (statusBarHeight != m_statusBarHeight) {
-            m_statusBarHeight = statusBarHeight;
-            Q_EMIT statusBarHeightChanged();
-        }
-        w->deleteLater();
-    });
+    fetchValue(&OrgKdePlasmashellMobilePanelsInterface::statusBarHeight,
+               &PanelSettingsDBusClient::m_statusBarHeight,
+               &PanelSettingsDBusClient::statusBarHeightChanged,
+               "statusBarHeight");
 }
 
 void PanelSettingsDBusClient::updateStatusBarLeftPadding()
 {
-    QDBusPendingReply<qreal> reply = m_interface->statusBarLeftPadding();
-    auto *watcher = new QDBusPendingCallWatcher(reply, this);
-
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
-        QDBusPendingReply<qreal> pendingReply = *w;
-        if (pendingReply.isError()) {
-            qWarning() << "statusBarLeftPadding D-Bus call failed: " << pendingReply.error().message();
-            w->deleteLater();
-            return;
-        }
-
-        const qreal statusBarLeftPadding = pendingReply.value();
-        if (statusBarLeftPadding != m_statusBarLeftPadding) {
-            m_statusBarLeftPadding = statusBarLeftPadding;
-            Q_EMIT statusBarLeftPaddingChanged();
-        }
-        w->deleteLater();
-    });
+    fetchValue(&OrgKdePlasmashellMobilePanelsInterface::statusBarLeftPadding,
+               &PanelSettingsDBusClient::m_statusBarLeftPadding,
+               &PanelSettingsDBusClient::statusBarLeftPaddingChanged,
+               "statusBarLeftPadding");
 }
 
 void PanelSettingsDBusClient::updateStatusBarRightPadding()
 {
-    QDBusPendingReply<qreal> reply = m_interface->statusBarRightPadding();
-    auto *watcher = new QDBusPendingCallWatcher(reply, this);
-
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
-        QDBusPendingReply<qreal> pendingReply = *w;
-        if (pendingReply.isError()) {
-            qWarning() << "statusBarRightPadding D-Bus call failed: " << pendingReply.error().message();
-            w->deleteLater();
-            return;
-        }
-
-        const qreal statusBarRightPadding = pendingReply.value();
-        if (statusBarRightPadding != m_statusBarRightPadding) {
-            m_statusBarRightPadding = statusBarRightPadding;
-            Q_EMIT statusBarRightPaddingChanged();
-        }
-        w->deleteLater();
-    });
+    fetchValue(&OrgKdePlasmashellMobilePanelsInterface::statusBarRightPadding,
+               &PanelSettingsDBusClient::m_statusBarRightPadding,
+               &PanelSettingsDBusClient::statusBarRightPaddingChanged,
+               "statusBarRightPadding");
 }
 
 void PanelSettingsDBusClient::updateStatusBarCenterSpacing()
 {
-    QDBusPendingReply<qreal> reply = m_interface->statusBarCenterSpacing();
-    auto *watcher = new QDBusPendingCallWatcher(reply, this);
-
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
-        QDBusPendingReply<qreal> pendingReply = *w;
-        if (pendingReply.isError()) {
-            qWarning() << "statusBarCenterSpacing D-Bus call failed: " << pendingReply.error().message();
-            w->deleteLater();
-            return;
-        }
-
-        const qreal statusBarCenterSpacing = pendingReply.value();
-        if (statusBarCenterSpacing != m_statusBarCenterSpacing) {
-            m_statusBarCenterSpacing = statusBarCenterSpacing;
-            Q_EMIT statusBarCenterSpacingChanged();
-        }
-        w->deleteLater();
-    });
+    fetchValue(&OrgKdePlasmashellMobilePanelsInterface::statusBarCenterSpacing,
+               &PanelSettingsDBusClient::m_statusBarCenterSpacing,
+               &PanelSettingsDBusClient::statusBarCenterSpacingChanged,
+               "statusBarCenterSpacing");
 }
 
 void PanelSettingsDBusClient::updateNavigationPanelHeight()
 {
-    QDBusPendingReply<qreal> reply = m_interface->navigationPanelHeight();
-    auto *watcher = new QDBusPendingCallWatcher(reply, this);
-
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
-        QDBusPendingReply<qreal> pendingReply = *w;
-        if (pendingReply.isError()) {
-            qWarning() << "navigationPanelHeight D-Bus call failed: " << pendingReply.error().message();
-            w->deleteLater();
-            return;
-        }
-
-        const qreal navigationPanelHeight = pendingReply.value();
-        if (navigationPanelHeight != m_navigationPanelHeight) {
-            m_navigationPanelHeight = navigationPanelHeight;
-            Q_EMIT navigationPanelHeightChanged();
-        }
-        w->deleteLater();
-    });
+    fetchValue(&OrgKdePlasmashellMobilePanelsInterface::navigationPanelHeight,
+               &PanelSettingsDBusClient::m_navigationPanelHeight,
+               &PanelSettingsDBusClient::navigationPanelHeightChanged,
+               "navigationPanelHeight");
 }
 
 void PanelSettingsDBusClient::updateNavigationPanelLeftPadding()
 {
-    QDBusPendingReply<qreal> reply = m_interface->navigationPanelLeftPadding();
-    auto *watcher = new QDBusPendingCallWatcher(reply, this);
-
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
-        QDBusPendingReply<qreal> pendingReply = *w;
-        if (pendingReply.isError()) {
-            qWarning() << "navigationPanelLeftPadding D-Bus call failed: " << pendingReply.error().message();
-            w->deleteLater();
-            return;
-        }
-
-        const qreal navigationPanelLeftPadding = pendingReply.value();
-        if (navigationPanelLeftPadding != m_navigationPanelLeftPadding) {
-            m_navigationPanelLeftPadding = navigationPanelLeftPadding;
-            Q_EMIT navigationPanelLeftPaddingChanged();
-        }
-        w->deleteLater();
-    });
+    fetchValue(&OrgKdePlasmashellMobilePanelsInterface::navigationPanelLeftPadding,
+               &PanelSettingsDBusClient::m_navigationPanelLeftPadding,
+               &PanelSettingsDBusClient::navigationPanelLeftPaddingChanged,
+               "navigationPanelLeftPadding");
 }
 
 void PanelSettingsDBusClient::updateNavigationPanelRightPadding()
 {
-    QDBusPendingReply<qreal> reply = m_interface->navigationPanelRightPadding();
-    auto *watcher = new QDBusPendingCallWatcher(reply, this);
-
-    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
-        QDBusPendingReply<qreal> pendingReply = *w;
-        if (pendingReply.isError()) {
-            qWarning() << "navigationPanelRightPadding D-Bus call failed: " << pendingReply.error().message();
-            w->deleteLater();
-            return;
-        }
-
-        const qreal navigationPanelRightPadding = pendingReply.value();
-        if (navigationPanelRightPadding != m_navigationPanelRightPadding) {
-            m_navigationPanelRightPadding = navigationPanelRightPadding;
-            Q_EMIT navigationPanelRightPaddingChanged();
-        }
-        w->deleteLater();
-    });
+    fetchValue(&OrgKdePlasmashellMobilePanelsInterface::navigationPanelRightPadding,
+               &PanelSettingsDBusClient::m_navigationPanelRightPadding,
+               &PanelSettingsDBusClient::navigationPanelRightPaddingChanged,
+               "navigationPanelRightPadding");
 }
